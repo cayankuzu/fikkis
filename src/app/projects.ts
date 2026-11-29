@@ -86,6 +86,43 @@ export const TROPHE_AS_CAT_ITCH_URL = "https://memode.itch.io/trophe-as-cat";
 
 export const projects: Project[] = [
   {
+    id: "mizan",
+    featured: true,
+    category: "web",
+    tags: ["Ölçü & Kalibrasyon", "Geometri", "CIE ΔE", "Web Audio"],
+    title: "MİZAN",
+    hook: "Cetvel, pergel, renk ölçer ve kronometre olmadan insan gözünün, kulağının ve zaman algısının gerçek hata payını ölçen 10 aşamalı kalibrasyon laboratuvarı.",
+    description:
+      "Her turda hedefi rastgele yenilenen 10 farklı algı ve hassasiyet aletini İsviçre kumpası estetiğinde bir araya getiren etkileşimli web laboratuvarı. Serbest çizimde daire, eşkenar/ikizkenar/dik üçgen, kare ve dikdörtgenleri yön veya boyut dayatmadan gerçek iç açıları ve kenar oranlarıyla değerlendirir; açı kumpası, merkez/altın oran (φ), paralel/dik eksen, ızgarasız alan eşitleme, CIE L*a*b* ΔE renk spektrometresi, 5×5 ton matrisi, 1. saniyede kararan kör kronometre, Web Audio ritim metronomu ve optik kerning testleriyle her hamlede doğrunun üstüne hata vektörünü çizer. 10 ölçüm sonunda 10 eksenli SVG radar grafiği ve döküm tablosuyla yazdırılabilir kalibrasyon raporu üretir.",
+    platform: "Web (React 19, TypeScript, Canvas 2D & Web Audio)",
+    status: "Canlı Web Sürümü · v1.0",
+    role: "Konsept · Geometri & renk bilimi algoritmaları · Web Audio · UI/UX tasarım",
+    tools: ["React 19", "TypeScript", "Canvas 2D", "CIE L*a*b*", "Web Audio API", "Vite"],
+    highlights: [
+      "Yön, çevirme ve boyut bağımsız serbest çizim çözücüsü: konveks zarf ve iç açı/kenar oranı analiziyle daire, eşkenar/ikizkenar/dik üçgen, kare ve dikdörtgen ölçümü",
+      "Geometri ve optik aletleri: rastgele açılı kumpas, çift yönlü altın oran (0,618 / 0,382) ve ağırlık merkezi, paralel/90° dik eksen, alan tartısı, CIE ΔE renk spektrometresi ve 5×5 ton matrisi",
+      "Zaman ve tipografi aletleri: 1. saniyede kararan kör kronometre, 4 vuruş Web Audio metronom ritim testi ve asimetrik kaydırıcılı optik kerning testi",
+      "Her ölçüm sonunda gerçek hedef overlay'i + yüzdelik hata payı; 10 test sonunda 10 eksenli SVG radar grafiği, unvan ve kopyalanabilir/yazdırılabilir kalibrasyon raporu (TR / EN)",
+    ],
+    href: "https://mizan-lab-inky.vercel.app/",
+    ctaLabel: "Laboratuvarı Aç",
+    websiteUrl: "https://mizan-lab-inky.vercel.app/",
+    sourceUrl: "https://github.com/cayankuzu/mizan",
+    images: [
+      {
+        src: "/project-previews/mizan.png",
+        caption:
+          "MİZAN ana ekranı: İsviçre hassas ölçüm aleti estetiğinde Vernier cetvel bandı ve 10 rastgele kalibrasyon aleti",
+      },
+      {
+        src: "/project-previews/mizan-report.png",
+        caption:
+          "MİZAN Kalibrasyon Raporu: 10 eksenli SVG radar grafiği, en keskin duyu / gelişime açık alan özeti ve 10 testlik doğruluk tablosu",
+      },
+    ],
+    tone: "blue",
+  },
+  {
     id: "how-to-spend-128b",
     featured: true,
     category: "web",

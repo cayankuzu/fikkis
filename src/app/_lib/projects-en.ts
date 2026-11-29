@@ -7,6 +7,33 @@ export type ProjectEnOverride = Partial<
 >;
 
 export const projectsEn: Record<string, ProjectEnOverride> = {
+  mizan: {
+    title: "MIZAN",
+    hook: "A 10-instrument human calibration lab measuring the true error margin of your eye, ear, and timing — without rulers, protractors, or stopwatches.",
+    description:
+      "Brings 10 randomized perception and precision instruments together inside a Swiss metrology aesthetic. Its freehand geometry solver evaluates circles, equilateral/isosceles/right triangles, squares, and rectangles completely independent of size, rotation, or orientation using interior angles and side ratios. Also includes a protractor dial, midpoint/centroid/golden-ratio locator (accepting both 0.618 and 0.382 cuts), parallel & 90° orthogonal alignment, gridless area equivalence, CIE L*a*b* ΔE color spectrometer, calibrated 5×5 odd-shade matrix, blind chronometer, Web Audio metronome drift test, and optical kerning — concluding with a 10-axis SVG radar chart and printable calibration ledger.",
+    platform: "Web (React 19, TypeScript, Canvas 2D & Web Audio)",
+    status: "Live web version · v1.0",
+    role: "Concept · Geometry & color-science solvers · Web Audio · UI/UX design",
+    highlights: [
+      "Orientation-, flip-, and scale-invariant freehand shape evaluator measuring actual interior angles and side ratios across 6 geometric forms",
+      "Geometry & optics suite: randomized protractor dial, dual-cut golden ratio & centroid finder, parallel/90° orthogonal beam, gridless area equivalence, CIE ΔE spectrometer, and 5×5 shade matrix",
+      "Time & typography suite: blind chronometer (blackout at 1.00 s), Web Audio 4-beat metronome tempo test, and asymmetric-range optical kerning",
+      "Instant visual truth overlay + exact error delta after every round, plus a final 10-axis SVG radar calibration report (bilingual TR / EN, copy & PDF print)",
+    ],
+    ctaLabel: "Open the lab",
+    tags: ["Metrology Lab", "Geometry", "CIE ΔE", "Web Audio"],
+    images: [
+      {
+        caption:
+          "MIZAN home screen: Swiss metrology layout with Vernier progress strip and 10 randomized calibration instruments",
+      },
+      {
+        caption:
+          "MIZAN Calibration Report: 10-axis SVG radar chart, sharpest/weakest sense summary, and itemized accuracy ledger",
+      },
+    ],
+  },
   "how-to-spend-128b": {
     title: "Spend $128B",
     hook: "An interactive true-physical-scale spending simulator for $128 billion with live FX rates, 270 sourced items, and a shrinking real-volume banknote bale tower.",
