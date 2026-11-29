@@ -7,6 +7,33 @@ export type ProjectEnOverride = Partial<
 >;
 
 export const projectsEn: Record<string, ProjectEnOverride> = {
+  "how-to-spend-128b": {
+    title: "Spend $128B",
+    hook: "An interactive true-physical-scale spending simulator for $128 billion with live FX rates, 270 sourced items, and a shrinking real-volume banknote bale tower.",
+    description:
+      "Turns $128 billion from an abstract number into tangible physical scale. Beside a 1.75 m human reference silhouette stands the true cubic volume of the remaining budget stacked in the active currency's highest-denomination banknotes (200 ₺, $100, or 500 €), displaying weight in tons, exact value per bale (e.g. $100M / $1B / 10 Mr ₺), and depleting live as you spend. Browse 270 items sorted cheapest to most expensive — from Turkish tulip tea and Togg T10X to a B-2 Spirit bomber, Three Gorges Dam, and the entire NBA — neatly grouped by category along the ground footline with HTTP-verified price source links.",
+    platform: "Web (React 19, TypeScript & Vite)",
+    status: "Live web version · v1.0",
+    role: "Concept · Data curation & price sourcing · True-scale viewport engine · UI/UX design",
+    highlights: [
+      "Real-volume banknote bale monument beside a 1.75 m human figure (200 ₺, $100, 500 €): live remaining note count, tonnage, per-bale value labels, and real-time depletion",
+      "270 items ordered cheapest to most expensive across 10 categories: Turkish icons, military mega-machines, architectural landmarks, space megaprojects, and verified source URLs",
+      "1:1 native screen-pixel pan & zoom arena (10 cm to kilometer scale): every item aligns strictly to the human footline (y = 0) in clean category zones",
+      "Live USD / TRY / EUR exchange rates, bilingual TR/EN interface, live qty × unit subtotals on every card, and a printable/copyable official spending ledger",
+    ],
+    ctaLabel: "Start spending",
+    tags: ["Interactive Data", "1:1 Scale", "Live FX", "React"],
+    images: [
+      {
+        caption:
+          "True-scale arena: shrinking 200 ₺ banknote bale monument (10 Mr ₺ per bale) beside a 1.75 m human silhouette, with Togg T10X and M1A2 Abrams at real physical scale",
+      },
+      {
+        caption:
+          "270-item catalog sorted cheapest to most expensive with live qty × unit subtotals, clickable price source citations, and dynamic architectural scale bar",
+      },
+    ],
+  },
   simulab: {
     title: "SimuLab",
     hook: "A 3D oscillation and chaos laboratory with verified numerical solvers, in which every result is measured and compared with theory.",

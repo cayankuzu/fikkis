@@ -264,6 +264,7 @@ const featuredOrder = [
   "life-of-a-photon",
   "event-horizon",
   "pulse-plus",
+  "how-to-spend-128b",
   "beatter",
   "battle-ground",
   "universe",

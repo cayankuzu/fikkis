@@ -85,6 +85,43 @@ export const MERBUT_ITCH_URL = "https://memode.itch.io/merbut";
 export const TROPHE_AS_CAT_ITCH_URL = "https://memode.itch.io/trophe-as-cat";
 
 export const projects: Project[] = [
+  {
+    id: "how-to-spend-128b",
+    featured: true,
+    category: "web",
+    tags: ["Etkileşimli Veri", "1:1 Ölçek", "Canlı Kur", "React"],
+    title: "128 Mr $",
+    hook: "128 milyar doları gerçek fiziksel boyutlarıyla (1:1 metre ölçeğinde) harcamaya çalıştığın, canlı kur ve 200 ₺ / $100 / 500 € banknot balya kuleli etkileşimli deneyim.",
+    description:
+      "128 milyar dolarlık devasa bir bütçeyi yalnızca soyut rakamlarla değil, doğrudan fiziksel ölçekle kavratan etkileşimli web uygulaması. 1,75 m insan silüetinin solunda seçili para biriminin en büyük kâğıt banknotuyla (200 ₺, $100 veya 500 €) kalan nakdin gerçek hacmi, tonajı ve her balyanın içerdiği net tutar (100 Mn ₺ → 10 Mr ₺) canlı olarak yükselir ve harcadıkça eş zamanlı erir. İnce belli çaydan Togg T10X'e, B-2 Spirit bombardıman uçağından 1915 Çanakkale Köprüsü'ne, Üç Boğaz Barajı'ndan tüm NBA ligine uzanan 270 kalemlik katalog ucuzdan pahalıya sıralanır; her ürün gerçek metre boyutlarıyla kategori bölgelerine dizilir ve doğrulanmış fiyat kaynak linkiyle gelir.",
+    platform: "Web (React 19, TypeScript & Vite)",
+    status: "Canlı Web Sürümü · v1.0",
+    role: "Konsept · Veri kürasyonu & fiyat kaynakları · Ölçekli alan motoru · UI/UX tasarım",
+    tools: ["React 19", "TypeScript", "Vite", "Canlı Döviz API", "SVG"],
+    highlights: [
+      "1,75 m insan referansının yanında gerçek hacimli 200 ₺ / $100 / 500 € banknot balya anıtı: kalan banknot adedi, tonaj, balya başı değer etiketi ve harcadıkça canlı erime",
+      "10 kategoride ucuzdan pahalıya sıralı 270 ürün: Türkiye'ye özgü ikonlar, askeri mega makineler, mimari yapılar, uzay projeleri ve doğrulanmış HTTP 200 fiyat kaynak linkleri",
+      "1:1 doğal ekran pikselli sonsuz gezinme & zoom alanı (10 cm'den kilometre ölçeğine): tüm ürünler insanın ayak tabanı hizasında (y = 0) ve düzenli kategori kümelerinde yerleşir",
+      "Canlı USD / TRY / EUR döviz kuru, çift dilli (TR/EN) arayüz, kart üzerinde canlı adet × birim fiyat toplamı ve kopyalanabilir/yazdırılabilir harcama dökümü (Fiş)",
+    ],
+    href: "https://how-to-spend-128b.vercel.app/",
+    ctaLabel: "Harcamaya Başla",
+    websiteUrl: "https://how-to-spend-128b.vercel.app/",
+    sourceUrl: "https://github.com/cayankuzu/how-to-spend-128b",
+    images: [
+      {
+        src: "/project-previews/how-to-spend-128b.png",
+        caption:
+          "1:1 ölçekli alan: 1,75 m insanın solunda harcandıkça eriyen 200 ₺ banknot balya kulesi (her balya 10 Mr ₺), sağda Togg T10X ve M1A2 Abrams gerçek boyutlarıyla",
+      },
+      {
+        src: "/project-previews/how-to-spend-128b-scale.png",
+        caption:
+          "Ucuzdan pahalıya 270 ürünlük katalog: canlı adet × birim fiyat toplamları, tıklanabilir kaynak linkleri ve mimari ölçek çubuğu",
+      },
+    ],
+    tone: "amber",
+  },
     {
     id: "simulab",
     featured: true,
