@@ -430,15 +430,15 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   "trophe-as-cat": {
     title: "Trophe As Cat",
-    hook: "A bald cat, a perfect porcelain city: nothing is off the table. On screen the name glitches: CAT AS TROPHE.",
+    hook: "A street cat in a city where everything breaks. No story, no quests: survive and make chaos.",
     description:
-      "A 3D chaos sandbox where you play Trophe, a Sphynx cat dropped onto the Owner's perfect Table. Everything man-made breaks, topples and collapses: buildings come down piece by piece and thousands of things scatter; the porcelain people film your chaos on their phones, call the police and chase you. Take any car off the road and its driver runs off shouting; chaos stars bring the police, the fire brigade and SWAT, while trees and animals stay cat-proof. The graphics tune themselves to the machine. A four-block browser demo is playable online, and the full Windows game is a download on itch.io.",
+      "A 3D chaos sandbox where you survive as Trophe, a street cat in Kediköy, a city inside a cardboard box. Health, hunger, thirst, warmth and stamina keep the pressure on: drink at fountains, snatch food from the butcher and the bins, find shelter on cold nights. Buildings come down piece by piece with realistic physics, and every person and animal can be hurt; the dead become ragdolls whose limbs break off and can be carried. Trouble with people raises police stars, a nuisance on the street raises shelter paws, and each is shaken off on its own by hiding. Run out of health and you wake up at the vet. Pee and poop are ammo; guns, clothes, stray followers and animal abusers fill the streets. A small city plays in the browser, and the full city is a Windows download on itch.io.",
     platform: "Web · Windows · Single player",
-    status: "Live demo · v0.9.2",
-    role: "Independent game design · Destruction, physics & city systems",
+    status: "MVP · v0.10.0",
+    role: "Independent game design · Destruction, physics & survival systems",
     highlights: [
-      "Buildings that collapse piece by piece, thousands of breakable things and cars whose drivers run for it",
-      "Porcelain people who film your chaos and call the police; fourteen jobs, a catnip shop and 18 achievements",
+      "Buildings that collapse piece by piece with realistic physics, ragdoll deaths and limbs that break off and can be carried",
+      "Survival with health, hunger, water and cold; separate police stars and shelter paws, guns and clothes",
     ],
     ctaLabel: "Play demo in browser",
     purchase: {
@@ -448,9 +448,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     },
     tags: ["Sandbox", "Destruction", "Indie game"],
     images: [
-      { caption: "Trophe in a wizard hat and the perfect city" },
-      { caption: "The end of the domino run: fuel drums and a truck" },
-      { caption: "The Ferris wheel rolls through the car park" },
+      { caption: "A fountain in the Old Quarter: thirst is a danger too" },
+      { caption: "Trophe with a shotgun on the street" },
+      { caption: "Police stars and shelter paws rise separately" },
     ],
   },
   merbut: {
