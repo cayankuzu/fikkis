@@ -84,6 +84,9 @@ export const MERBUT_ITCH_URL = "https://memode.itch.io/merbut";
 /** Trophe As Cat'in itch.io sayfası: tarayıcı demosu sayfada oynar, tam sürüm aynı sayfadan indirilir. */
 export const TROPHE_AS_CAT_ITCH_URL = "https://memode.itch.io/trophe-as-cat";
 
+/** parKING'in itch.io sayfası: web demosu sayfada oynar, tam sürüm aynı sayfadan Windows için indirilir. */
+export const PARKING_ITCH_URL = "https://memode.itch.io/parking";
+
 export const projects: Project[] = [
   {
     id: "mizan",
@@ -517,6 +520,47 @@ export const projects: Project[] = [
     ],
     video: "/project-previews/videos/bibish-gameplay.mp4",
     tone: "lime",
+  },
+  {
+    id: "parking",
+    featured: true,
+    category: "game",
+    desktopOnly: true,
+    title: "parKING",
+    hook: "Biri römorku çeker, herkes hareket eden römorka park etmeye çalışır. Gerisi kaos.",
+    description:
+      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; bot ya da otopilot yok, her araç bir oyuncu. Gerçek araç modelleri, her tekerin ayrı döndüğü lastik modeli (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), çarpılan yerden katlanan kaporta, kopan tekerler ve zincirleme patlayan variller. Yakındakilerin duyduğu sesli sohbet ve 294 şarkılık oyun içi radyo KORNA FM. Tarayıcıdan oda kurulur, kodla katılınır; web demosu ile Windows tam sürümü aynı odalarda buluşur.",
+    platform: "Web · Windows · Çevrimiçi 2–16 oyuncu",
+    status: "Canlı · Ücretsiz · v0.14",
+    role: "Bağımsız oyun tasarımı · Araç fiziği, hasar ve çevrimiçi ağ",
+    tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Cloudflare Workers"],
+    highlights: [
+      "Her tekerin ayrı döndüğü lastik modeli; çarpılan yerden katlanan kaporta, kopan tekerler, patlayan variller",
+      "Modem ayarı gerektirmeyen çevrimiçi odalar, yakınlığa duyarlı sesli sohbet ve 294 şarkılık radyo",
+    ],
+    href: PARKING_ITCH_URL,
+    ctaLabel: "Demoyu web'de oyna",
+    websiteUrl: "https://parking-king.vercel.app/",
+    purchase: { href: PARKING_ITCH_URL, label: "Tam sürümü indir", store: "itch.io" },
+    images: [
+      {
+        src: "/project-previews/parking-chaos.png",
+        caption: "Kırmızı varillere dalan taksi: zincirleme patlama",
+      },
+      {
+        src: "/project-previews/parking-crash.png",
+        caption: "Duvara 90 km/s: katlanan kaput ve buruşan çamurluk",
+      },
+      {
+        src: "/project-previews/parking-race.png",
+        caption: "OVALanche Speedway: römork ilerliyor, park yeri belli",
+      },
+      {
+        src: "/project-previews/parking-radio.png",
+        caption: "KORNA FM: oyunun her yerinde çalan radyo",
+      },
+    ],
+    tone: "orange",
   },
   {
     id: "trophe-as-cat",
