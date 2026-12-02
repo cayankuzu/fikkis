@@ -430,15 +430,15 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   "trophe-as-cat": {
     title: "Trophe As Cat",
-    hook: "A street cat in a city where everything breaks. No story, no quests: survive and make chaos.",
+    hook: "One cat. One box. Total chaos. Professor Schrödinger has sealed a whole city in a box, and you are the cat.",
     description:
-      "A 3D chaos sandbox where you survive as Trophe, a street cat in Kediköy, a city inside a cardboard box. Health, hunger, thirst, warmth and stamina keep the pressure on: drink at fountains, snatch food from the butcher and the bins, find shelter on cold nights. Buildings come down piece by piece with realistic physics, and every person and animal can be hurt; the dead become ragdolls whose limbs break off and can be carried. Trouble with people raises police stars, a nuisance on the street raises shelter paws, and each is shaken off on its own by hiding. Run out of health and you wake up at the vet. Pee and poop are ammo; guns, clothes, stray followers and animal abusers fill the streets. A small city plays in the browser, and the full city is a Windows download on itch.io.",
+      "A 3D chaos sandbox where you play Trophe, an immortal cat loose in Kediköy, a city inside Professor Schrödinger's cardboard box. There is no story to follow and no quest list; there is a Chaos Meter, and the Professor is watching it fill. Buildings come down piece by piece with realistic physics, glass shatters and the debris stays where it lands; people scream, run, fight back and call the police. Rob shops, steal cars, dig real holes and bury things. Police stars climb from the watchman to SWAT, soldiers, helicopters and tanks, while animal-control paws are a separate meter. Prove the Professor's hypotheses through plain chaos to unlock new cats, mutators and toys, and when the simulation glitches, the lab repairs itself. Kediköy Radyo plays hundreds of absurd Turkish songs. A short demo plays in the browser, and the full game is a Windows download on itch.io.",
     platform: "Web · Windows · Single player",
-    status: "MVP · v0.10.0",
-    role: "Independent game design · Destruction, physics & survival systems",
+    status: "Playable build · v0.12.0",
+    role: "Independent game design · Destruction, physics & chaos systems",
     highlights: [
-      "Buildings that collapse piece by piece with realistic physics, ragdoll deaths and limbs that break off and can be carried",
-      "Survival with health, hunger, water and cold; separate police stars and shelter paws, guns and clothes",
+      "Buildings that collapse with realistic physics, ragdolls and dismemberment; police pursuit that escalates to tanks",
+      "Schrödinger experiments, unlockable cats and mutators, self-repairing comic glitches and an in-game radio",
     ],
     ctaLabel: "Play demo in browser",
     purchase: {
@@ -448,9 +448,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     },
     tags: ["Sandbox", "Destruction", "Indie game"],
     images: [
-      { caption: "A fountain in the Old Quarter: thirst is a danger too" },
-      { caption: "Trophe with a shotgun on the street" },
-      { caption: "Police stars and shelter paws rise separately" },
+      { caption: "Chaos in Kediköy: whatever breaks stays where it lands" },
+      { caption: "Professor Schrödinger's experiment: Experiment 47" },
+      { caption: "A building coming down piece by piece" },
     ],
   },
   merbut: {
