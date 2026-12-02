@@ -529,9 +529,9 @@ export const projects: Project[] = [
     title: "parKING",
     hook: "Biri römorku çeker, herkes hareket eden römorka park etmeye çalışır. Gerisi kaos.",
     description:
-      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; bot ya da otopilot yok, her araç bir oyuncu. Gerçek araç modelleri, her tekerin ayrı döndüğü lastik modeli (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), çarpılan yerden katlanan kaporta, kopan tekerler ve zincirleme patlayan variller. Yakındakilerin duyduğu sesli sohbet ve 294 şarkılık oyun içi radyo KORNA FM. Tarayıcıdan oda kurulur, kodla katılınır; web demosu ile Windows tam sürümü aynı odalarda buluşur.",
+      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek araç modelleri, her tekerin ayrı döndüğü lastik modeli (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), çarpılan yerden katlanan kaporta, kopan tekerler ve zincirleme patlayan variller. Yakındakilerin duyduğu sesli sohbet ve 294 şarkılık oyun içi radyo KORNA FM. Tarayıcıdan oda kurulur, kodla katılınır; web demosu ile Windows tam sürümü aynı odalarda buluşur.",
     platform: "Web · Windows · Çevrimiçi 2–16 oyuncu",
-    status: "Canlı · Ücretsiz · v0.14",
+    status: "Canlı · Ücretsiz · v0.15",
     role: "Bağımsız oyun tasarımı · Araç fiziği, hasar ve çevrimiçi ağ",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
