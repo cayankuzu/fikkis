@@ -428,6 +428,32 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       { caption: "Outpost skirmish and live leaderboard" },
     ],
   },
+  "whats-in-the-box": {
+    title: "What's in the box?",
+    hook: "33,333 closed shoe boxes. One holds 128 billion dollars; you won't know what is in the others until you open them.",
+    description:
+      "A first-person comedy with a touch of horror, set in one dim warehouse around a heap of 33,333 closed shoe boxes (3,333 in the web demo). Open them slowly by hand, punch them, throw them at the wall, or go at them with a tool found in a box: box cutter, hammer, pickaxe, axe, shovel, bomb and three legendary tools; tools wear out as you use them. Out come absurd real-size 3D objects, from a cucumber to a fire truck, phobia scares (spiders, insects, eyes, dolls…; every category can be turned off), creatures to catch, or nothing at all. One box, the same for everyone who starts within the same 5 hours, holds 128 billion dollars in play money. Realistic destruction, explosions and avalanches in the heap; a damage bill with a combo multiplier and ranks; a flashlight, lantern and candle that burn down. The carryable radio plays with 3D positional sound and is a full music player with playlists, shuffle, repeat and seek: 142 original songs made with Suno, and some boxes hold a gramophone. The free web demo plays in the browser, and the full game is a Windows download on itch.io.",
+    platform: "Web · Windows · Single player",
+    status: "Live · v0.1.0",
+    role: "Independent game design · Physics, destruction & surprise systems",
+    highlights: [
+      "Open by hand, by fist, by throwing at the wall or with tools that wear out; explosions, avalanches in the heap and a damage bill with a combo multiplier",
+      "One 128-billion-dollar box in a heap shared by everyone who starts within the same 5 hours; a carryable radio with 3D sound and 142 original songs",
+      "Forward+ on desktop with Low to Ultra graphics presets; the web demo runs on the Compatibility renderer in under 40 MB",
+    ],
+    ctaLabel: "Play demo in browser",
+    purchase: {
+      href: "https://memode.itch.io/whats-in-the-box",
+      label: "Download full version",
+      store: "itch.io",
+    },
+    tags: ["Comedy", "Physics", "Indie game"],
+    images: [
+      { caption: "Boxes bursting open in the heap: an apple, a gift, a cushion and an animal on the run" },
+      { caption: "The heap caving in after a blast: a TV, a boombox and flying boxes" },
+      { caption: "A pickaxe out of a box: toppled boxes and a running damage bill" },
+    ],
+  },
   "trophe-as-cat": {
     title: "Trophe As Cat",
     hook: "One cat. One box. Total chaos. Professor Schrödinger has sealed a whole city in a box, and you are the cat.",

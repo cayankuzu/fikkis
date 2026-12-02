@@ -87,6 +87,9 @@ export const TROPHE_AS_CAT_ITCH_URL = "https://memode.itch.io/trophe-as-cat";
 /** parKING'in itch.io sayfası: web demosu sayfada oynar, tam sürüm aynı sayfadan Windows için indirilir. */
 export const PARKING_ITCH_URL = "https://memode.itch.io/parking";
 
+/** What's in the box?'ın itch.io sayfası: ücretsiz web demosu sayfada oynar, tam oyun aynı sayfadan Windows için indirilir. */
+export const WHATS_IN_THE_BOX_ITCH_URL = "https://memode.itch.io/whats-in-the-box";
+
 export const projects: Project[] = [
   {
     id: "mizan",
@@ -520,6 +523,43 @@ export const projects: Project[] = [
     ],
     video: "/project-previews/videos/bibish-gameplay.mp4",
     tone: "lime",
+  },
+  {
+    id: "whats-in-the-box",
+    featured: true,
+    category: "game",
+    desktopOnly: true,
+    title: "What's in the box?",
+    hook: "33.333 kapalı ayakkabı kutusu. Birinde 128 milyar dolar var; ötekilerde ne olduğunu açmadan bilemezsin.",
+    description:
+      "Loş bir depoda geçen birinci şahıs bir komedi ve hafif korku oyunu: ortada 33.333 kapalı ayakkabı kutusundan bir yığın var (web demosunda 3.333). Kutuları elle yavaş yavaş açarsın, yumruklarsın, duvara fırlatırsın ya da bir kutudan çıkan aletle girişirsin: maket bıçağı, çekiç, kazma, balta, kürek, bomba ve üç efsanevi alet; aletler kullandıkça aşınır. İçinden salatalıktan itfaiye aracına kadar gerçek boyutlu absürt 3D nesneler, fobi korkutmaları (örümcekler, böcekler, gözler, oyuncak bebekler…; her kategori kapatılabilir), yakalanacak yaratıklar ya da hiçbir şey çıkar. Aynı 5 saat içinde başlayan herkes için aynı olan tek bir kutuda 128 milyar dolar oyun parası saklı. Gerçekçi yıkım, patlamalar ve yığında çığlar; kombo çarpanı ve rütbeleriyle işleyen bir hasar faturası; zamanla tükenen el feneri, gaz lambası ve mum. Taşınabilir radyo 3D konumsal sesle çalar ve çalma listeleri, karıştırma, tekrar ve ileri sarmayla tam bir müzik çalardır: Suno ile yapılmış 142 özgün şarkı; bazı kutulardan gramofon çıkar. Ücretsiz web demosu tarayıcıda oynanır, tam oyun itch.io'dan Windows için indirilir.",
+    platform: "Web · Windows · Tek oyunculu",
+    status: "Canlı · v0.1.0",
+    role: "Bağımsız oyun tasarımı · Fizik, yıkım ve sürpriz sistemleri",
+    tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "WebGL 2"],
+    highlights: [
+      "Elle, yumrukla, duvara fırlatarak ya da aşınan aletlerle aç; patlamalar, yığında çığlar ve kombo çarpanlı hasar faturası",
+      "Aynı 5 saatte başlayan herkes için aynı yığında 128 milyar dolarlık tek kutu; 3D sesli taşınabilir radyo ve 142 özgün şarkı",
+      "Masaüstünde Forward+ ve Low'dan Ultra'ya grafik ayarları; web demosu Compatibility renderer ile 40 MB'ın altında",
+    ],
+    href: WHATS_IN_THE_BOX_ITCH_URL,
+    ctaLabel: "Demoyu web'de oyna",
+    purchase: { href: WHATS_IN_THE_BOX_ITCH_URL, label: "Tam sürümü indir", store: "itch.io" },
+    images: [
+      {
+        src: "/project-previews/whats-in-the-box-heap.jpg",
+        caption: "Yığında açılan kutular: elma, hediye paketi, yastık ve kaçan bir hayvan",
+      },
+      {
+        src: "/project-previews/whats-in-the-box-blast.jpg",
+        caption: "Patlamadan sonra yığın çöküyor: televizyon, teyp ve uçuşan kutular",
+      },
+      {
+        src: "/project-previews/whats-in-the-box-pickaxe.jpg",
+        caption: "Kutudan kazma çıktı: devrilen kutular ve işleyen hasar faturası",
+      },
+    ],
+    tone: "ink",
   },
   {
     id: "parking",

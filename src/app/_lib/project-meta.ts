@@ -279,6 +279,7 @@ const featuredOrder = [
   "trai",
   "etkinlink",
   "mrap",
+  "whats-in-the-box",
   "trophe-as-cat",
   "stresst",
   "merbut",
