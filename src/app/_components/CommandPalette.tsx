@@ -10,6 +10,7 @@ import {
   categoryLabels,
   getQuickLink,
   getStatus,
+  getSubcategoryLabel,
 } from "../_lib/project-meta";
 import { getLocalizedProjects } from "../_lib/projects-en";
 import { scoreProjects } from "../_lib/search";
@@ -172,6 +173,8 @@ export function CommandPalette({ open, onClose, projects: rawProjects }: Command
                         </span>
                         <span className="cmdSub">
                           {t.projectsSection.categories[project.category] ?? categoryLabels[project.category]}
+                          {" › "}
+                          {getSubcategoryLabel(project, locale, true)}
                           {" · "}
                           {project.tools.slice(0, 3).join(", ")}
                         </span>

@@ -590,9 +590,18 @@ ul {
 .filterBar {
   position: sticky;
   z-index: 20;
-  top: calc(var(--header-h) + 12px);
+  top: var(--header-h);
   display: flex;
-  margin-bottom: clamp(24px, 3vw, 36px);
+  padding-top: 12px;
+  padding-bottom: 14px;
+  margin-top: -12px;
+  margin-bottom: clamp(14px, 2vw, 24px);
+  background: linear-gradient(
+    to bottom,
+    var(--bg) 0%,
+    color-mix(in srgb, var(--bg) 94%, transparent) 72%,
+    transparent 100%
+  );
   pointer-events: none;
 }
 
@@ -810,7 +819,7 @@ ul {
   transform: translateX(-6%) rotate(3deg) scale(0.9);
 }
 
-.card-content .stackItem {
+.card[data-subcategory="design-publishing"] .stackItem {
   height: 80%;
   aspect-ratio: 725 / 1011;
   border-radius: 4px;
@@ -2781,34 +2790,113 @@ video.viewerMedia {
   }
 }
 
-/* 4. Curated Collections Strip */
-.collectionsBar {
+/* 4. 2-Level Hierarchical Subcategory Bar, Discipline Directory & Grouped Archive */
+.cardTaxonomy {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardTaxonomySep {
+  color: var(--accent);
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+.cardTaxonomySub {
+  color: var(--ink-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.galleryGroupHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px 20px;
+  margin-bottom: clamp(20px, 2.6vw, 30px);
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.galleryGroupHeader .galleryGroupTitle {
+  margin: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.galleryGroupSub {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  max-width: 66ch;
+}
+
+/* 2nd-level Subcategory Navigation Panel */
+.subNavPanel {
+  margin-top: -10px;
+  margin-bottom: clamp(28px, 3.6vw, 42px);
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 2px);
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.subNavBar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 10px 14px;
-  margin-bottom: clamp(24px, 3vw, 34px);
 }
 
-.collectionsLabel {
+.subNavBreadcrumb {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: var(--faint);
   font-family: var(--font-code);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
+  color: var(--muted);
   white-space: nowrap;
 }
 
-.collectionsPills {
+.subNavBreadcrumb strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.subNavRootBtn {
+  color: var(--muted);
+  transition: color 0.18s ease;
+}
+
+.subNavRootBtn:hover {
+  color: var(--accent);
+}
+
+.subNavChevron {
+  color: var(--accent);
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.subNavPills {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-.collectionPill {
+.subPill {
   display: inline-flex;
   height: 34px;
   padding: 0 13px;
@@ -2817,54 +2905,353 @@ video.viewerMedia {
   border: 1px solid var(--line);
   border-radius: 999px;
   color: var(--ink-2);
-  background: var(--surface);
+  background: var(--bg);
   font-size: 0.85rem;
-  font-weight: 500;
+  font-weight: 550;
   transition:
-    color 0.2s ease,
-    border-color 0.2s ease,
-    background-color 0.2s ease,
-    transform 0.2s var(--ease);
+    color 0.18s ease,
+    border-color 0.18s ease,
+    background-color 0.18s ease;
 }
 
-.collectionPill:hover {
+.subPill:hover {
   color: var(--ink);
   border-color: var(--line-strong);
   background: var(--surface-2);
 }
 
-.collectionDot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--faint);
-  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+.subPill[aria-pressed="true"] {
+  color: var(--ink);
+  border-color: color-mix(in srgb, var(--accent) 70%, var(--line));
+  background: color-mix(in srgb, var(--accent) 16%, var(--surface));
 }
 
-.collectionPill[aria-pressed="true"] {
+.subPill[aria-pressed="true"] .filterCount {
+  color: var(--accent);
+}
+
+.subNavContext {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding-top: 12px;
+  border-top: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+/* Interactive Discipline & Subcategory Directory (Bento 3 + 2 Symmetric Grid) */
+.directoryGrid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.directoryCard {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 2px);
+  background: var(--surface);
+  transition:
+    border-color 0.22s ease,
+    background-color 0.22s ease,
+    transform 0.3s var(--ease);
+}
+
+.directoryCard:nth-child(4),
+.directoryCard:nth-child(5) {
+  grid-column: span 3;
+}
+
+.directoryCard:hover {
+  border-color: var(--line-strong);
+  background: color-mix(in srgb, var(--surface-2) 65%, var(--surface));
+}
+
+.directoryCardTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.directoryCardIndex {
+  font-family: var(--font-code);
+  font-size: 0.72rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.directoryCardTitleBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  text-align: left;
+  transition: color 0.18s ease;
+}
+
+.directoryCardTitleBtn:hover {
+  color: var(--accent);
+}
+
+.directoryCardArrow {
+  color: var(--muted);
+  transition: transform 0.22s var(--ease), color 0.18s ease;
+}
+
+.directoryCardTitleBtn:hover .directoryCardArrow {
+  color: var(--accent);
+  transform: translateX(3px);
+}
+
+.directoryCardCount {
+  margin-left: auto;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink-2);
+  font-family: var(--font-code);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.directoryCardDesc {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.directorySubList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.directorySubChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition:
+    color 0.18s ease,
+    border-color 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.directorySubChip:hover {
   color: var(--ink);
   border-color: color-mix(in srgb, var(--accent) 65%, var(--line));
   background: color-mix(in srgb, var(--accent) 12%, var(--surface));
 }
 
-.collectionPill[aria-pressed="true"] .collectionDot {
-  background: var(--accent);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--accent) 80%, transparent);
+.directorySubChip:hover .filterCount {
+  color: var(--accent);
 }
 
-.collectionBanner {
+@media (max-width: 980px) {
+  .directoryGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .directoryCard,
+  .directoryCard:nth-child(4),
+  .directoryCard:nth-child(5) {
+    grid-column: span 1;
+  }
+  .directoryCard:nth-child(5) {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .directoryGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .directoryCard,
+  .directoryCard:nth-child(4),
+  .directoryCard:nth-child(5) {
+    grid-column: span 1;
+  }
+}
+
+/* Archive grouped cleanly by domain */
+.archiveDomainList {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(44px, 5.5vw, 68px);
+}
+
+.archiveDomainHead {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px 16px;
-  margin-bottom: clamp(22px, 3vw, 32px);
-  padding: 14px 18px;
-  border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line));
+  gap: 12px 20px;
+  margin-bottom: 22px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+  background: color-mix(in srgb, var(--surface) 70%, transparent);
+}
+
+.archiveDomainTitleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+}
+
+.archiveDomainTitle {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.archiveDomainSubs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.archiveSubLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.archiveSubLink:hover {
+  color: var(--ink);
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--line));
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+}
+
+.archiveDomainMoreBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: var(--ink-2);
-  font-size: 0.9375rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.18s ease;
+}
+
+.archiveDomainMoreBtn:hover {
+  color: var(--accent);
+}
+
+.archiveExpandRow {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.archiveExpandBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s var(--ease);
+}
+
+.archiveExpandBtn:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  color: var(--ink);
+  transform: translateY(-1px);
+}
+
+/* Subcategory Sections when viewing a Main Category */
+.subGroupList {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(44px, 5.5vw, 72px);
+}
+
+.subGroupHead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(18px, 2.4vw, 26px);
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.subGroupTitle {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.subGroupIndex {
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.subGroupTitleBtn {
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  transition: color 0.18s ease;
+}
+
+.subGroupTitleBtn:hover {
+  color: var(--accent);
+}
+
+.subGroupDesc {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
 }
 
 /* 5. Card Micro-Interactions: Crossfade, Shimmer, Tone Rim Glow & Quick-Open Pill */

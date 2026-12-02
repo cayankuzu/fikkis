@@ -10,6 +10,7 @@ import {
   categoryLabels,
   getProjectActions,
   getStatus,
+  getSubcategoryLabel,
 } from "../_lib/project-meta";
 import type { ProjectAction } from "../_lib/project-meta";
 import type { Project } from "../projects";
@@ -194,7 +195,11 @@ export function ProjectSheet({
         <div className="sheetPanel">
           <header className="sheetBar">
             <p className="sheetBarLabel">
-              <span>{t.projectsSection.categories[localizedShown.category] ?? categoryLabels[localizedShown.category]}</span>
+              <span>
+                {t.projectsSection.categories[localizedShown.category] ?? categoryLabels[localizedShown.category]}
+                {" › "}
+                {getSubcategoryLabel(localizedShown, locale)}
+              </span>
               {index >= 0 ? (
                 <span className="sheetBarCount">
                   {String(index + 1).padStart(2, "0")} /{" "}

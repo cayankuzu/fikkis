@@ -1,5 +1,9 @@
 import type { Project } from "../projects";
-import { categoryLabels } from "./project-meta";
+import {
+  categoryTaxonomy,
+  getProjectSubcategory,
+  getSubcategoryDef,
+} from "./project-meta";
 
 /**
  * Büyük/küçük harf ve Türkçe karakter farkını yok sayar: "Kepçe" ile "kepce" eşleşir.
@@ -19,10 +23,14 @@ export function normalizeForSearch(value: string) {
 type Field = { text: string; weight: number };
 
 function fieldsOf(project: Project): Field[] {
+  const catDef = categoryTaxonomy[project.category];
+  const subDef = getSubcategoryDef(getProjectSubcategory(project));
+
   return [
     { text: project.title, weight: 8 },
+    { text: `${subDef.label.tr} ${subDef.label.en} ${subDef.shortLabel.tr}`, weight: 5 },
+    { text: `${catDef.label.tr} ${catDef.label.en}`, weight: 4 },
     { text: (project.tags ?? []).join(" "), weight: 4 },
-    { text: categoryLabels[project.category], weight: 4 },
     { text: project.tools.join(" "), weight: 3 },
     { text: project.platform, weight: 2 },
     { text: project.hook, weight: 2 },

@@ -1,10 +1,9 @@
 export type ProjectCategory =
-  | "web"
-  | "mobile"
-  | "game"
   | "science"
-  | "design"
-  | "content";
+  | "game"
+  | "mobile"
+  | "web"
+  | "design";
 
 export type ProjectTone =
   | "amber"
@@ -1505,8 +1504,7 @@ export const projects: Project[] = [
   },
   {
     id: "atkafasi",
-    featured: true,
-    category: "content",
+    category: "design",
     title: "AtKafası Fanzin",
     hook: "Bağımsız fikirlerin, illüstrasyonların ve sokak kültürünün çarpıştığı basılı ve dijital kültür fanzini.",
     description:

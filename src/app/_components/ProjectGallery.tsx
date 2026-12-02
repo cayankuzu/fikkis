@@ -10,67 +10,38 @@ import {
   arrangeProjects,
   categoryLabels,
   categoryOrder,
+  categoryTaxonomy,
+  getCategorySubcategories,
+  getProjectSubcategory,
   getQuickLink,
   getStatus,
+  getSubcategoryDef,
+  getSubcategoryLabel,
+  groupProjectsByCategory,
+  groupProjectsBySubcategory,
+  sortByPriority,
+  type ProjectSubcategory,
 } from "../_lib/project-meta";
 import { getLocalizedProjects } from "../_lib/projects-en";
 import { scoreProjects } from "../_lib/search";
 import type { Project, ProjectCategory } from "../projects";
 import {
+  IconArrowRight,
   IconArrowUpRight,
   IconClose,
   IconGithub,
   IconGridView,
   IconListView,
   IconSearch,
-  IconSpark,
 } from "./icons";
 import { ProjectCard } from "./ProjectCard";
 import { ProjectSheet } from "./ProjectSheet";
 
 export type FilterValue = "all" | ProjectCategory;
 type ViewMode = "grid" | "list";
-type CollectionId =
-  | "trilogy"
-  | "webgl3d"
-  | "narrative"
-  | "aiAndCv"
-  | "godotAndHardware"
-  | "openSource";
 
 const HASH_PREFIX = "#proje-";
-
-const CURATED_COLLECTIONS: Record<CollectionId, string[]> = {
-  trilogy: ["event-horizon", "life-of-a-photon", "pulse-plus", "simulab"],
-  webgl3d: [
-    "event-horizon",
-    "life-of-a-photon",
-    "simulab",
-    "battle-ground",
-    "strolly",
-    "dream-of-the-photo",
-    "audioroom",
-    "desain",
-    "bibish",
-    "remember",
-  ],
-  narrative: ["strolly", "dream-of-the-photo", "audioroom", "remember"],
-  aiAndCv: ["beatter", "trai", "mrap", "jump-analysis"],
-  godotAndHardware: ["pulse-plus", "whats-in-the-box", "trophe-as-cat", "stresst", "kepce-operatoru"],
-  openSource: [
-    "mizan",
-    "how-to-spend-128b",
-    "pulse-plus",
-    "event-horizon",
-    "life-of-a-photon",
-    "simulab",
-    "beatter",
-    "battle-ground",
-    "strolly",
-    "dream-of-the-photo",
-    "cayan-kuzu-cv",
-  ],
-};
+const ARCHIVE_PREVIEW_LIMIT = 6;
 
 function isTypingTarget(target: EventTarget | null) {
   return (
@@ -89,7 +60,7 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
   const projects = getLocalizedProjects(rawProjects, locale);
 
   const [filter, setFilter] = useState<FilterValue>("all");
-  const [collection, setCollection] = useState<CollectionId | null>(null);
+  const [subcategory, setSubcategory] = useState<ProjectSubcategory | null>(null);
   const [viewMode, setViewMode] = useState<ViewMode>("grid");
   const [query, setQuery] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
@@ -104,7 +75,7 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
   if (externalFilter && externalFilter.nonce !== prevExternalNonce) {
     setPrevExternalNonce(externalFilter.nonce);
     if (filter !== externalFilter.value) setFilter(externalFilter.value);
-    if (collection !== null) setCollection(null);
+    if (subcategory !== null) setSubcategory(null);
   }
 
   const hash = useLocationHash();
@@ -139,19 +110,52 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
       result[project.category] += 1;
       return result;
     },
-    { all: 0, web: 0, mobile: 0, game: 0, science: 0, design: 0, content: 0 },
+    { all: 0, science: 0, game: 0, mobile: 0, web: 0, design: 0 },
   );
 
+  // Tüm projelerin (arama olmadan) kategori & alt kategori sayıları — dizin kartları için
+  const fullCategoryCounts = projects.reduce<Record<ProjectCategory, number>>(
+    (result, project) => {
+      result[project.category] += 1;
+      return result;
+    },
+    { science: 0, game: 0, mobile: 0, web: 0, design: 0 },
+  );
+
+  const fullSubCounts = projects.reduce<Record<string, number>>((result, project) => {
+    const sub = getProjectSubcategory(project);
+    result[sub] = (result[sub] ?? 0) + 1;
+    return result;
+  }, {});
+
+  // Aktif kategorinin alt kategori listesi ve dinamik sayıları
+  const activeCategoryDefs = filter !== "all" ? getCategorySubcategories(filter) : [];
+  const categoryPool =
+    filter === "all" ? pool : sortByPriority(pool.filter((p) => p.category === filter));
+
+  const subCounts = categoryPool.reduce<Record<string, number>>((result, project) => {
+    const sub = getProjectSubcategory(project);
+    result[sub] = (result[sub] ?? 0) + 1;
+    return result;
+  }, {});
+
   const visibleProjects = (() => {
-    if (collection) {
-      const ids = CURATED_COLLECTIONS[collection];
-      const byId = new Map(pool.map((p) => [p.id, p]));
-      return ids.map((id) => byId.get(id)).filter((p): p is Project => Boolean(p));
+    if (filter === "all") return pool;
+    if (subcategory) {
+      return categoryPool.filter((p) => getProjectSubcategory(p) === subcategory);
     }
-    return filter === "all" ? pool : pool.filter((project) => project.category === filter);
+    return categoryPool;
   })();
 
-  const showGroups = filter === "all" && !collection && !isSearching;
+  const showHomeLayout = filter === "all" && !isSearching;
+  const showSubcategoryGroups = filter !== "all" && !subcategory && !isSearching;
+
+  const subcategoryGroups =
+    filter !== "all" && !subcategory && !isSearching
+      ? groupProjectsBySubcategory(filter, categoryPool)
+      : [];
+
+  const archiveCategoryGroups = showHomeLayout ? groupProjectsByCategory(archive) : [];
 
   const navigationList =
     activeProject && visibleProjects.includes(activeProject)
@@ -213,20 +217,24 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
   };
 
   const handleFilter = (value: FilterValue) => {
-    setCollection(null);
     setFilter(value);
+    setSubcategory(null);
     scrollToGalleryTop("smooth");
   };
 
-  const handleCollection = (id: CollectionId) => {
-    setFilter("all");
-    setCollection((current) => (current === id ? null : id));
+  const handleSelectPath = (cat: ProjectCategory, sub: ProjectSubcategory | null = null) => {
+    setFilter(cat);
+    setSubcategory(sub);
+    scrollToGalleryTop("smooth");
+  };
+
+  const handleSubcategory = (sub: ProjectSubcategory | null) => {
+    setSubcategory(sub);
     scrollToGalleryTop("smooth");
   };
 
   const handleQuery = (value: string) => {
     setQuery(value);
-    if (value.trim()) setCollection(null);
     scrollToGalleryTop("instant");
   };
 
@@ -263,13 +271,16 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
   };
 
   const showAllCategories = () => {
-    setCollection(null);
     setFilter("all");
+    setSubcategory(null);
     inputRef.current?.focus();
   };
 
   const searchActive = searchOpen || isSearching;
   const otherCategoryMatches = filter !== "all" && isSearching ? counts.all : 0;
+
+  const activeCategoryDef = filter !== "all" ? categoryTaxonomy[filter] : null;
+  const activeSubDef = subcategory ? getSubcategoryDef(subcategory) : null;
 
   const renderListRows = (items: Project[]) => (
     <div className="projectList">
@@ -292,6 +303,8 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
                   <strong>{project.title}</strong>
                   <span className="listRowCat">
                     {t.projectsSection.categories[project.category] ?? categoryLabels[project.category]}
+                    {" › "}
+                    {getSubcategoryLabel(project, locale, true)}
                   </span>
                   <span className={`status status-${status.tone}`}>{status.label}</span>
                 </span>
@@ -335,52 +348,21 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
     </div>
   );
 
-  const collectionItems: { id: CollectionId; title: string; note: string; count: number }[] = [
-    {
-      id: "trilogy",
-      title: t.projectsSection.collections.trilogy.title,
-      note: t.projectsSection.collections.trilogy.note,
-      count: CURATED_COLLECTIONS.trilogy.length,
-    },
-    {
-      id: "webgl3d",
-      title: t.projectsSection.collections.webgl3d.title,
-      note: t.projectsSection.collections.webgl3d.note,
-      count: CURATED_COLLECTIONS.webgl3d.length,
-    },
-    {
-      id: "narrative",
-      title: t.projectsSection.collections.narrative.title,
-      note: t.projectsSection.collections.narrative.note,
-      count: CURATED_COLLECTIONS.narrative.length,
-    },
-    {
-      id: "aiAndCv",
-      title: t.projectsSection.collections.aiAndCv.title,
-      note: t.projectsSection.collections.aiAndCv.note,
-      count: CURATED_COLLECTIONS.aiAndCv.length,
-    },
-    {
-      id: "godotAndHardware",
-      title: t.projectsSection.collections.godotAndHardware.title,
-      note: t.projectsSection.collections.godotAndHardware.note,
-      count: CURATED_COLLECTIONS.godotAndHardware.length,
-    },
-    {
-      id: "openSource",
-      title: t.projectsSection.collections.openSource.title,
-      note: t.projectsSection.collections.openSource.note,
-      count: CURATED_COLLECTIONS.openSource.length,
-    },
-  ];
-
-  const activeCollectionMeta = collection
-    ? collectionItems.find((item) => item.id === collection) ?? null
-    : null;
+  const renderGridOrList = (items: Project[], titleAs: "h3" | "h4" = "h4") =>
+    viewMode === "list" ? (
+      renderListRows(items)
+    ) : (
+      <div className="grid">
+        {items.map((project) => (
+          <ProjectCard key={project.id} project={project} onOpen={handleOpen} titleAs={titleAs} />
+        ))}
+      </div>
+    );
 
   return (
     <>
       <div className="gallery" ref={sectionRef}>
+        {/* 1. SEVİYE: ANA KATEGORİ FİLTRE ÇUBUĞU (STICKY) */}
         <div className="filterBar">
           <div
             className="filters"
@@ -392,7 +374,7 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
                 key={item.value}
                 type="button"
                 className="filter"
-                aria-pressed={!collection && filter === item.value}
+                aria-pressed={filter === item.value}
                 onClick={() => handleFilter(item.value)}
               >
                 {item.label}
@@ -484,35 +466,80 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
           </p>
         </div>
 
-        {/* Küratörlü Koleksiyon Şeridi */}
-        <div className="collectionsBar" role="group" aria-label={t.projectsSection.collections.label}>
-          <span className="collectionsLabel">
-            <IconSpark size={13} />
-            {t.projectsSection.collections.label}
-          </span>
-          <div className="collectionsPills">
-            {collectionItems.map((col) => (
-              <button
-                key={col.id}
-                type="button"
-                className="collectionPill"
-                aria-pressed={collection === col.id}
-                onClick={() => handleCollection(col.id)}
-              >
-                <span className="collectionDot" aria-hidden="true" />
-                <span>{col.title}</span>
-                <span className="filterCount">{col.count}</span>
-              </button>
-            ))}
-          </div>
-        </div>
+        {/* 2. SEVİYE: BAĞLAMA DUYARLI ALT KATEGORİ ÇUBUĞU (Ana kategori seçilince açılır) */}
+        {filter !== "all" && activeCategoryDef ? (
+          <div className="subNavPanel">
+            <div
+              className="subNavBar"
+              role="group"
+              aria-label={t.projectsSection.groups.subFilterAria}
+            >
+              <span className="subNavBreadcrumb">
+                <button
+                  type="button"
+                  className="subNavRootBtn"
+                  onClick={() => handleFilter("all")}
+                >
+                  {t.projectsSection.allFilter}
+                </button>
+                <span className="subNavChevron" aria-hidden="true">›</span>
+                <strong>{activeCategoryDef.label[locale]}</strong>
+                <span className="subNavChevron" aria-hidden="true">›</span>
+              </span>
 
-        {activeCollectionMeta ? (
-          <div className="collectionBanner">
-            <p>{activeCollectionMeta.note}</p>
-            <button type="button" className="textButton" onClick={() => setCollection(null)}>
-              {t.projectsSection.allFilter} ({counts.all})
-            </button>
+              <div className="subNavPills">
+                <button
+                  type="button"
+                  className="subPill"
+                  aria-pressed={subcategory === null}
+                  onClick={() => handleSubcategory(null)}
+                >
+                  <span>{t.projectsSection.groups.allSubcategories}</span>
+                  <span className="filterCount">{categoryPool.length}</span>
+                </button>
+                {activeCategoryDefs.map((sub) => {
+                  const subCount = subCounts[sub.id] ?? 0;
+                  if (isSearching && subCount === 0) return null;
+                  return (
+                    <button
+                      key={sub.id}
+                      type="button"
+                      className="subPill"
+                      aria-pressed={subcategory === sub.id}
+                      onClick={() => handleSubcategory(sub.id)}
+                    >
+                      <span>{sub.label[locale]}</span>
+                      <span className="filterCount">{subCount}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="subNavContext">
+              <p>
+                {activeSubDef
+                  ? activeSubDef.description[locale]
+                  : activeCategoryDef.description[locale]}
+              </p>
+              {activeSubDef ? (
+                <button
+                  type="button"
+                  className="textButton"
+                  onClick={() => handleSubcategory(null)}
+                >
+                  {t.projectsSection.groups.backToCategory(activeCategoryDef.label[locale])} ({categoryPool.length})
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  className="textButton"
+                  onClick={() => handleFilter("all")}
+                >
+                  {t.projectsSection.groups.backToAll} ({counts.all})
+                </button>
+              )}
+            </div>
           </div>
         ) : null}
 
@@ -524,7 +551,9 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
                   searchText,
                   visibleProjects.length,
                   filter !== "all"
-                    ? t.projectsSection.categories[filter] ?? categoryLabels[filter]
+                    ? activeSubDef
+                      ? `${activeCategoryDef?.label[locale]} › ${activeSubDef.label[locale]}`
+                      : activeCategoryDef?.label[locale]
                     : undefined,
                 )}
               </span>
@@ -534,61 +563,192 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
             </p>
           ) : null}
 
-          {showGroups ? (
-            viewMode === "list" ? (
-              <>
-                <section className="galleryGroup" aria-labelledby="group-featured">
-                  <h3 className="galleryGroupTitle" id="group-featured">
-                    {t.projectsSection.groups.featured}
-                    <span className="filterCount">{featured.length}</span>
-                  </h3>
-                  {renderListRows(featured)}
-                </section>
-                <section className="galleryGroup" aria-labelledby="group-archive">
-                  <h3 className="galleryGroupTitle" id="group-archive">
-                    {t.projectsSection.groups.archive}
-                    <span className="filterCount">{archive.length}</span>
-                  </h3>
-                  {renderListRows(archive)}
-                </section>
-              </>
-            ) : (
-              <>
-                <section className="galleryGroup" aria-labelledby="group-featured">
-                  <h3 className="galleryGroupTitle" id="group-featured">
-                    {t.projectsSection.groups.featured}
-                    <span className="filterCount">{featured.length}</span>
-                  </h3>
-                  <div className="grid">
-                    {featured.map((project) => (
-                      <ProjectCard key={project.id} project={project} onOpen={handleOpen} titleAs="h4" />
-                    ))}
+          {showHomeLayout ? (
+            <>
+              {/* BÖLÜM 1: ÖNE ÇIKAN 9 AMİRAL GEMİSİ (3×3 VİTRİN) */}
+              <section className="galleryGroup" aria-labelledby="group-featured">
+                <div className="galleryGroupHeader">
+                  <div>
+                    <h3 className="galleryGroupTitle" id="group-featured">
+                      {t.projectsSection.groups.featured}
+                      <span className="filterCount">{featured.length}</span>
+                    </h3>
+                    <p className="galleryGroupSub">{t.projectsSection.groups.featuredSub}</p>
                   </div>
-                </section>
+                </div>
+                {renderGridOrList(featured, "h4")}
+              </section>
 
-                <section className="galleryGroup" aria-labelledby="group-archive">
-                  <h3 className="galleryGroupTitle" id="group-archive">
-                    {t.projectsSection.groups.archive}
-                    <span className="filterCount">{archive.length}</span>
-                  </h3>
-                  <div className="grid">
-                    {archive.map((project) => (
-                      <ProjectCard key={project.id} project={project} onOpen={handleOpen} titleAs="h4" />
-                    ))}
+              {/* BÖLÜM 2: İNTERAKTİF KATEGORİ & ALT-KATEGORİ DİZİNİ */}
+              <section className="galleryGroup directorySection" aria-labelledby="group-directory">
+                <div className="galleryGroupHeader">
+                  <div>
+                    <h3 className="galleryGroupTitle" id="group-directory">
+                      {t.projectsSection.groups.directory}
+                      <span className="filterCount">{categoryOrder.length}</span>
+                    </h3>
+                    <p className="galleryGroupSub">{t.projectsSection.groups.directorySub}</p>
                   </div>
+                </div>
+
+                <div className="directoryGrid">
+                  {categoryOrder.map((catId, idx) => {
+                    const catDef = categoryTaxonomy[catId];
+                    const totalInCat = fullCategoryCounts[catId];
+                    return (
+                      <div key={catId} className="directoryCard">
+                        <div className="directoryCardTop">
+                          <span className="directoryCardIndex">
+                            {String(idx + 1).padStart(2, "0")}
+                          </span>
+                          <button
+                            type="button"
+                            className="directoryCardTitleBtn"
+                            onClick={() => handleSelectPath(catId, null)}
+                          >
+                            <span>{catDef.label[locale]}</span>
+                            <IconArrowRight size={15} className="directoryCardArrow" />
+                          </button>
+                          <span className="directoryCardCount">{totalInCat}</span>
+                        </div>
+                        <p className="directoryCardDesc">{catDef.description[locale]}</p>
+                        <div className="directorySubList">
+                          {catDef.subcategories.map((sub) => {
+                            const subCount = fullSubCounts[sub.id] ?? 0;
+                            if (subCount === 0) return null;
+                            return (
+                              <button
+                                key={sub.id}
+                                type="button"
+                                className="directorySubChip"
+                                onClick={() => handleSelectPath(catId, sub.id)}
+                              >
+                                <span>{sub.label[locale]}</span>
+                                <span className="filterCount">{subCount}</span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </section>
+
+              {/* BÖLÜM 3: ALANA GÖRE DÜZENLİ ARŞİV */}
+              <section className="galleryGroup" aria-labelledby="group-archive">
+                <div className="galleryGroupHeader">
+                  <div>
+                    <h3 className="galleryGroupTitle" id="group-archive">
+                      {t.projectsSection.groups.archive}
+                      <span className="filterCount">{archive.length}</span>
+                    </h3>
+                    <p className="galleryGroupSub">{t.projectsSection.groups.archiveSub}</p>
+                  </div>
+                </div>
+
+                <div className="archiveDomainList">
+                  {archiveCategoryGroups.map(({ def, items }) => {
+                    const totalInCat = fullCategoryCounts[def.id];
+                    const limit =
+                      viewMode === "grid" && items.length > ARCHIVE_PREVIEW_LIMIT + 1
+                        ? ARCHIVE_PREVIEW_LIMIT
+                        : items.length;
+                    const shownItems = items.slice(0, limit);
+                    const remaining = items.length - shownItems.length;
+
+                    return (
+                      <div key={def.id} className="archiveDomainBlock">
+                        <div className="archiveDomainHead">
+                          <div className="archiveDomainTitleRow">
+                            <h4 className="archiveDomainTitle">
+                              {def.label[locale]}
+                              <span className="filterCount">{items.length}</span>
+                            </h4>
+                            <div className="archiveDomainSubs">
+                              {def.subcategories.map((sub) => {
+                                const subCount = fullSubCounts[sub.id] ?? 0;
+                                if (subCount === 0) return null;
+                                return (
+                                  <button
+                                    key={sub.id}
+                                    type="button"
+                                    className="archiveSubLink"
+                                    onClick={() => handleSelectPath(def.id, sub.id)}
+                                  >
+                                    {sub.shortLabel[locale]}
+                                    <span className="filterCount">{subCount}</span>
+                                  </button>
+                                );
+                              })}
+                            </div>
+                          </div>
+
+                          <button
+                            type="button"
+                            className="archiveDomainMoreBtn"
+                            onClick={() => handleSelectPath(def.id, null)}
+                          >
+                            <span>{t.projectsSection.groups.viewAllInCategory(def.label[locale], totalInCat)}</span>
+                            <IconArrowRight size={14} />
+                          </button>
+                        </div>
+
+                        {renderGridOrList(shownItems, "h4")}
+
+                        {remaining > 0 ? (
+                          <div className="archiveExpandRow">
+                            <button
+                              type="button"
+                              className="archiveExpandBtn"
+                              onClick={() => handleSelectPath(def.id, null)}
+                            >
+                              <span>
+                                {t.projectsSection.groups.moreInCategory(remaining, def.label[locale])}
+                              </span>
+                              <IconArrowRight size={15} />
+                            </button>
+                          </div>
+                        ) : null}
+                      </div>
+                    );
+                  })}
+                </div>
+              </section>
+            </>
+          ) : showSubcategoryGroups && subcategoryGroups.length > 0 ? (
+            /* ANA KATEGORİ SEÇİLİ + ALT KATEGORİ TÜMÜ: ALT KATEGORİLERE BÖLÜNMÜŞ NET GÖRÜNÜM */
+            <div className="subGroupList">
+              {subcategoryGroups.map(({ def, items }, idx) => (
+                <section
+                  key={def.id}
+                  className="subGroupBlock"
+                  aria-labelledby={`subgroup-${def.id}`}
+                >
+                  <div className="subGroupHead">
+                    <div>
+                      <h3 className="subGroupTitle" id={`subgroup-${def.id}`}>
+                        <span className="subGroupIndex">
+                          {String(idx + 1).padStart(2, "0")}
+                        </span>
+                        <button
+                          type="button"
+                          className="subGroupTitleBtn"
+                          onClick={() => handleSubcategory(def.id)}
+                        >
+                          {def.label[locale]}
+                        </button>
+                        <span className="filterCount">{items.length}</span>
+                      </h3>
+                      <p className="subGroupDesc">{def.description[locale]}</p>
+                    </div>
+                  </div>
+                  {renderGridOrList(items, "h4")}
                 </section>
-              </>
-            )
+              ))}
+            </div>
           ) : visibleProjects.length ? (
-            viewMode === "list" ? (
-              renderListRows(visibleProjects)
-            ) : (
-              <div className="grid">
-                {visibleProjects.map((project) => (
-                  <ProjectCard key={project.id} project={project} onOpen={handleOpen} />
-                ))}
-              </div>
-            )
+            renderGridOrList(visibleProjects, "h3")
           ) : (
             <div className="searchEmpty">
               <strong>{t.projectsSection.search.emptyTitle}</strong>

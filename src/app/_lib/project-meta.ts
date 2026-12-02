@@ -1,32 +1,472 @@
 import { documents } from "../documents";
 import type { Project, ProjectCategory } from "../projects";
 
+export type ProjectSubcategory =
+  | "science-labs"
+  | "science-research"
+  | "science-hardware"
+  | "game-pc"
+  | "game-3d-ai"
+  | "game-story"
+  | "game-board"
+  | "game-arcade"
+  | "mobile-store"
+  | "mobile-android"
+  | "mobile-prototype"
+  | "web-tools"
+  | "web-apps"
+  | "web-worlds"
+  | "design-publishing"
+  | "design-visuals";
+
+export type SubcategoryDef = {
+  id: ProjectSubcategory;
+  category: ProjectCategory;
+  label: { tr: string; en: string };
+  shortLabel: { tr: string; en: string };
+  description: { tr: string; en: string };
+};
+
+export type CategoryDef = {
+  id: ProjectCategory;
+  label: { tr: string; en: string };
+  plural: { tr: string; en: string };
+  description: { tr: string; en: string };
+  subcategories: SubcategoryDef[];
+};
+
 export const categoryOrder: ProjectCategory[] = [
-  "web",
-  "mobile",
-  "game",
   "science",
+  "game",
+  "mobile",
+  "web",
   "design",
-  "content",
 ];
 
+export const categoryTaxonomy: Record<ProjectCategory, CategoryDef> = {
+  science: {
+    id: "science",
+    label: { tr: "Bilim & Fizik", en: "Science & Physics" },
+    plural: { tr: "Bilim ve fizik çalışmaları", en: "Science & physics works" },
+    description: {
+      tr: "Doğrulanmış 3B fizik laboratuvarları, akademik araştırmalar ve elektronik donanım maketleri.",
+      en: "Verified 3D physics laboratories, academic research, and electronic hardware prototypes.",
+    },
+    subcategories: [
+      {
+        id: "science-labs",
+        category: "science",
+        label: { tr: "İnteraktif Laboratuvarlar", en: "Interactive Labs" },
+        shortLabel: { tr: "İnteraktif Lab", en: "Interactive Lab" },
+        description: {
+          tr: "Tarayıcıda gerçek fizik denklemleriyle çalışan, doğrulanmış 3B/2B simülasyon laboratuvarları.",
+          en: "Verified 3D/2D interactive laboratories running real physics equations in the browser.",
+        },
+      },
+      {
+        id: "science-research",
+        category: "science",
+        label: { tr: "Akademik & Araştırma", en: "Academic & Research" },
+        shortLabel: { tr: "Akademik", en: "Research" },
+        description: {
+          tr: "TÜBİTAK 2209-A önerisi, sayısal analiz posteri, makine öğrenmesi ve fizik sunumları.",
+          en: "TÜBİTAK proposal, numerical analysis poster, machine learning study, and physics talks.",
+        },
+      },
+      {
+        id: "science-hardware",
+        category: "science",
+        label: { tr: "Donanım & Elektronik", en: "Hardware & Electronics" },
+        shortLabel: { tr: "Donanım", en: "Hardware" },
+        description: {
+          tr: "Arduino ve servo motorlarla üretilen fiziksel elektronik maket çalışmaları.",
+          en: "Physical electronics and mechatronics models built with Arduino and servos.",
+        },
+      },
+    ],
+  },
+  game: {
+    id: "game",
+    label: { tr: "Oyunlar", en: "Games" },
+    plural: { tr: "Oyunlar ve etkileşimli hikâyeler", en: "Games & interactive stories" },
+    description: {
+      tr: "PC/Windows oyunlarından AI destekli 3B deneyimlere, etkileşimli hikâyelerden mobil/web mini oyunlara.",
+      en: "From downloadable PC/Windows releases and 3D AI sandboxes to interactive stories and browser/mobile mini games.",
+    },
+    subcategories: [
+      {
+        id: "game-pc",
+        category: "game",
+        label: { tr: "PC & Windows", en: "PC & Windows" },
+        shortLabel: { tr: "PC · Windows", en: "PC · Windows" },
+        description: {
+          tr: "Windows indirilebilir tam sürümü ve web demosu bulunan kapsamlı masaüstü oyunları (itch.io / Godot).",
+          en: "Full desktop games for Windows (itch.io / Godot) with playable browser demos.",
+        },
+      },
+      {
+        id: "game-3d-ai",
+        category: "game",
+        label: { tr: "Web 3B, AI & Sandbox", en: "Web 3D, AI & Sandbox" },
+        shortLabel: { tr: "Web 3B & AI", en: "Web 3D & AI" },
+        description: {
+          tr: "Bilgisayarlı görü, SHA-256 doğrulama ve 3B taktik sandbox odaklı deneysel oyunlar.",
+          en: "Experimental games built with computer vision, SHA-256 verification, and 3D tactical sandboxes.",
+        },
+      },
+      {
+        id: "game-story",
+        category: "game",
+        label: { tr: "Etkileşimli Hikâye", en: "Interactive Stories" },
+        shortLabel: { tr: "Hikâye", en: "Story" },
+        description: {
+          tr: "Masaüstü ve mobilde kaydırarak ya da yürüyerek keşfedilen üç boyutlu kısa hikâyeler.",
+          en: "Playable 3D short stories explored by scrolling or walking on desktop and mobile.",
+        },
+      },
+      {
+        id: "game-board",
+        category: "game",
+        label: { tr: "Kart, Masa & Kelime", en: "Card, Board & Word" },
+        shortLabel: { tr: "Web/Mobil · Masa", en: "Web/Mobile · Board" },
+        description: {
+          tr: "Hem masaüstü hem mobil tarayıcıda anında oynanan kart, masa ve kelime oyunları.",
+          en: "Instant-play card, board, and word games for both mobile and desktop browsers.",
+        },
+      },
+      {
+        id: "game-arcade",
+        category: "game",
+        label: { tr: "Mini Arcade", en: "Mini Arcade" },
+        shortLabel: { tr: "Web/Mobil · Arcade", en: "Web/Mobile · Arcade" },
+        description: {
+          tr: "Hem masaüstü hem mobil tarayıcıda hızlı refleks ve yüksek skor odaklı arcade oyunları.",
+          en: "Fast-paced reflex and high-score arcade mini games for mobile and desktop browsers.",
+        },
+      },
+    ],
+  },
+  mobile: {
+    id: "mobile",
+    label: { tr: "Mobil", en: "Mobile" },
+    plural: { tr: "Mobil uygulamalar", en: "Mobile applications" },
+    description: {
+      tr: "App Store ve Google Play'de yayında ürünler, Android özel donanım yazılımı ve UI/UX prototipleri.",
+      en: "Live App Store & Google Play products, custom Android hardware software, and UI/UX prototypes.",
+    },
+    subcategories: [
+      {
+        id: "mobile-store",
+        category: "mobile",
+        label: { tr: "App Store & Google Play", en: "App Store & Google Play" },
+        shortLabel: { tr: "iOS & Android", en: "iOS & Android" },
+        description: {
+          tr: "Hem iOS hem Android uygulama mağazalarında yayına çıkmış uçtan uca mobil ürünler.",
+          en: "End-to-end mobile applications published live on both the App Store and Google Play.",
+        },
+      },
+      {
+        id: "mobile-android",
+        category: "mobile",
+        label: { tr: "Android Özel / APK", en: "Android Custom / APK" },
+        shortLabel: { tr: "Android · APK", en: "Android · APK" },
+        description: {
+          tr: "Galaxy Z Flip kapak ekranı gibi özel donanımlar için geliştirilmiş yerli Android uygulamaları.",
+          en: "Native Android software built specifically for foldable cover screens like Galaxy Z Flip.",
+        },
+      },
+      {
+        id: "mobile-prototype",
+        category: "mobile",
+        label: { tr: "Tasarım & Prototip", en: "UI/UX Prototype" },
+        shortLabel: { tr: "Prototip", en: "Prototype" },
+        description: {
+          tr: "Etkileşimli Figma akışları ve erken aşama mobil ürün tasarımları.",
+          en: "Interactive Figma flows and early-stage mobile product concepts.",
+        },
+      },
+    ],
+  },
+  web: {
+    id: "web",
+    label: { tr: "Web & Araçlar", en: "Web & Tools" },
+    plural: { tr: "Web ürünleri ve deneyimler", en: "Web products & experiences" },
+    description: {
+      tr: "Etkileşimli ölçüm/veri araçları, AI ve harita uygulamaları ile 3B web dünyaları.",
+      en: "Interactive metrology & data tools, AI/map web applications, and 3D browser worlds.",
+    },
+    subcategories: [
+      {
+        id: "web-tools",
+        category: "web",
+        label: { tr: "Etkileşimli Araç & Veri", en: "Interactive Tools & Data" },
+        shortLabel: { tr: "Araç & Veri", en: "Tools & Data" },
+        description: {
+          tr: "Algı kalibrasyonu, 1:1 ölçekli veri görselleştirme ve baskı uyumlu canlı web sistemleri.",
+          en: "Perception calibration, true-scale interactive data experiences, and print-ready web systems.",
+        },
+      },
+      {
+        id: "web-apps",
+        category: "web",
+        label: { tr: "Yapay Zekâ, Harita & Ürün", en: "AI, Maps & Apps" },
+        shortLabel: { tr: "AI & Harita", en: "AI & Maps" },
+        description: {
+          tr: "Üretken AI sanal prova, 3B iç mekân editörü ve harita tabanlı web ürünleri.",
+          en: "Generative AI virtual try-on, 3D interior editor, and map-driven social web products.",
+        },
+      },
+      {
+        id: "web-worlds",
+        category: "web",
+        label: { tr: "3B Dünyalar & Kısa Film", en: "3D Worlds & Short Film" },
+        shortLabel: { tr: "3B Dünyalar", en: "3D Worlds" },
+        description: {
+          tr: "Müzik albümlerini 3B evrenlere çeviren sahneler ve tarayıcıda akan gerçek zamanlı kısa film.",
+          en: "Walkable 3D music album worlds and a real-time cinematic short film in the browser.",
+        },
+      },
+    ],
+  },
+  design: {
+    id: "design",
+    label: { tr: "Tasarım & Yayın", en: "Design & Publishing" },
+    plural: { tr: "Tasarım ve bağımsız yayınlar", en: "Design & independent publishing" },
+    description: {
+      tr: "Bağımsız kültür fanzini, illüstrasyon sticker serisi, 28 sayfalık yatırımcı sunumu ve tanıtım görselleri.",
+      en: "Independent cultural zine, sticker series, 28-page investor deck, and visual campaign assets.",
+    },
+    subcategories: [
+      {
+        id: "design-publishing",
+        category: "design",
+        label: { tr: "Bağımsız Yayın & Fanzin", en: "Zine & Publishing" },
+        shortLabel: { tr: "Fanzin & Baskı", en: "Zine & Print" },
+        description: {
+          tr: "Basılı ve dijital AtKafası Fanzin sayıları ile 18 parçalık özel sticker serisi.",
+          en: "Print and digital AtKafası Zine issues alongside its 18-piece illustrated sticker collection.",
+        },
+      },
+      {
+        id: "design-visuals",
+        category: "design",
+        label: { tr: "Sunum, Poster & Görsel", en: "Decks, Posters & Visuals" },
+        shortLabel: { tr: "Sunum & Görsel", en: "Decks & Visuals" },
+        description: {
+          tr: "Yatırımcı sunumları, ürün tanıtım videoları, broşürler ve kampanya posterleri.",
+          en: "Investor pitch decks, promo video templates, flyers, and campaign posters.",
+        },
+      },
+    ],
+  },
+};
+
 export const categoryLabels: Record<ProjectCategory, string> = {
-  web: "Web",
-  mobile: "Mobil",
-  game: "Oyun",
-  science: "Bilim",
-  design: "Tasarım",
-  content: "Yayın",
+  science: categoryTaxonomy.science.label.tr,
+  game: categoryTaxonomy.game.label.tr,
+  mobile: categoryTaxonomy.mobile.label.tr,
+  web: categoryTaxonomy.web.label.tr,
+  design: categoryTaxonomy.design.label.tr,
 };
 
 export const categoryPluralLabels: Record<ProjectCategory, string> = {
-  web: "Web ürünleri",
-  mobile: "Mobil uygulamalar",
-  game: "Oyunlar",
-  science: "Bilim çalışmaları",
-  design: "Tasarım işleri",
-  content: "Bağımsız yayın",
+  science: categoryTaxonomy.science.plural.tr,
+  game: categoryTaxonomy.game.plural.tr,
+  mobile: categoryTaxonomy.mobile.plural.tr,
+  web: categoryTaxonomy.web.plural.tr,
+  design: categoryTaxonomy.design.plural.tr,
 };
+
+const allSubcategoriesMap: Record<ProjectSubcategory, SubcategoryDef> = Object.values(
+  categoryTaxonomy,
+)
+  .flatMap((cat) => cat.subcategories)
+  .reduce(
+    (acc, sub) => {
+      acc[sub.id] = sub;
+      return acc;
+    },
+    {} as Record<ProjectSubcategory, SubcategoryDef>,
+  );
+
+/** Her projenin kesin alt kategorisi. */
+export const projectSubcategoryMap: Record<string, ProjectSubcategory> = {
+  // Bilim & Fizik — İnteraktif Laboratuvarlar
+  "event-horizon": "science-labs",
+  "life-of-a-photon": "science-labs",
+  simulab: "science-labs",
+  "pulse-plus": "science-labs",
+  // Bilim & Fizik — Akademik & Araştırma
+  "dyson-ring": "science-research",
+  "damped-oscillator": "science-research",
+  "quantum-entanglement": "science-research",
+  "general-relativity": "science-research",
+  "jump-analysis": "science-research",
+  // Bilim & Fizik — Donanım & Elektronik
+  "kepce-operatoru": "science-hardware",
+
+  // Oyunlar — PC & Windows
+  "whats-in-the-box": "game-pc",
+  parking: "game-pc",
+  "trophe-as-cat": "game-pc",
+  merbut: "game-pc",
+  stresst: "game-pc",
+  // Oyunlar — Web 3B, AI & Sandbox
+  beatter: "game-3d-ai",
+  "battle-ground": "game-3d-ai",
+  bibish: "game-3d-ai",
+  // Oyunlar — Etkileşimli Hikâye
+  strolly: "game-story",
+  "dream-of-the-photo": "game-story",
+  // Oyunlar — Kart, Masa & Kelime (Web + Mobil)
+  asmaca: "game-board",
+  "son-40-saniye": "game-board",
+  "card-race": "game-board",
+  battleship: "game-board",
+  "old-maid": "game-board",
+  tictactoe: "game-board",
+  // Oyunlar — Mini Arcade (Web + Mobil)
+  snake: "game-arcade",
+  "monster-wrangler": "game-arcade",
+  "catch-the-clown": "game-arcade",
+  "burger-dog": "game-arcade",
+  "feed-the-dragon": "game-arcade",
+
+  // Mobil — App Store & Google Play
+  universe: "mobile-store",
+  sorita: "mobile-store",
+  wmatch: "mobile-store",
+  // Mobil — Android Özel / APK
+  zlip: "mobile-android",
+  // Mobil — Tasarım & Prototip
+  etkinlink: "mobile-prototype",
+
+  // Web & Araçlar — Etkileşimli Araç & Veri
+  mizan: "web-tools",
+  "how-to-spend-128b": "web-tools",
+  "cayan-kuzu-cv": "web-tools",
+  // Web & Araçlar — Yapay Zekâ, Harita & Ürün
+  trai: "web-apps",
+  desain: "web-apps",
+  mrap: "web-apps",
+  // Web & Araçlar — 3B Dünyalar & Kısa Film
+  audioroom: "web-worlds",
+  remember: "web-worlds",
+
+  // Tasarım & Yayın — Bağımsız Yayın & Fanzin
+  atkafasi: "design-publishing",
+  "atkafasi-stickers": "design-publishing",
+  // Tasarım & Yayın — Sunum, Poster & Görsel
+  "universe-poster": "design-visuals",
+  "sorita-promo": "design-visuals",
+  "audio-room-poster": "design-visuals",
+  "uniforumhub-flyer": "design-visuals",
+};
+
+/** Her kategori içindeki projelerin öncelikli gösterim sırası. */
+const priorityOrder: string[] = [
+  // Bilim & Fizik
+  "event-horizon",
+  "life-of-a-photon",
+  "simulab",
+  "pulse-plus",
+  "dyson-ring",
+  "damped-oscillator",
+  "quantum-entanglement",
+  "general-relativity",
+  "jump-analysis",
+  "kepce-operatoru",
+  // Oyunlar
+  "whats-in-the-box",
+  "parking",
+  "trophe-as-cat",
+  "merbut",
+  "stresst",
+  "beatter",
+  "battle-ground",
+  "bibish",
+  "strolly",
+  "dream-of-the-photo",
+  "asmaca",
+  "son-40-saniye",
+  "card-race",
+  "battleship",
+  "old-maid",
+  "tictactoe",
+  "snake",
+  "monster-wrangler",
+  "catch-the-clown",
+  "burger-dog",
+  "feed-the-dragon",
+  // Mobil
+  "universe",
+  "sorita",
+  "wmatch",
+  "zlip",
+  "etkinlink",
+  // Web & Araçlar
+  "mizan",
+  "how-to-spend-128b",
+  "cayan-kuzu-cv",
+  "trai",
+  "desain",
+  "mrap",
+  "audioroom",
+  "remember",
+  // Tasarım & Yayın
+  "atkafasi",
+  "atkafasi-stickers",
+  "universe-poster",
+  "sorita-promo",
+  "audio-room-poster",
+  "uniforumhub-flyer",
+];
+
+/**
+ * Gerçekten öne çıkan 9 amiral gemisi (3x3 kusursuz vitrin ızgarası).
+ * Her disiplinden en güçlü ve güncel işleri dengeli biçimde temsil eder.
+ */
+export const featuredOrder: string[] = [
+  "event-horizon",
+  "life-of-a-photon",
+  "simulab",
+  "mizan",
+  "how-to-spend-128b",
+  "beatter",
+  "universe",
+  "zlip",
+  "whats-in-the-box",
+];
+
+const featuredSet = new Set(featuredOrder);
+
+export function isFeaturedProject(project: Project): boolean {
+  return featuredSet.has(project.id);
+}
+
+export function getProjectSubcategory(project: Project): ProjectSubcategory {
+  return (
+    projectSubcategoryMap[project.id] ??
+    categoryTaxonomy[project.category].subcategories[0].id
+  );
+}
+
+export function getSubcategoryDef(id: ProjectSubcategory): SubcategoryDef {
+  return allSubcategoriesMap[id];
+}
+
+export function getSubcategoryLabel(
+  project: Project,
+  locale: "tr" | "en" = "tr",
+  short = false,
+): string {
+  const def = getSubcategoryDef(getProjectSubcategory(project));
+  return short ? def.shortLabel[locale] : def.label[locale];
+}
+
+export function getCategorySubcategories(category: ProjectCategory): SubcategoryDef[] {
+  return categoryTaxonomy[category].subcategories;
+}
 
 export type StatusTone = "live" | "progress" | "done";
 
@@ -84,7 +524,6 @@ function defaultCtaLabel(project: Project, locale: "tr" | "en" = "tr") {
 
   switch (project.category) {
     case "game":
-      // İndirilebilir sürümü de olan oyunlarda tarayıcı sürümü ayrıca belirtilir.
       return project.purchase
         ? locale === "en"
           ? "Play in browser"
@@ -115,7 +554,6 @@ export function getProjectActions(
   const purchase = project.purchase;
   if (!purchase) return actions;
 
-  // Satın alma, ana bağlantının hemen ardından gelir; ana bağlantı yoksa kendisi ana olur.
   const primaryIndex = actions.findIndex((action) => action.variant === "primary");
   const label = purchaseLabel(purchase, locale);
   actions.splice(primaryIndex + 1, 0, {
@@ -147,7 +585,6 @@ function getLinkActions(
       });
     });
 
-    // Mağaza sürümü yokken ana yol APK'dır; varsa mağazanın ardından ikincil seçenek olur.
     if (project.apkUrl) {
       actions.push({
         label: locale === "en" ? "Download APK" : "APK indir",
@@ -246,7 +683,6 @@ function getLinkActions(
 
 /** Karttaki hızlı bağlantı: yalnızca doğrudan açılabilir dış bağlantılar. */
 export function getQuickLink(project: Project, locale: "tr" | "en" = "tr") {
-  // Satın alınabilen projelerde seçenekler yalnızca detay panelinde sunulur.
   if (project.purchase) return null;
 
   const primary = getProjectActions(project, locale).find(
@@ -257,74 +693,53 @@ export function getQuickLink(project: Project, locale: "tr" | "en" = "tr") {
   return primary;
 }
 
-/** Öne çıkan çalışmaların gösterim sırası: önce canlı sistemler, doğrulanmış bilimsel laboratuvarlar ve mağaza ürünleri, ardından etkileşimli 3B deneyimler. */
-const featuredOrder = [
-  "cayan-kuzu-cv",
-  "simulab",
-  "life-of-a-photon",
-  "event-horizon",
-  "pulse-plus",
-  "mizan",
-  "how-to-spend-128b",
-  "beatter",
-  "battle-ground",
-  "universe",
-  "zlip",
-  "sorita",
-  "strolly",
-  "dream-of-the-photo",
-  "wmatch",
-  "desain",
-  "audioroom",
-  "trai",
-  "etkinlink",
-  "mrap",
-  "whats-in-the-box",
-  "trophe-as-cat",
-  "stresst",
-  "merbut",
-  "atkafasi",
-  "bibish",
-];
+function rank(order: string[], id: string) {
+  const index = order.indexOf(id);
+  return index === -1 ? order.length : index;
+}
 
-/** Arşivin başında gelen daha kapsamlı oyun ve deneysel işler. */
-const archiveLead = ["asmaca", "son-40-saniye", "remember"];
+export function sortByPriority(projects: Project[]) {
+  return [...projects].sort(
+    (a, b) => rank(priorityOrder, a.id) - rank(priorityOrder, b.id),
+  );
+}
 
-/** Arşivin kalanında alanların sırası. */
-const archiveCategoryOrder: ProjectCategory[] = [
-  "science",
-  "game",
-  "content",
-  "design",
-  "mobile",
-  "web",
-];
-
-/** Projeleri "öne çıkanlar" ve "arşiv" olarak ayırır; her grup kendi içinde sıralıdır. */
+/** Projeleri 9 amiral gemisi ("öne çıkanlar") ve kategori sırasına dizilmiş "arşiv" olarak ayırır. */
 export function arrangeProjects(projects: Project[]) {
   const featured = projects
-    .filter((project) => project.featured)
+    .filter((project) => isFeaturedProject(project))
     .sort((a, b) => rank(featuredOrder, a.id) - rank(featuredOrder, b.id));
 
-  const archive = projects
-    .map((project, index) => ({ project, index }))
-    .filter(({ project }) => !project.featured)
-    .sort((a, b) => {
-      const lead = rank(archiveLead, a.project.id) - rank(archiveLead, b.project.id);
-      if (lead !== 0) return lead;
-      const category =
-        archiveCategoryOrder.indexOf(a.project.category) -
-        archiveCategoryOrder.indexOf(b.project.category);
-      return category || a.index - b.index;
-    })
-    .map(({ project }) => project);
+  const archive = sortByPriority(
+    projects.filter((project) => !isFeaturedProject(project)),
+  );
 
   return { featured, archive };
 }
 
-function rank(order: string[], id: string) {
-  const index = order.indexOf(id);
-  return index === -1 ? order.length : index;
+export function groupProjectsBySubcategory(
+  category: ProjectCategory,
+  projects: Project[],
+): { def: SubcategoryDef; items: Project[] }[] {
+  const sorted = sortByPriority(projects);
+  return categoryTaxonomy[category].subcategories
+    .map((def) => ({
+      def,
+      items: sorted.filter((p) => getProjectSubcategory(p) === def.id),
+    }))
+    .filter((group) => group.items.length > 0);
+}
+
+export function groupProjectsByCategory(
+  projects: Project[],
+): { def: CategoryDef; items: Project[] }[] {
+  const sorted = sortByPriority(projects);
+  return categoryOrder
+    .map((cat) => ({
+      def: categoryTaxonomy[cat],
+      items: sorted.filter((p) => p.category === cat),
+    }))
+    .filter((group) => group.items.length > 0);
 }
 
 export function getArchiveStats(projects: Project[]) {
@@ -333,7 +748,7 @@ export function getArchiveStats(projects: Project[]) {
       counts[project.category] += 1;
       return counts;
     },
-    { web: 0, mobile: 0, game: 0, science: 0, design: 0, content: 0 } as Record<
+    { science: 0, game: 0, mobile: 0, web: 0, design: 0 } as Record<
       ProjectCategory,
       number
     >,

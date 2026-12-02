@@ -5,7 +5,13 @@ import { useEffect, useRef, useState } from "react";
 import type { MouseEvent } from "react";
 import { useCanHover, usePrefersReducedMotion } from "../_lib/browser";
 import { useI18n } from "../_lib/i18n";
-import { categoryLabels, getQuickLink, getStatus } from "../_lib/project-meta";
+import {
+  categoryLabels,
+  getProjectSubcategory,
+  getQuickLink,
+  getStatus,
+  getSubcategoryLabel,
+} from "../_lib/project-meta";
 import type { Project } from "../projects";
 import { IconArrowUpRight, IconMonitor, IconPlay } from "./icons";
 
@@ -52,6 +58,8 @@ export function ProjectCard({
     project.cardLayout ?? (project.category === "mobile" ? "stack" : "cover");
   const status = getStatus(project, locale);
   const quickLink = getQuickLink(project, locale);
+  const subcategory = getProjectSubcategory(project);
+  const subcategoryLabel = getSubcategoryLabel(project, locale, true);
   const canCycle =
     layout !== "stack" && !project.video && project.images.length > 1;
   const cycleFrames = canCycle ? project.images.slice(0, 4) : [project.images[0]];
@@ -111,6 +119,7 @@ export function ProjectCard({
   return (
     <article
       className={`card tone-${project.tone} card-${project.category}${isActive ? " is-active" : ""}`}
+      data-subcategory={subcategory}
       onMouseEnter={canHover ? activate : undefined}
       onMouseLeave={canHover ? deactivate : undefined}
       onFocus={activate}
@@ -196,9 +205,10 @@ export function ProjectCard({
 
       <div className="cardBody">
         <p className="cardMeta">
-          <span>
-            {t.projectsSection.categories[project.category] ?? categoryLabels[project.category]}
-            {project.tags?.[0] ? ` · ${project.tags[0]}` : ""}
+          <span className="cardTaxonomy">
+            <span>{t.projectsSection.categories[project.category] ?? categoryLabels[project.category]}</span>
+            <span className="cardTaxonomySep" aria-hidden="true">›</span>
+            <span className="cardTaxonomySub">{subcategoryLabel}</span>
           </span>
           <span className={`status status-${status.tone}`}>{status.label}</span>
         </p>
