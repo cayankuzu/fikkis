@@ -572,7 +572,7 @@ export const projects: Project[] = [
     description:
       "Profesör Schrödinger'in karton kutusunun içindeki Kediköy'de ölümsüz kedi Trophe olarak kaos çıkardığın 3D sandbox oyunu. Hikâye ya da görev listesi yok; bir Kaos Ölçeri var ve Profesör dolmasını izliyor. Binalar gerçekçi fizikle parça parça çöker, cam tuzla buz olur, moloz düştüğü yerde kalır; insanlar bağırır, kaçar, karşılık verir, polisi arar. Dükkân soyarsın, araba çalarsın, gerçek çukurlar kazıp bir şeyleri gömersin. Polis yıldızları bekçiden SWAT'a, oradan askerlere, helikopterlere ve tanklara kadar çıkar; barınak patileri ayrı bir göstergedir. Profesörün hipotezlerini kaosla kanıtlayıp yeni kediler, mutasyonlar ve oyuncaklar açarsın; simülasyon arıza verdiğinde laboratuvar kendini onarır. Oyun içi Kediköy Radyo'da yüzlerce absürt Türkçe şarkı çalar. Tarayıcıda kısa bir demo oynanır, tam oyun itch.io'dan Windows için indirilir.",
     platform: "Web · Windows · Tek oyunculu",
-    status: "Oynanabilir sürüm · v0.12.0",
+    status: "Oynanabilir sürüm · v0.12.1",
     role: "Bağımsız oyun tasarımı · Yıkım, fizik ve kaos sistemleri",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Voxel Tools"],
     highlights: [
