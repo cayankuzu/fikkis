@@ -56,7 +56,7 @@ const CURATED_COLLECTIONS: Record<CollectionId, string[]> = {
   ],
   narrative: ["strolly", "dream-of-the-photo", "audioroom", "remember"],
   aiAndCv: ["beatter", "trai", "mrap", "jump-analysis"],
-  godotAndHardware: ["pulse-plus", "trophe-as-cat", "stresst", "kepce-operatoru"],
+  godotAndHardware: ["pulse-plus", "whats-in-the-box", "trophe-as-cat", "stresst", "kepce-operatoru"],
   openSource: [
     "mizan",
     "how-to-spend-128b",
