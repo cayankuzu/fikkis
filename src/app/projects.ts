@@ -596,7 +596,6 @@ export const projects: Project[] = [
         caption: "Parça parça çöken bir bina",
       },
     ],
-    sourceUrl: "https://github.com/cayankuzu/TropheAsCat",
     tone: "amber",
   },
   {
