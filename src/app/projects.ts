@@ -89,6 +89,9 @@ export const PARKING_ITCH_URL = "https://memode.itch.io/parking";
 /** What's in the box?'ın itch.io sayfası: ücretsiz web demosu sayfada oynar, tam oyun aynı sayfadan Windows için indirilir. */
 export const WHATS_IN_THE_BOX_ITCH_URL = "https://memode.itch.io/whats-in-the-box";
 
+/** RADDY'nin itch.io sayfası: ücretsiz tam Windows x64 PC sürümü itch.io'dan indirilir. */
+export const RADDY_ITCH_URL = "https://memode.itch.io/raddy";
+
 export const projects: Project[] = [
   {
     id: "mizan",
@@ -522,6 +525,48 @@ export const projects: Project[] = [
     ],
     video: "/project-previews/videos/bibish-gameplay.mp4",
     tone: "lime",
+  },
+  {
+    id: "raddy",
+    featured: true,
+    category: "game",
+    desktopOnly: true,
+    title: "RADDY",
+    hook: "Üç ekip, altı oyuncu, tek kâğıt harita. Navigatör yolu okur, sürücü çamurlu ön camdan bakar.",
+    description:
+      "Altı oyuncuya kadar (üç iki kişilik ekip) çevrimiçi oynanan co-op ralli oyunu. Sürücü yalnızca önündeki çakıl yola odaklanırken navigatör fiziksel kâğıt haritayı açıp yakınlaştırır, virajları ve engelleri dahili 3D yakınlık sesli sohbetiyle aktarır. 120 Hz Jolt fizik motorunda 4 seçilebilir sürüş hissi (Ralli Dengeli, Kolay Kavrama, Pro Simülasyon, Klasik), göz hizası kokpit kamerası, canlı aynalar, B tuşuyla önden görünüm ve kademeli olarak motor gücünü, son hızı, freni ve direksiyonu bozan gerçekçi hasar sistemi. Kara Çam Geçidi'nden Kızıl Kanyon ve Buzul Sırtı'na 4–4.8 km uzunluğunda 6 etap; yol kenarında fırlayan tabelalar, parçalanan saman balyaları, koyun sürüleri, uçup giden harita ve 3D Servis Parkı lobisinde 13 seçilebilir takım rengi. Modem ayarı gerektirmeyen 6 haneli oda kodu (Cloudflare relay), tek kişilik mod, RADDY FM ve dahili OTA güncelleme kontrolüyle ücretsiz tam Windows PC sürümü.",
+    platform: "Windows · Çevrimiçi 1–6 oyuncu · Tek kişilik",
+    status: "Canlı · Ücretsiz · v0.2.0",
+    role: "Bağımsız oyun tasarımı · Araç fiziği, prosedürel etaplar ve çevrimiçi ağ",
+    tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "Cloudflare Workers"],
+    highlights: [
+      "Sürücü + navigatör iş birliği: fiziksel kâğıt harita, 3D yakınlık sesli sohbet ve sıfır ekran kalabalığı",
+      "4–4.8 km uzunluğunda 6 ralli etabı, 4 sürüş hissi profili, kademeli mekanik hasar ve dinamik yol kenarı fiziği",
+      "6 haneli oda koduyla 3 ekip (13 seçilebilir takım rengi), tek kişilik mod ve ücretsiz tam Windows x64 sürümü",
+    ],
+    href: RADDY_ITCH_URL,
+    ctaLabel: "Windows için indir",
+    purchase: { href: RADDY_ITCH_URL, label: "Tam sürümü indir", store: "itch.io" },
+    sourceUrl: "https://github.com/cayankuzu/raddy",
+    images: [
+      {
+        src: "/project-previews/raddy-cockpit.jpg",
+        caption: "Göz hizası kokpit, canlı dikiz aynası ve Kara Çam Geçidi startı",
+      },
+      {
+        src: "/project-previews/raddy-menu.jpg",
+        caption: "3D Servis Parkı ana menüsü ve canlı 2D etap haritası önizlemesi",
+      },
+      {
+        src: "/project-previews/raddy-start.jpg",
+        caption: "Gün batımında Kara Çam Geçidi start takı ve #1 ralli aracı",
+      },
+      {
+        src: "/project-previews/raddy-canyon.jpg",
+        caption: "Kızıl Kanyon: gün batımı ışığında çöl çakılı ve keskin virajlar",
+      },
+    ],
+    tone: "red",
   },
   {
     id: "whats-in-the-box",
