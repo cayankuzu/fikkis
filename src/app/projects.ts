@@ -83,7 +83,7 @@ export const MERBUT_ITCH_URL = "https://memode.itch.io/merbut";
 /** Trophe As Cat'in itch.io sayfası: tarayıcı demosu sayfada oynar, tam sürüm aynı sayfadan indirilir. */
 export const TROPHE_AS_CAT_ITCH_URL = "https://memode.itch.io/trophe-as-cat";
 
-/** parKING'in itch.io sayfası: web demosu sayfada oynar, tam sürüm aynı sayfadan Windows için indirilir. */
+/** parKING'in itch.io sayfası: ücretsiz tam Windows PC sürümü itch.io'dan indirilir. */
 export const PARKING_ITCH_URL = "https://memode.itch.io/parking";
 
 /** What's in the box?'ın itch.io sayfası: ücretsiz web demosu sayfada oynar, tam oyun aynı sayfadan Windows için indirilir. */
@@ -568,35 +568,34 @@ export const projects: Project[] = [
     title: "parKING",
     hook: "Biri römorku çeker, herkes hareket eden römorka park etmeye çalışır. Gerisi kaos.",
     description:
-      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek araç modelleri, her tekerin ayrı döndüğü lastik modeli (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), çarpılan yerden katlanan kaporta, kopan tekerler ve zincirleme patlayan variller. Yakındakilerin duyduğu sesli sohbet ve 294 şarkılık oyun içi radyo KORNA FM. Tarayıcıdan oda kurulur, kodla katılınır; web demosu ile Windows tam sürümü aynı odalarda buluşur.",
-    platform: "Web · Windows · Çevrimiçi 2–16 oyuncu",
+      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve 294 şarkılık KORNA FM. Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; ücretsiz Windows PC sürümü otomatik OTA yamalarıyla güncel kalır.",
+    platform: "Windows PC · Çevrimiçi 2–16 oyuncu",
     status: "Canlı · Ücretsiz · v0.15",
     role: "Bağımsız oyun tasarımı · Araç fiziği, hasar ve çevrimiçi ağ",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
-      "Her tekerin ayrı döndüğü lastik modeli; çarpılan yerden katlanan kaporta, kopan tekerler, patlayan variller",
-      "Modem ayarı gerektirmeyen çevrimiçi odalar, yakınlığa duyarlı sesli sohbet ve 294 şarkılık radyo",
+      "Her tekerin ayrı döndüğü lastik fiziği, sürüşü etkileyen gerçekçi hasar sistemi, canlı aynalı kokpit ve 3 pist (OVALanche, Figure H8, RUST IN PEACE)",
+      "Modem ayarı gerektirmeyen 2–16 oyunculu çevrimiçi odalar, 3B sesli sohbet, 294 şarkılık KORNA FM ve otomatik OTA güncellemeleri",
     ],
     href: PARKING_ITCH_URL,
-    ctaLabel: "Demoyu web'de oyna",
-    websiteUrl: "https://parking-king.vercel.app/",
-    purchase: { href: PARKING_ITCH_URL, label: "Tam sürümü indir", store: "itch.io" },
+    ctaLabel: "Windows için indir",
+    purchase: { href: PARKING_ITCH_URL, label: "itch.io'dan indir (Ücretsiz)", store: "itch.io" },
     images: [
       {
+        src: "/project-previews/parking-race.png",
+        caption: "OVALanche Speedway: hareket eden rampalı römork ve derbi pisti",
+      },
+      {
         src: "/project-previews/parking-chaos.png",
-        caption: "Kırmızı varillere dalan taksi: zincirleme patlama",
+        caption: "Figure H8 Fairgrounds: gün batımı toprak pisti ve çapraz kaos",
       },
       {
         src: "/project-previews/parking-crash.png",
-        caption: "Duvara 90 km/s: katlanan kaput ve buruşan çamurluk",
-      },
-      {
-        src: "/project-previews/parking-race.png",
-        caption: "OVALanche Speedway: römork ilerliyor, park yeri belli",
+        caption: "Canlı iç ve yan dikiz aynalı sürücü kokpiti",
       },
       {
         src: "/project-previews/parking-radio.png",
-        caption: "KORNA FM: oyunun her yerinde çalan radyo",
+        caption: "3B Garaj, 11 araç ve 294 şarkılık KORNA FM",
       },
     ],
     tone: "orange",
