@@ -423,13 +423,14 @@ const priorityOrder: string[] = [
 ];
 
 /**
- * Gerçekten öne çıkan 9 amiral gemisi (3x3 kusursuz vitrin ızgarası).
+ * Öne çıkan 10 amiral gemisi: 1 tam-genişlik Spotlight + 3x3 kusursuz vitrin ızgarası.
  * Her disiplinden en güçlü ve güncel işleri dengeli biçimde temsil eder.
  */
 export const featuredOrder: string[] = [
   "event-horizon",
   "life-of-a-photon",
   "simulab",
+  "pulse-plus",
   "mizan",
   "how-to-spend-128b",
   "beatter",

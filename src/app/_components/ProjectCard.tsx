@@ -11,15 +11,18 @@ import {
   getQuickLink,
   getStatus,
   getSubcategoryLabel,
+  isFeaturedProject,
 } from "../_lib/project-meta";
 import type { Project } from "../projects";
-import { IconArrowUpRight, IconMonitor, IconPlay } from "./icons";
+import { IconArrowUpRight, IconMonitor, IconPlay, IconSpark } from "./icons";
 
 type ProjectCardProps = {
   project: Project;
   onOpen: (event: MouseEvent<HTMLAnchorElement>, project: Project) => void;
   /** Kartlar bir grup başlığının altındaysa bir seviye aşağı iner. */
   titleAs?: "h3" | "h4";
+  /** Alan/kategori listelerinde öne çıkan işlere zarif rozet gösterir. */
+  showFeaturedBadge?: boolean;
 };
 
 const CYCLE_INTERVAL = 1400;
@@ -28,6 +31,7 @@ export function ProjectCard({
   project,
   onOpen,
   titleAs: Title = "h3",
+  showFeaturedBadge = false,
 }: ProjectCardProps) {
   const canHover = useCanHover();
   const reducedMotion = usePrefersReducedMotion();
@@ -177,6 +181,12 @@ export function ProjectCard({
         ) : null}
 
         <div className="cardBadges">
+          {showFeaturedBadge && isFeaturedProject(project) ? (
+            <span className="badge badge-featured">
+              <IconSpark size={11} />
+              {t.projectsSection.groups.featuredBadge}
+            </span>
+          ) : null}
           {project.video ? (
             <span className="badge">
               <IconPlay size={11} />

@@ -19,6 +19,7 @@ import {
   getSubcategoryLabel,
   groupProjectsByCategory,
   groupProjectsBySubcategory,
+  isFeaturedProject,
   sortByPriority,
   type ProjectSubcategory,
 } from "../_lib/project-meta";
@@ -33,6 +34,7 @@ import {
   IconGridView,
   IconListView,
   IconSearch,
+  IconSpark,
 } from "./icons";
 import { ProjectCard } from "./ProjectCard";
 import { ProjectSheet } from "./ProjectSheet";
@@ -41,7 +43,7 @@ export type FilterValue = "all" | ProjectCategory;
 type ViewMode = "grid" | "list";
 
 const HASH_PREFIX = "#proje-";
-const ARCHIVE_PREVIEW_LIMIT = 6;
+const DOMAIN_PREVIEW_LIMIT = 6;
 
 function isTypingTarget(target: EventTarget | null) {
   return (
@@ -64,6 +66,15 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
   const [viewMode, setViewMode] = useState<ViewMode>("grid");
   const [query, setQuery] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
+
+  // "Tümü" görünümünde her alan bloğunun kendi satır içi alt-kategori seçimi ve genişletme durumu
+  const [domainSubFilter, setDomainSubFilter] = useState<
+    Partial<Record<ProjectCategory, ProjectSubcategory | null>>
+  >({});
+  const [expandedDomains, setExpandedDomains] = useState<
+    Partial<Record<ProjectCategory, boolean>>
+  >({});
+
   const sectionRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
@@ -113,21 +124,6 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
     { all: 0, science: 0, game: 0, mobile: 0, web: 0, design: 0 },
   );
 
-  // Tüm projelerin (arama olmadan) kategori & alt kategori sayıları — dizin kartları için
-  const fullCategoryCounts = projects.reduce<Record<ProjectCategory, number>>(
-    (result, project) => {
-      result[project.category] += 1;
-      return result;
-    },
-    { science: 0, game: 0, mobile: 0, web: 0, design: 0 },
-  );
-
-  const fullSubCounts = projects.reduce<Record<string, number>>((result, project) => {
-    const sub = getProjectSubcategory(project);
-    result[sub] = (result[sub] ?? 0) + 1;
-    return result;
-  }, {});
-
   // Aktif kategorinin alt kategori listesi ve dinamik sayıları
   const activeCategoryDefs = filter !== "all" ? getCategorySubcategories(filter) : [];
   const categoryPool =
@@ -155,7 +151,11 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
       ? groupProjectsBySubcategory(filter, categoryPool)
       : [];
 
-  const archiveCategoryGroups = showHomeLayout ? groupProjectsByCategory(archive) : [];
+  // ÖNE ÇIKANLAR DAHİL tüm 50 projenin alanlara göre eksiksiz gruplanması
+  const allCategoryGroups = showHomeLayout ? groupProjectsByCategory(projects) : [];
+
+  const spotlightProject = featured[0] ?? null;
+  const featuredRest = featured.slice(1);
 
   const navigationList =
     activeProject && visibleProjects.includes(activeProject)
@@ -276,17 +276,22 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
     inputRef.current?.focus();
   };
 
+  const scrollToDomain = (catId: ProjectCategory) => {
+    document.getElementById(`domain-${catId}`)?.scrollIntoView({ behavior: "smooth" });
+  };
+
   const searchActive = searchOpen || isSearching;
   const otherCategoryMatches = filter !== "all" && isSearching ? counts.all : 0;
 
   const activeCategoryDef = filter !== "all" ? categoryTaxonomy[filter] : null;
   const activeSubDef = subcategory ? getSubcategoryDef(subcategory) : null;
 
-  const renderListRows = (items: Project[]) => (
+  const renderListRows = (items: Project[], showFeaturedTag = false) => (
     <div className="projectList">
       {items.map((project) => {
         const status = getStatus(project, locale);
         const quick = getQuickLink(project, locale);
+        const featuredItem = showFeaturedTag && isFeaturedProject(project);
         return (
           <article key={project.id} className={`listRow tone-${project.tone}`}>
             <a
@@ -301,6 +306,12 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
               <span className="listRowInfo">
                 <span className="listRowHead">
                   <strong>{project.title}</strong>
+                  {featuredItem ? (
+                    <span className="listFeaturedTag">
+                      <IconSpark size={10} />
+                      {t.projectsSection.groups.featuredBadge}
+                    </span>
+                  ) : null}
                   <span className="listRowCat">
                     {t.projectsSection.categories[project.category] ?? categoryLabels[project.category]}
                     {" › "}
@@ -348,16 +359,109 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
     </div>
   );
 
-  const renderGridOrList = (items: Project[], titleAs: "h3" | "h4" = "h4") =>
+  const renderGridOrList = (
+    items: Project[],
+    titleAs: "h3" | "h4" = "h4",
+    showFeaturedBadge = false,
+  ) =>
     viewMode === "list" ? (
-      renderListRows(items)
+      renderListRows(items, showFeaturedBadge)
     ) : (
       <div className="grid">
         {items.map((project) => (
-          <ProjectCard key={project.id} project={project} onOpen={handleOpen} titleAs={titleAs} />
+          <ProjectCard
+            key={project.id}
+            project={project}
+            onOpen={handleOpen}
+            titleAs={titleAs}
+            showFeaturedBadge={showFeaturedBadge}
+          />
         ))}
       </div>
     );
+
+  const renderSpotlight = (project: Project) => {
+    const status = getStatus(project, locale);
+    const quick = getQuickLink(project, locale);
+
+    return (
+      <article className={`spotlightCard tone-${project.tone}`}>
+        <a
+          className="spotlightMedia"
+          href={`#proje-${project.id}`}
+          aria-haspopup="dialog"
+          onClick={handleOpen}
+        >
+          <Image
+            src={project.images[0].src}
+            alt={project.title}
+            fill
+            priority
+            sizes="(max-width: 960px) 100vw, 56vw"
+            style={{ objectPosition: project.coverPosition ?? "center" }}
+          />
+          <span className="spotlightBadge">
+            <IconSpark size={12} />
+            {t.projectsSection.groups.spotlightBadge}
+          </span>
+        </a>
+
+        <div className="spotlightBody">
+          <p className="spotlightMeta">
+            <span className="cardTaxonomy">
+              <span>
+                {t.projectsSection.categories[project.category] ?? categoryLabels[project.category]}
+              </span>
+              <span className="cardTaxonomySep" aria-hidden="true">›</span>
+              <span className="cardTaxonomySub">{getSubcategoryLabel(project, locale)}</span>
+            </span>
+            <span className={`status status-${status.tone}`}>{status.label}</span>
+          </p>
+
+          <h4 className="spotlightTitle">
+            <a
+              href={`#proje-${project.id}`}
+              aria-haspopup="dialog"
+              onClick={handleOpen}
+            >
+              {project.title}
+            </a>
+          </h4>
+
+          <p className="spotlightHook">{project.hook}</p>
+
+          <ul className="spotlightTools" aria-label={t.sheet.toolsLabel}>
+            {project.tools.slice(0, 4).map((tool) => (
+              <li key={tool}>{tool}</li>
+            ))}
+          </ul>
+
+          <div className="spotlightActions">
+            {quick ? (
+              <a
+                className="button button-primary"
+                href={quick.href}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {quick.label}
+                <IconArrowUpRight size={15} />
+              </a>
+            ) : null}
+            <a
+              className="button button-secondary"
+              href={`#proje-${project.id}`}
+              aria-haspopup="dialog"
+              onClick={handleOpen}
+            >
+              {t.projectsSection.groups.inspectDetails}
+              <IconArrowRight size={15} />
+            </a>
+          </div>
+        </div>
+      </article>
+    );
+  };
 
   return (
     <>
@@ -565,152 +669,216 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
 
           {showHomeLayout ? (
             <>
-              {/* BÖLÜM 1: ÖNE ÇIKAN 9 AMİRAL GEMİSİ (3×3 VİTRİN) */}
+              {/* BÖLÜM 1: ÖNE ÇIKAN 10 AMİRAL GEMİSİ (1 SPOTLIGHT + 3×3 VİTRİN) */}
               <section className="galleryGroup" aria-labelledby="group-featured">
                 <div className="galleryGroupHeader">
                   <div>
                     <h3 className="galleryGroupTitle" id="group-featured">
+                      <span className="subGroupIndex">01</span>
                       {t.projectsSection.groups.featured}
                       <span className="filterCount">{featured.length}</span>
                     </h3>
                     <p className="galleryGroupSub">{t.projectsSection.groups.featuredSub}</p>
                   </div>
                 </div>
-                {renderGridOrList(featured, "h4")}
+
+                {viewMode === "grid" && spotlightProject ? (
+                  <>
+                    {renderSpotlight(spotlightProject)}
+                    {renderGridOrList(featuredRest, "h4", false)}
+                  </>
+                ) : (
+                  renderGridOrList(featured, "h4", false)
+                )}
               </section>
 
-              {/* BÖLÜM 2: İNTERAKTİF KATEGORİ & ALT-KATEGORİ DİZİNİ */}
-              <section className="galleryGroup directorySection" aria-labelledby="group-directory">
+              {/* BÖLÜM 2: ALANLARA GÖRE TÜM ÇALIŞMALAR (ÖNE ÇIKANLAR DAHİL — EKSİKSİZ 50 PROJE) */}
+              <section className="galleryGroup" aria-labelledby="group-domains">
                 <div className="galleryGroupHeader">
                   <div>
-                    <h3 className="galleryGroupTitle" id="group-directory">
-                      {t.projectsSection.groups.directory}
-                      <span className="filterCount">{categoryOrder.length}</span>
-                    </h3>
-                    <p className="galleryGroupSub">{t.projectsSection.groups.directorySub}</p>
-                  </div>
-                </div>
-
-                <div className="directoryGrid">
-                  {categoryOrder.map((catId, idx) => {
-                    const catDef = categoryTaxonomy[catId];
-                    const totalInCat = fullCategoryCounts[catId];
-                    return (
-                      <div key={catId} className="directoryCard">
-                        <div className="directoryCardTop">
-                          <span className="directoryCardIndex">
-                            {String(idx + 1).padStart(2, "0")}
-                          </span>
-                          <button
-                            type="button"
-                            className="directoryCardTitleBtn"
-                            onClick={() => handleSelectPath(catId, null)}
-                          >
-                            <span>{catDef.label[locale]}</span>
-                            <IconArrowRight size={15} className="directoryCardArrow" />
-                          </button>
-                          <span className="directoryCardCount">{totalInCat}</span>
-                        </div>
-                        <p className="directoryCardDesc">{catDef.description[locale]}</p>
-                        <div className="directorySubList">
-                          {catDef.subcategories.map((sub) => {
-                            const subCount = fullSubCounts[sub.id] ?? 0;
-                            if (subCount === 0) return null;
-                            return (
-                              <button
-                                key={sub.id}
-                                type="button"
-                                className="directorySubChip"
-                                onClick={() => handleSelectPath(catId, sub.id)}
-                              >
-                                <span>{sub.label[locale]}</span>
-                                <span className="filterCount">{subCount}</span>
-                              </button>
-                            );
-                          })}
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-              </section>
-
-              {/* BÖLÜM 3: ALANA GÖRE DÜZENLİ ARŞİV */}
-              <section className="galleryGroup" aria-labelledby="group-archive">
-                <div className="galleryGroupHeader">
-                  <div>
-                    <h3 className="galleryGroupTitle" id="group-archive">
+                    <h3 className="galleryGroupTitle" id="group-domains">
+                      <span className="subGroupIndex">02</span>
                       {t.projectsSection.groups.archive}
-                      <span className="filterCount">{archive.length}</span>
+                      <span className="filterCount">{projects.length}</span>
                     </h3>
                     <p className="galleryGroupSub">{t.projectsSection.groups.archiveSub}</p>
                   </div>
                 </div>
 
+                {/* Hızlı Alan Atlama Şeridi */}
+                <nav className="domainJumpBar" aria-label={t.projectsSection.groups.directory}>
+                  {allCategoryGroups.map(({ def, items }, idx) => (
+                    <button
+                      key={def.id}
+                      type="button"
+                      className="domainJumpBtn"
+                      onClick={() => scrollToDomain(def.id)}
+                    >
+                      <span className="domainJumpIndex">
+                        {String(idx + 1).padStart(2, "0")}
+                      </span>
+                      <span>{def.label[locale]}</span>
+                      <span className="filterCount">{items.length}</span>
+                    </button>
+                  ))}
+                </nav>
+
                 <div className="archiveDomainList">
-                  {archiveCategoryGroups.map(({ def, items }) => {
-                    const totalInCat = fullCategoryCounts[def.id];
-                    const limit =
-                      viewMode === "grid" && items.length > ARCHIVE_PREVIEW_LIMIT + 1
-                        ? ARCHIVE_PREVIEW_LIMIT
-                        : items.length;
-                    const shownItems = items.slice(0, limit);
-                    const remaining = items.length - shownItems.length;
+                  {allCategoryGroups.map(({ def, items }, idx) => {
+                    const activeSub = domainSubFilter[def.id] ?? null;
+                    const isExpanded = Boolean(expandedDomains[def.id]);
+
+                    const filteredItems = activeSub
+                      ? items.filter((p) => getProjectSubcategory(p) === activeSub)
+                      : items;
+
+                    const activeDomainSubDef = activeSub ? getSubcategoryDef(activeSub) : null;
+
+                    const shouldCap =
+                      viewMode === "grid" &&
+                      !activeSub &&
+                      !isExpanded &&
+                      filteredItems.length > DOMAIN_PREVIEW_LIMIT + 1;
+
+                    const shownItems = shouldCap
+                      ? filteredItems.slice(0, DOMAIN_PREVIEW_LIMIT)
+                      : filteredItems;
+                    const remaining = filteredItems.length - shownItems.length;
+
+                    const localSubCounts = items.reduce<Record<string, number>>((acc, item) => {
+                      const sub = getProjectSubcategory(item);
+                      acc[sub] = (acc[sub] ?? 0) + 1;
+                      return acc;
+                    }, {});
 
                     return (
-                      <div key={def.id} className="archiveDomainBlock">
-                        <div className="archiveDomainHead">
-                          <div className="archiveDomainTitleRow">
-                            <h4 className="archiveDomainTitle">
-                              {def.label[locale]}
-                              <span className="filterCount">{items.length}</span>
-                            </h4>
-                            <div className="archiveDomainSubs">
-                              {def.subcategories.map((sub) => {
-                                const subCount = fullSubCounts[sub.id] ?? 0;
-                                if (subCount === 0) return null;
-                                return (
-                                  <button
-                                    key={sub.id}
-                                    type="button"
-                                    className="archiveSubLink"
-                                    onClick={() => handleSelectPath(def.id, sub.id)}
-                                  >
-                                    {sub.shortLabel[locale]}
-                                    <span className="filterCount">{subCount}</span>
-                                  </button>
-                                );
-                              })}
+                      <section
+                        key={def.id}
+                        id={`domain-${def.id}`}
+                        className="domainSectionBlock"
+                        aria-labelledby={`domain-title-${def.id}`}
+                      >
+                        <div className="domainSectionHead">
+                          <div className="domainSectionTop">
+                            <div className="domainSectionIntro">
+                              <h4 className="domainSectionTitle" id={`domain-title-${def.id}`}>
+                                <span className="subGroupIndex">
+                                  {String(idx + 1).padStart(2, "0")}
+                                </span>
+                                <span>{def.label[locale]}</span>
+                                <span className="domainCountPill">{items.length}</span>
+                              </h4>
+                              <p className="domainSectionDesc">
+                                {activeDomainSubDef
+                                  ? activeDomainSubDef.description[locale]
+                                  : def.description[locale]}
+                              </p>
                             </div>
-                          </div>
 
-                          <button
-                            type="button"
-                            className="archiveDomainMoreBtn"
-                            onClick={() => handleSelectPath(def.id, null)}
-                          >
-                            <span>{t.projectsSection.groups.viewAllInCategory(def.label[locale], totalInCat)}</span>
-                            <IconArrowRight size={14} />
-                          </button>
-                        </div>
-
-                        {renderGridOrList(shownItems, "h4")}
-
-                        {remaining > 0 ? (
-                          <div className="archiveExpandRow">
                             <button
                               type="button"
-                              className="archiveExpandBtn"
-                              onClick={() => handleSelectPath(def.id, null)}
+                              className="archiveDomainMoreBtn"
+                              onClick={() => handleSelectPath(def.id, activeSub)}
                             >
                               <span>
-                                {t.projectsSection.groups.moreInCategory(remaining, def.label[locale])}
+                                {t.projectsSection.groups.viewAllInCategory(
+                                  def.label[locale],
+                                  items.length,
+                                )}
                               </span>
-                              <IconArrowRight size={15} />
+                              <IconArrowRight size={14} />
                             </button>
                           </div>
+
+                          {/* Satır İçi (Inline) Alt-Kategori Sekmeleri */}
+                          <div
+                            className="domainInlineTabs"
+                            role="group"
+                            aria-label={`${def.label[locale]} — ${t.projectsSection.groups.subFilterAria}`}
+                          >
+                            <button
+                              type="button"
+                              className="subPill"
+                              aria-pressed={activeSub === null}
+                              onClick={() =>
+                                setDomainSubFilter((prev) => ({ ...prev, [def.id]: null }))
+                              }
+                            >
+                              <span>{t.projectsSection.groups.allSubcategories}</span>
+                              <span className="filterCount">{items.length}</span>
+                            </button>
+                            {def.subcategories.map((sub) => {
+                              const subCount = localSubCounts[sub.id] ?? 0;
+                              if (subCount === 0) return null;
+                              return (
+                                <button
+                                  key={sub.id}
+                                  type="button"
+                                  className="subPill"
+                                  aria-pressed={activeSub === sub.id}
+                                  onClick={() =>
+                                    setDomainSubFilter((prev) => ({
+                                      ...prev,
+                                      [def.id]: prev[def.id] === sub.id ? null : sub.id,
+                                    }))
+                                  }
+                                >
+                                  <span>{sub.label[locale]}</span>
+                                  <span className="filterCount">{subCount}</span>
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+
+                        {renderGridOrList(shownItems, "h4", true)}
+
+                        {remaining > 0 || (isExpanded && !activeSub && filteredItems.length > DOMAIN_PREVIEW_LIMIT + 1) ? (
+                          <div className="archiveExpandRow">
+                            {remaining > 0 ? (
+                              <>
+                                <button
+                                  type="button"
+                                  className="archiveExpandBtn"
+                                  onClick={() =>
+                                    setExpandedDomains((prev) => ({ ...prev, [def.id]: true }))
+                                  }
+                                >
+                                  <span>
+                                    {t.projectsSection.groups.moreInCategory(
+                                      remaining,
+                                      def.label[locale],
+                                    )}
+                                  </span>
+                                </button>
+                                <button
+                                  type="button"
+                                  className="archiveExpandGhostBtn"
+                                  onClick={() => handleSelectPath(def.id, null)}
+                                >
+                                  <span>
+                                    {t.projectsSection.groups.viewAllInCategory(
+                                      def.label[locale],
+                                      items.length,
+                                    )}
+                                  </span>
+                                  <IconArrowRight size={14} />
+                                </button>
+                              </>
+                            ) : (
+                              <button
+                                type="button"
+                                className="archiveExpandGhostBtn"
+                                onClick={() =>
+                                  setExpandedDomains((prev) => ({ ...prev, [def.id]: false }))
+                                }
+                              >
+                                {t.projectsSection.groups.showLess}
+                              </button>
+                            )}
+                          </div>
                         ) : null}
-                      </div>
+                      </section>
                     );
                   })}
                 </div>
@@ -743,12 +911,12 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
                       <p className="subGroupDesc">{def.description[locale]}</p>
                     </div>
                   </div>
-                  {renderGridOrList(items, "h4")}
+                  {renderGridOrList(items, "h4", true)}
                 </section>
               ))}
             </div>
           ) : visibleProjects.length ? (
-            renderGridOrList(visibleProjects, "h3")
+            renderGridOrList(visibleProjects, "h3", true)
           ) : (
             <div className="searchEmpty">
               <strong>{t.projectsSection.search.emptyTitle}</strong>
