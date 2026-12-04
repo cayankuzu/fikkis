@@ -364,9 +364,9 @@ export const projectSubcategoryMap: Record<string, ProjectSubcategory> = {
   "uniforumhub-flyer": "design-visuals",
 };
 
-/** Her kategori içindeki projelerin öncelikli gösterim sırası. */
+/** Her kategori içindeki projelerin en iyiden en hafife gösterim sırası. */
 const priorityOrder: string[] = [
-  // Bilim & Fizik
+  // Bilim & Fizik (En iyiden en hafife)
   "event-horizon",
   "life-of-a-photon",
   "simulab",
@@ -377,13 +377,13 @@ const priorityOrder: string[] = [
   "general-relativity",
   "jump-analysis",
   "kepce-operatoru",
-  // Oyunlar
+  // Oyunlar (En iyiden en hafife)
   "raddy",
   "whats-in-the-box",
+  "stresst",
   "parking",
   "trophe-as-cat",
   "merbut",
-  "stresst",
   "beatter",
   "battle-ground",
   "bibish",
@@ -391,34 +391,34 @@ const priorityOrder: string[] = [
   "dream-of-the-photo",
   "asmaca",
   "son-40-saniye",
-  "card-race",
   "battleship",
+  "card-race",
   "old-maid",
   "tictactoe",
-  "snake",
   "monster-wrangler",
-  "catch-the-clown",
-  "burger-dog",
   "feed-the-dragon",
-  // Mobil
+  "burger-dog",
+  "snake",
+  "catch-the-clown",
+  // Mobil (En iyiden en hafife)
   "universe",
   "sorita",
-  "wmatch",
   "zlip",
+  "wmatch",
   "etkinlink",
-  // Web & Araçlar
+  // Web & Araçlar (En iyiden en hafife)
   "cayan-kuzu-cv",
   "mizan",
   "how-to-spend-128b",
+  "audioroom",
   "trai",
   "desain",
   "mrap",
-  "audioroom",
   "remember",
-  // Tasarım & Yayın
+  // Tasarım & Yayın (En iyiden en hafife)
   "atkafasi",
-  "atkafasi-stickers",
   "universe-poster",
+  "atkafasi-stickers",
   "sorita-promo",
   "audio-room-poster",
   "uniforumhub-flyer",
@@ -426,19 +426,19 @@ const priorityOrder: string[] = [
 
 /**
  * Öne çıkan 10 amiral gemisi: 1 tam-genişlik Spotlight (CV) + 3x3 kusursuz vitrin ızgarası.
- * Her disiplinden en güçlü ve güncel işleri dengeli biçimde temsil eder.
+ * En iyiden en iyiye sıralıdır.
  */
 export const featuredOrder: string[] = [
   "cayan-kuzu-cv",
   "event-horizon",
   "life-of-a-photon",
   "simulab",
+  "raddy",
   "mizan",
   "how-to-spend-128b",
   "beatter",
   "universe",
   "zlip",
-  "whats-in-the-box",
 ];
 
 const featuredSet = new Set(featuredOrder);
