@@ -407,9 +407,9 @@ const priorityOrder: string[] = [
   "zlip",
   "etkinlink",
   // Web & Araçlar
+  "cayan-kuzu-cv",
   "mizan",
   "how-to-spend-128b",
-  "cayan-kuzu-cv",
   "trai",
   "desain",
   "mrap",
@@ -425,14 +425,14 @@ const priorityOrder: string[] = [
 ];
 
 /**
- * Öne çıkan 10 amiral gemisi: 1 tam-genişlik Spotlight + 3x3 kusursuz vitrin ızgarası.
+ * Öne çıkan 10 amiral gemisi: 1 tam-genişlik Spotlight (CV) + 3x3 kusursuz vitrin ızgarası.
  * Her disiplinden en güçlü ve güncel işleri dengeli biçimde temsil eder.
  */
 export const featuredOrder: string[] = [
+  "cayan-kuzu-cv",
   "event-horizon",
   "life-of-a-photon",
   "simulab",
-  "pulse-plus",
   "mizan",
   "how-to-spend-128b",
   "beatter",
