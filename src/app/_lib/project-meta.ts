@@ -343,6 +343,7 @@ export const projectSubcategoryMap: Record<string, ProjectSubcategory> = {
   etkinlink: "mobile-prototype",
 
   // Web & Araçlar — Etkileşimli Araç & Veri
+  pichsel: "web-tools",
   mizan: "web-tools",
   "how-to-spend-128b": "web-tools",
   "cayan-kuzu-cv": "web-tools",
@@ -408,6 +409,7 @@ const priorityOrder: string[] = [
   "etkinlink",
   // Web & Araçlar (En iyiden en hafife)
   "cayan-kuzu-cv",
+  "pichsel",
   "mizan",
   "how-to-spend-128b",
   "audioroom",
@@ -430,6 +432,7 @@ const priorityOrder: string[] = [
  */
 export const featuredOrder: string[] = [
   "cayan-kuzu-cv",
+  "pichsel",
   "event-horizon",
   "life-of-a-photon",
   "simulab",
@@ -438,7 +441,6 @@ export const featuredOrder: string[] = [
   "how-to-spend-128b",
   "beatter",
   "universe",
-  "zlip",
 ];
 
 const featuredSet = new Set(featuredOrder);

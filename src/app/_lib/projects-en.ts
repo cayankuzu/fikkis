@@ -7,6 +7,38 @@ export type ProjectEnOverride = Partial<
 >;
 
 export const projectsEn: Record<string, ProjectEnOverride> = {
+  pichsel: {
+    title: "Pichsel",
+    hook: "Turn your own cat or dog photo into a realistic 32-bit pixel art companion that lives right on your Windows & macOS desktop.",
+    description:
+      "A lightweight, zero-API, zero-signup 32-bit pixel desktop pet for Windows & macOS (plus an interactive web preview) engineered for minimal CPU/RAM usage (dpr=1 transparent overlay + adaptive 30/10 FPS). Installation: Download Pichsel-Setup.exe (Windows, with automatic OTA updates) or the .dmg (macOS) from GitHub Releases, or try it immediately in your browser at pichsel.vercel.app. How to use: Pick starter Cat (Mochi) or Dog (Milo) and drop them onto your desktop; hover for 5 live stat bars, click for the floating pixel toy dock, place bowls & toys anywhere (right-click or × to remove), press Ctrl+Shift+P for Ghost Focus Mode, or open the Create tab to turn your own pet photo into a 96-frame 4-pack HD Atlas via Gemini/ChatGPT.",
+    platform: "Windows (.exe) · macOS (.dmg) · Web (Electron, React 19, TypeScript)",
+    status: "Live · v1.0.2 (Auto OTA)",
+    role: "Concept · Electron transparent overlay & OTA · 2D sprite slicer · Behavior/physics engine · UI/UX",
+    highlights: [
+      "Install & OTA: Free Windows installer (Pichsel-Setup.exe with automatic OTA updates) and macOS (.dmg) via GitHub Releases, plus zero-install web preview at pichsel.vercel.app",
+      "Living interconnected gameplay: True 2D roaming, 5 interconnected stat bars, realistic digestion/poop & hydration/pee cycles, 18 real pet & toy SFX, Ghost Mode (Ctrl+Shift+P), and Vacation Mode",
+      "Create your own pet (3 steps · 96-frame HD Atlas): + New Character → copy HD prompt → generate with your pet photo in Gemini/ChatGPT → drop sheet; 3-pass white-halo defringer, Pack 1–4 tabs, and .pichsel.json export/import",
+      "Viral sharing: One-click 9:16 Instagram Story PNG card generator and dynamic Open Graph rich preview links for WhatsApp & Instagram DM",
+    ],
+    ctaLabel: "Try on Web",
+    purchase: {
+      href: "https://github.com/cayankuzu/pichsel/releases/latest",
+      label: "Download Desktop (.exe / .dmg)",
+      store: "GitHub Releases",
+    },
+    tags: ["Desktop App", "32-Bit Pixel Art", "Electron + OTA", "Interactive Pet"],
+    images: [
+      {
+        caption:
+          "Pichsel Play view: stationary synced mirror, 5 live pixel stat bars, 8 interactive care & toy tiles, and floating micro-HUD over the live pet",
+      },
+      {
+        caption:
+          "Pichsel Create view: 3-step AI sprite sheet workflow, 4-Pack HD Atlas, dark-background zero-halo cutout preview, and permanent frame/row editing",
+      },
+    ],
+  },
   mizan: {
     title: "MIZAN",
     hook: "A 10-instrument human calibration lab measuring the true error margin of your eye, ear, and timing — without rulers, protractors, or stopwatches.",
