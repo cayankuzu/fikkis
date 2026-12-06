@@ -94,6 +94,48 @@ export const RADDY_ITCH_URL = "https://memode.itch.io/raddy";
 
 export const projects: Project[] = [
   {
+    id: "pichsel",
+    featured: true,
+    category: "web",
+    tags: ["Masaüstü Uygulaması", "32-Bit Piksel", "Electron + OTA", "Etkileşimli Pet"],
+    title: "Pichsel",
+    hook: "Kendi kedini veya köpeğini fotoğrafından gerçekçi 32-bit piksel sanatına dönüştürüp Windows & macOS masaüstünde canlı olarak yaşatan etkileşimli masaüstü arkadaşı.",
+    description:
+      "Sıfır yapay zeka API maliyeti, sıfır kayıt ve düşük CPU/RAM tüketimiyle (dpr=1 şeffaf katman + uyarlanabilir 30/10 FPS) Windows ve macOS masaüstünde pencerelerin üzerinde veya yalnızca masaüstünde yaşayan 32-bit piksel evcil hayvan uygulaması. Kurulum: GitHub Releases sayfasından Windows için otomatik OTA güncelleme destekli Pichsel-Setup.exe (veya macOS için .dmg) indirip kurabilir ya da doğrudan pichsel.vercel.app üzerinden kurulumsuz deneyebilirsin. Kullanım: İlk açılışta hazır Kedi (Mırmır) veya Köpek (Pati) seçip tek tıkla masaüstüne bırak; üzerine gelince 5 canlı barı gör, tıklayınca yüzen oyuncak panelinden mama, su, süpürge, lazer, fare, yumak, karton kutu, kedi otu, top, kemik, frizbi, ördek veya yatak yerleştir (sağ tık veya × ile kaldır). Kendi hayvanını oluşturmak için Kurulum sekmesinden tek tıkla HD promptu kopyalayıp fotoğrafınla Gemini/ChatGPT'ye ver ve çıkan sprite sheet'i bırak — arka plan ve koyu zemindeki beyaz kenar haleleri 3 aşamalı otomatik temizlenir.",
+    platform: "Windows (.exe) · macOS (.dmg) · Web (Electron, React 19, TypeScript)",
+    status: "Canlı · v1.0.2 (Otomatik OTA)",
+    role: "Konsept · Electron şeffaf overlay & OTA · 2D sprite slicer · Fizik/davranış motoru · UI/UX",
+    tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "GitHub Releases OTA"],
+    highlights: [
+      "Kurulum & OTA: Windows (Pichsel-Setup.exe, otomatik güncelleme) ve macOS (.dmg) sürümleri GitHub Releases üzerinden ücretsiz indirilir; tarayıcıda pichsel.vercel.app üzerinden kurulumsuz çalışır",
+      "Gerçekçi canlı oynanış: 2D serbest gezinme, 5 birbirine bağlı stat barı (Can, Tokluk, Su, Temizlik, İlgi), mama sonrası sindirim/kaka ve su sonrası çiş döngüsü, 18 gerçek kedi/köpek/oyuncak ses efekti, Ctrl+Shift+P Hayalet Modu ve Tatil Modu",
+      "Kendi hayvanını üret (3 adım · 96 kare HD Atlas): + Yeni Karakter → HD promptu kopyala → fotoğrafınla Gemini/ChatGPT'de üret → sürükle bırak; 3 geçişli beyaz hale temizleyici, Paket 1–4 sekmeli düzenleme ve .pichsel.json dışa/içe aktarım",
+      "Viral paylaşım: Tek tıkla 9:16 Instagram Hikaye PNG kartı üretimi ve WhatsApp / Instagram DM için dinamik Open Graph zengin önizleme linki",
+    ],
+    href: "https://pichsel.vercel.app/",
+    ctaLabel: "Web’de Dene",
+    websiteUrl: "https://pichsel.vercel.app/",
+    purchase: {
+      href: "https://github.com/cayankuzu/pichsel/releases/latest",
+      label: "Masaüstü İndir (.exe / .dmg)",
+      store: "GitHub Releases",
+    },
+    sourceUrl: "https://github.com/cayankuzu/pichsel",
+    images: [
+      {
+        src: "/project-previews/pichsel.png",
+        caption:
+          "Pichsel Oyna ekranı: sabit senkron ayna, 5 canlı piksel stat barı, 8 etkileşimli eşya/oyuncak rafı ve canlı hayvan üzerinde yüzen mikro-HUD",
+      },
+      {
+        src: "/project-previews/pichsel-setup.png",
+        caption:
+          "Pichsel Kurulum ekranı: 3 adımlı AI sprite sheet üretimi, 4-Paket HD Atlas, koyu zeminde sıfır beyaz hale kesim önizlemesi ve kalıcı kare/satır düzenleme",
+      },
+    ],
+    tone: "coral",
+  },
+  {
     id: "mizan",
     featured: true,
     category: "web",
