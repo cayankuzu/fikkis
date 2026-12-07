@@ -693,7 +693,7 @@ export const projects: Project[] = [
     description:
       "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve 294 şarkılık KORNA FM. Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; ücretsiz Windows PC sürümü küçük düzeltmeleri imzalı (RSA) yamalarla kendiliğinden alır.",
     platform: "Windows PC · Çevrimiçi 2–16 oyuncu",
-    status: "Canlı · Ücretsiz · v0.17",
+    status: "Canlı · Ücretsiz · v0.18",
     role: "Bağımsız oyun tasarımı · Araç fiziği, hasar ve çevrimiçi ağ",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
