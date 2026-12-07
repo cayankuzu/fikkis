@@ -13,7 +13,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A lightweight, zero-API, zero-signup 32-bit pixel desktop pet for Windows & macOS (plus an interactive web preview) engineered for minimal CPU/RAM usage (dpr=1 transparent overlay + adaptive 30/10 FPS). Installation: Download Pichsel-Setup.exe (Windows, with automatic OTA updates) or the .dmg (macOS) from GitHub Releases, or try it immediately in your browser at pichsel.vercel.app. How to use: Pick starter Cat (Mochi) or Dog (Milo) and drop them onto your desktop; hover for 5 live stat bars, click for the floating pixel toy dock, place bowls & toys anywhere (right-click or × to remove), press Ctrl+Shift+P for Ghost Focus Mode, or open the Create tab to turn your own pet photo into a 96-frame 4-pack HD Atlas via Gemini/ChatGPT.",
     platform: "Windows (.exe) · macOS (.dmg) · Web (Electron, React 19, TypeScript)",
-    status: "Live · v1.0.2 (Auto OTA)",
+    status: "Live · v1.0.3 (Auto OTA)",
     role: "Concept · Electron transparent overlay & OTA · 2D sprite slicer · Behavior/physics engine · UI/UX",
     highlights: [
       "Install & OTA: Free Windows installer (Pichsel-Setup.exe with automatic OTA updates) and macOS (.dmg) via GitHub Releases, plus zero-install web preview at pichsel.vercel.app",
@@ -36,6 +36,33 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       {
         caption:
           "Pichsel Create view: 3-step AI sprite sheet workflow, 4-Pack HD Atlas, dark-background zero-halo cutout preview, and permanent frame/row editing",
+      },
+    ],
+  },
+  "ay-sonu": {
+    title: "Ay Sonu — Stretch the Wage",
+    hook: "Can one minimum-wage worker make it to the end of the month in Turkey? Test the 2026 net minimum wage against auto-updating real Turkish supermarket prices, rent, and monthly bills.",
+    description:
+      "An interactive cost-of-living simulator built around Turkey's 2026 net minimum wage (₺28,075.50) and live daily supermarket prices pulled automatically from marketfiyati.org.tr across BİM, A101, ŞOK, Migros, CarrefourSA, Tarım Kredi, Hakmar, and Istanbul Halk Ekmek via GitHub Actions. Covers 232 real-photo essentials including rent, electricity/water/gas/phone/internet bills, transit, healthcare, hygiene, and everyday groceries. Click any item's price to enter your own custom rent or local price (with one-click reset back to average), inspect live unit price + qty × unit subtotals on every card, track credit-card debt below ₺0, and export your itemized monthly receipt as a shareable Story PNG.",
+    platform: "Web (React 18, TypeScript, Vite & GitHub Actions)",
+    status: "Live web version · v1.0",
+    role: "Concept · Live grocery price pipeline · Daily automation · UI/UX design",
+    highlights: [
+      "Auto-updating real Turkish market data: GitHub Actions daily workflow syncing official marketfiyati.org.tr prices across 7 supermarket chains plus Istanbul Halk Ekmek",
+      "Built for real single-worker survival: 232 real-photo items spanning rent, utility & phone bills, transit, pharmacy/healthcare, hygiene, and everyday groceries",
+      "Editable custom prices & live subtotals: click any card price to enter your own amount (with instant reset to market average) and view both unit price and qty × unit total live",
+      "Negative-balance credit-card debt mode, one-click 1-Month Basic Basket preset, and downloadable thermal receipt Story PNG",
+    ],
+    ctaLabel: "Try the budget",
+    tags: ["Live Market Data", "Cost of Living", "Daily Cron", "React"],
+    images: [
+      {
+        caption:
+          "Ay Sonu main interface: essentials-first ordering, inline custom price editing, and live unit price + qty × unit subtotals on every card",
+      },
+      {
+        caption:
+          "1-Month Basic Basket & Credit-Card Debt mode: live negative-balance tracking once rent, bills, and 30-day groceries exceed the minimum wage",
       },
     ],
   },

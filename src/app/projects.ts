@@ -103,7 +103,7 @@ export const projects: Project[] = [
     description:
       "Sıfır yapay zeka API maliyeti, sıfır kayıt ve düşük CPU/RAM tüketimiyle (dpr=1 şeffaf katman + uyarlanabilir 30/10 FPS) Windows ve macOS masaüstünde pencerelerin üzerinde veya yalnızca masaüstünde yaşayan 32-bit piksel evcil hayvan uygulaması. Kurulum: GitHub Releases sayfasından Windows için otomatik OTA güncelleme destekli Pichsel-Setup.exe (veya macOS için .dmg) indirip kurabilir ya da doğrudan pichsel.vercel.app üzerinden kurulumsuz deneyebilirsin. Kullanım: İlk açılışta hazır Kedi (Mırmır) veya Köpek (Pati) seçip tek tıkla masaüstüne bırak; üzerine gelince 5 canlı barı gör, tıklayınca yüzen oyuncak panelinden mama, su, süpürge, lazer, fare, yumak, karton kutu, kedi otu, top, kemik, frizbi, ördek veya yatak yerleştir (sağ tık veya × ile kaldır). Kendi hayvanını oluşturmak için Kurulum sekmesinden tek tıkla HD promptu kopyalayıp fotoğrafınla Gemini/ChatGPT'ye ver ve çıkan sprite sheet'i bırak — arka plan ve koyu zemindeki beyaz kenar haleleri 3 aşamalı otomatik temizlenir.",
     platform: "Windows (.exe) · macOS (.dmg) · Web (Electron, React 19, TypeScript)",
-    status: "Canlı · v1.0.2 (Otomatik OTA)",
+    status: "Canlı · v1.0.3 (Otomatik OTA)",
     role: "Konsept · Electron şeffaf overlay & OTA · 2D sprite slicer · Fizik/davranış motoru · UI/UX",
     tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "GitHub Releases OTA"],
     highlights: [
@@ -134,6 +134,42 @@ export const projects: Project[] = [
       },
     ],
     tone: "coral",
+  },
+  {
+    id: "ay-sonu",
+    category: "web",
+    tags: ["Canlı Market Verisi", "Yaşam Maliyeti", "Otomatik Cron", "React"],
+    title: "Ay Sonu — Asgariye Sığdır",
+    hook: "Asgari maaşla çalışan 1 kişi ay sonunu getirebilir mi? 2026 net asgari ücretini günlük otomatik güncellenen gerçek Türk market fiyatları, kira ve faturalarla dene.",
+    description:
+      "2026 net asgari ücretini (₺28.075,50) BİM, A101, ŞOK, Migros, CarrefourSA, Tarım Kredi, Hakmar ve İstanbul Halk Ekmek'ten günlük otomatik güncellenen (marketfiyati.org.tr + GitHub Actions) gerçek fiyatlarla harcamaya çalıştığın etkileşimli yaşam maliyeti simülatörü. Kira, elektrik-su-doğalgaz-telefon-internet faturaları, ulaşım, sağlık, hijyen ve temel mutfaktan oluşan 232 gerçek fotoğraflı ürün içerir. Her ürünün fiyatına tıklayıp kendi kiranı veya yerel market fiyatını girebilir, tek tıkla ortalama fiyata dönebilir, her kartta canlı birim fiyat + fiyat×adet satır toplamını görebilir, bakiye sıfırlandığında kredi kartıyla eksiye düşme takibi yapabilir ve ay sonu gider fişini PNG (Story) olarak indirebilirsin.",
+    platform: "Web (React 18, TypeScript, Vite & GitHub Actions)",
+    status: "Canlı Web Sürümü · v1.0",
+    role: "Konsept · Canlı market veri boru hattı · Fiyat otomasyonu · UI/UX tasarım",
+    tools: ["React", "TypeScript", "Vite", "marketfiyati.org.tr API", "GitHub Actions", "Canvas PNG"],
+    highlights: [
+      "Günlük otomatik fiyat güncellemesi: marketfiyati.org.tr resmi verisi ve İstanbul Halk Ekmek 2026 fiyatlarıyla 7 zincir marketi karşılaştıran GitHub Actions veri akışı",
+      "1 kişilik gerçek yaşam odağı: 232 gerçek fotoğraflı kalem — kira, elektrik/su/doğalgaz/telefon/internet faturaları, ulaşım, sağlık, kişisel bakım ve temel mutfak ürünleri",
+      "Kişiselleştirilebilir bütçe & canlı hesap: her ürünün fiyatını inline düzenleme + tek tıkla ortalama fiyata dönüş, kart üzerinde canlı birim fiyat + fiyat×adet satır toplamı",
+      "Eksiye düşme (Kredi Kartı Borcu) modu, tek tıkla 1 Aylık Temel Sepet ön ayarı ve paylaşılabilir termal gider fişi PNG (Story) dışa aktarımı",
+    ],
+    href: "https://ay-sonu.vercel.app/",
+    ctaLabel: "Bütçeyi Dene",
+    websiteUrl: "https://ay-sonu.vercel.app/",
+    sourceUrl: "https://github.com/cayankuzu/ay-sonu",
+    images: [
+      {
+        src: "/project-previews/ay-sonu.png",
+        caption:
+          "Ay Sonu ana ekranı: temel geçim kalemleri önde sıralama, inline düzenlenebilir özel fiyatlar ve kart üzerinde canlı fiyat × adet satır toplamları",
+      },
+      {
+        src: "/project-previews/ay-sonu-debt.png",
+        caption:
+          "1 Aylık Temel Sepet & Kredi Kartı Borcu modu: kira, faturalar ve 30 günlük temel mutfak eklendiğinde canlı eksi bakiye takibi",
+      },
+    ],
+    tone: "green",
   },
   {
     id: "mizan",
@@ -655,14 +691,14 @@ export const projects: Project[] = [
     title: "parKING",
     hook: "Biri römorku çeker, herkes hareket eden römorka park etmeye çalışır. Gerisi kaos.",
     description:
-      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve 294 şarkılık KORNA FM. Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; ücretsiz Windows PC sürümü otomatik OTA yamalarıyla güncel kalır.",
+      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve 294 şarkılık KORNA FM. Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; ücretsiz Windows PC sürümü küçük düzeltmeleri imzalı (RSA) yamalarla kendiliğinden alır.",
     platform: "Windows PC · Çevrimiçi 2–16 oyuncu",
-    status: "Canlı · Ücretsiz · v0.15",
+    status: "Canlı · Ücretsiz · v0.16",
     role: "Bağımsız oyun tasarımı · Araç fiziği, hasar ve çevrimiçi ağ",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
       "Her tekerin ayrı döndüğü lastik fiziği, sürüşü etkileyen gerçekçi hasar sistemi, canlı aynalı kokpit ve 3 pist (OVALanche, Figure H8, RUST IN PEACE)",
-      "Modem ayarı gerektirmeyen 2–16 oyunculu çevrimiçi odalar, 3B sesli sohbet, 294 şarkılık KORNA FM ve otomatik OTA güncellemeleri",
+      "Modem ayarı gerektirmeyen 2–16 oyunculu çevrimiçi odalar, 3B sesli sohbet, 294 şarkılık KORNA FM ve imzalı otomatik yamalar",
     ],
     href: PARKING_ITCH_URL,
     ctaLabel: "Windows için indir",

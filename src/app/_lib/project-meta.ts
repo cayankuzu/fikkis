@@ -344,6 +344,7 @@ export const projectSubcategoryMap: Record<string, ProjectSubcategory> = {
 
   // Web & Araçlar — Etkileşimli Araç & Veri
   pichsel: "web-tools",
+  "ay-sonu": "web-tools",
   mizan: "web-tools",
   "how-to-spend-128b": "web-tools",
   "cayan-kuzu-cv": "web-tools",
@@ -410,6 +411,7 @@ const priorityOrder: string[] = [
   // Web & Araçlar (En iyiden en hafife)
   "cayan-kuzu-cv",
   "pichsel",
+  "ay-sonu",
   "mizan",
   "how-to-spend-128b",
   "audioroom",
