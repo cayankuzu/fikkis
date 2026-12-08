@@ -699,9 +699,9 @@ export const projects: Project[] = [
     title: "FLOOR 13 (13. Kat)",
     hook: "Kulenin tek asansörcüsü sensin. Bazı yolcular hasta, bazıları yalan söylüyor, bazıları artık insan değil. Ve 13. kat bekliyor.",
     description:
-      "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları yakından bakarak (ayrı ayrı kırpan gözler, kıpırdamayan göğüs, yüze konan sinekler), termal/nabız tarayıcısı, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son; tek oturuşta, yaklaşık 20 dakikada bitirilebilir. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir.",
+      "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları yakından bakarak (ayrı ayrı kırpan gözler, kıpırdamayan göğüs, yüze konan sinekler, yarada kıpırdayan kurtçuklar, akına dönen gözler; uzun bakarsan gerçek yüz bir anlığına belirir), termal/nabız tarayıcısı, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son; tek oturuşta, yaklaşık 20 dakikada bitirilebilir. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir.",
     platform: "Web · Windows · Tek oyunculu",
-    status: "Canlı · Ücretsiz · v1.2.0",
+    status: "Canlı · Ücretsiz · v1.3.0",
     role: "Bağımsız oyun tasarımı · Dallanmalı anlatı, prosedürel piksel sanat ve shader'lar",
     tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "WebGL 2"],
     highlights: [
@@ -728,7 +728,7 @@ export const projects: Project[] = [
       },
       {
         src: "/project-previews/floor-13-bars.png",
-        caption: "Yakından bak: gri ten, kan çanağı gözler, ayrı ayrı kırpan göz kapakları — parmaklığın ardındaki şey artık insan değil",
+        caption: "Yakından bak ve fazla uzun bakma: gerçek yüz bir anlığına belirir — oyuk gözler, dişlerle çevrili bir ağız",
       },
       {
         src: "/project-previews/floor-13-corridor.png",
