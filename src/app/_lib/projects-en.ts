@@ -540,9 +540,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "FLOOR 13",
     hook: "You are the tower's last elevator operator. Some passengers are sick, some are lying, some are no longer human. And Floor 13 is waiting.",
     description:
-      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars with a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game.",
+      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars by looking closer (eyes that blink out of step, a chest that never rises, flies settling on a face), a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game.",
     platform: "Web · Windows · Single player",
-    status: "Live · Free · v1.1.0",
+    status: "Live · Free · v1.2.0",
     role: "Independent game design · Branching narrative, procedural pixel art & shaders",
     highlights: [
       "5 nights, 12 interlinked passengers and a building that remembers: infected floors spread, the ones you left behind come back, 6 endings",
@@ -559,7 +559,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     images: [
       { caption: "Crisis: a turning passenger, \"Pull it down to 13!\", one key and a screen that shifts with your heartbeat" },
       { caption: "The cabin: brass panel, lever, fogged mirror and a single objective/subtitle line" },
-      { caption: "The lobby bars: wanted floor, symptoms, scanner and who you let in" },
+      { caption: "Look closer: grey skin, bloodshot eyes, lids that blink out of step — the thing behind the bars is no longer human" },
       { caption: "Night 3, the broken corridor: the fuse clicks in, the motor wakes and something gives chase" },
       { caption: "Main menu: the cabin endlessly descending the shaft past a red Floor 13 plate" },
     ],
