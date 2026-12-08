@@ -340,7 +340,7 @@ export function ProjectGallery({ projects: rawProjects, externalFilter }: Projec
                   <IconArrowUpRight size={14} />
                 </a>
               ) : null}
-              {project.sourceUrl ? (
+              {project.sourceUrl && !project.downloads?.length ? (
                 <a
                   className="listActionBtn"
                   href={project.sourceUrl}

@@ -556,6 +556,19 @@ function purchaseLabel(
   return purchase.label ?? (locale === "en" ? "Purchase" : "Satın al");
 }
 
+const downloadNames = {
+  windows: { tr: "Windows için indir (.exe)", en: "Download for Windows (.exe)" },
+  mac: { tr: "macOS için indir (.dmg)", en: "Download for macOS (.dmg)" },
+  linux: { tr: "Linux için indir (.AppImage)", en: "Download for Linux (.AppImage)" },
+} as const;
+
+function downloadLabel(
+  os: NonNullable<Project["downloads"]>[number]["os"],
+  locale: "tr" | "en" = "tr",
+) {
+  return downloadNames[os][locale];
+}
+
 /** Detay panelindeki buton dizisini proje verisinden üretir. */
 export function getProjectActions(
   project: Project,
@@ -664,6 +677,18 @@ function getLinkActions(
       }
     }
   }
+
+  project.downloads?.forEach((item) => {
+    actions.push({
+      label: downloadLabel(item.os, locale),
+      href: item.href,
+      variant: "secondary",
+      icon: "download",
+      external: true,
+      // aynı sekmede dosyayı başlatır; sayfadan ayrılmaz
+      download: item.href.split("/").pop(),
+    });
+  });
 
   if (project.secondaryHref) {
     actions.push({

@@ -11,22 +11,17 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Pichsel",
     hook: "Turn your own cat or dog photo into a realistic 32-bit pixel art companion that lives right on your Windows & macOS desktop.",
     description:
-      "A lightweight, zero-API, zero-signup 32-bit pixel desktop pet for Windows & macOS (plus an interactive web preview) engineered for minimal CPU/RAM usage (dpr=1 transparent overlay + adaptive 30/10 FPS). Installation: Download Pichsel-Setup.exe (Windows, with automatic OTA updates) or the .dmg (macOS) from GitHub Releases, or try it immediately in your browser at pichsel.vercel.app. How to use: Pick starter Cat (Mochi) or Dog (Milo) and drop them onto your desktop; hover for 5 live stat bars, click for the floating pixel toy dock, place bowls & toys anywhere (right-click or × to remove), press Ctrl+Shift+P for Ghost Focus Mode, or open the Create tab to turn your own pet photo into a 96-frame 4-pack HD Atlas via Gemini/ChatGPT.",
+      "A lightweight, zero-API, zero-signup 32-bit pixel desktop pet for Windows & macOS (plus an interactive web preview) engineered for minimal CPU/RAM usage (dpr=1 transparent overlay + adaptive 30/10 FPS). Installation: One-click download of Pichsel-Setup.exe (Windows, with automatic OTA updates) or a single .dmg for macOS (Apple Silicon & Intel), or try it immediately in your browser at pichsel.vercel.app. How to use: Pick starter Cat (Mochi) or Dog (Milo) and drop them onto your desktop; hover for 5 live stat bars, click for the floating pixel toy dock, place bowls & toys anywhere (right-click or × to remove), press Ctrl+Shift+P for Ghost Focus Mode, or open the Create tab to turn your own pet photo into a 96-frame 4-pack HD Atlas via Gemini/ChatGPT.",
     platform: "Windows (.exe) · macOS (.dmg) · Web (Electron, React 19, TypeScript)",
-    status: "Live · v1.0.3 (Auto OTA)",
+    status: "Live · v1.0.4 (Auto OTA)",
     role: "Concept · Electron transparent overlay & OTA · 2D sprite slicer · Behavior/physics engine · UI/UX",
     highlights: [
-      "Install & OTA: Free Windows installer (Pichsel-Setup.exe with automatic OTA updates) and macOS (.dmg) via GitHub Releases, plus zero-install web preview at pichsel.vercel.app",
+      "Install & OTA: Free one-click Windows installer (Pichsel-Setup.exe with automatic OTA updates) and universal macOS .dmg, plus zero-install web preview at pichsel.vercel.app",
       "Living interconnected gameplay: True 2D roaming, 5 interconnected stat bars, realistic digestion/poop & hydration/pee cycles, 18 real pet & toy SFX, Ghost Mode (Ctrl+Shift+P), and Vacation Mode",
       "Create your own pet (3 steps · 96-frame HD Atlas): + New Character → copy HD prompt → generate with your pet photo in Gemini/ChatGPT → drop sheet; 3-pass white-halo defringer, Pack 1–4 tabs, and .pichsel.json export/import",
       "Viral sharing: One-click 9:16 Instagram Story PNG card generator and dynamic Open Graph rich preview links for WhatsApp & Instagram DM",
     ],
     ctaLabel: "Try on Web",
-    purchase: {
-      href: "https://github.com/cayankuzu/pichsel/releases/latest",
-      label: "Download Desktop (.exe / .dmg)",
-      store: "GitHub Releases",
-    },
     tags: ["Desktop App", "32-Bit Pixel Art", "Electron + OTA", "Interactive Pet"],
     images: [
       {
@@ -43,9 +38,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Pixcast",
     hook: "A tiny pixel island living your real, live weather inside its own glass dome in the corner of your desktop, while its little explorer crafts and digs a whole underground world across your screen on his own.",
     description:
-      "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him; you only step in with one click when he asks for help. Installation: Download Pixcast-Setup.exe (Windows, with automatic OTA updates) from GitHub Releases, or try it without installing at pixcast.vercel.app.",
-    platform: "Windows (.exe) · Web (Electron, React 19, TypeScript)",
-    status: "Live · v1.0.0 (Auto OTA)",
+      "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him; you only step in with one click when he asks for help. Installation: One-click download for Windows (Pixcast-Setup.exe, with automatic OTA updates), macOS (a single .dmg for Apple Silicon & Intel) or Linux (.AppImage), or try it without installing at pixcast.vercel.app.",
+    platform: "Windows (.exe) · macOS (.dmg) · Linux (.AppImage) · Web (Electron, React 19, TypeScript)",
+    status: "Live · v1.0.1 (Auto OTA)",
     role: "Concept · Electron transparent overlay & OTA · Pixel rendering engine · Autonomous character AI & procedural world · UI/UX",
     highlights: [
       "Live weather dome: your location's real weather lives in the island's own sky; rain fills the pond, snow covers the ground, lamps light up at night, and nothing spills outside the dome",
@@ -54,11 +49,6 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       "Real calendar: the island dresses up for Ramadan and Eid, Turkish national days, Halloween, Christmas/New Year, Easter, Lunar New Year and more; click the cottage to open its interior with a live window",
     ],
     ctaLabel: "Try on Web",
-    purchase: {
-      href: "https://github.com/cayankuzu/pixcast/releases/latest",
-      label: "Download Desktop (.exe)",
-      store: "GitHub Releases",
-    },
     tags: ["Desktop App", "Live Weather", "Electron + OTA", "Autonomous Pixel Game"],
     images: [
       {

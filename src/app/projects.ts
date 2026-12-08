@@ -56,6 +56,11 @@ export type Project = {
     /** Mağaza adı, butonda etiketin yanında gösterilir (ör. "itch.io"). */
     store?: string;
   };
+  /**
+   * Doğrudan masaüstü indirmeleri (tek tık, mağaza/GitHub sayfası yok); detay panelinde
+   * her işletim sistemi için bir "İndir" butonu olur. Etiket dile göre otomatik üretilir.
+   */
+  downloads?: { os: "windows" | "mac" | "linux"; href: string }[];
   downloadStatus?: string;
   secondaryHref?: string;
   secondaryLabel?: string;
@@ -101,13 +106,13 @@ export const projects: Project[] = [
     title: "Pichsel",
     hook: "Kendi kedini veya köpeğini fotoğrafından gerçekçi 32-bit piksel sanatına dönüştürüp Windows & macOS masaüstünde canlı olarak yaşatan etkileşimli masaüstü arkadaşı.",
     description:
-      "Sıfır yapay zeka API maliyeti, sıfır kayıt ve düşük CPU/RAM tüketimiyle (dpr=1 şeffaf katman + uyarlanabilir 30/10 FPS) Windows ve macOS masaüstünde pencerelerin üzerinde veya yalnızca masaüstünde yaşayan 32-bit piksel evcil hayvan uygulaması. Kurulum: GitHub Releases sayfasından Windows için otomatik OTA güncelleme destekli Pichsel-Setup.exe (veya macOS için .dmg) indirip kurabilir ya da doğrudan pichsel.vercel.app üzerinden kurulumsuz deneyebilirsin. Kullanım: İlk açılışta hazır Kedi (Mırmır) veya Köpek (Pati) seçip tek tıkla masaüstüne bırak; üzerine gelince 5 canlı barı gör, tıklayınca yüzen oyuncak panelinden mama, su, süpürge, lazer, fare, yumak, karton kutu, kedi otu, top, kemik, frizbi, ördek veya yatak yerleştir (sağ tık veya × ile kaldır). Kendi hayvanını oluşturmak için Kurulum sekmesinden tek tıkla HD promptu kopyalayıp fotoğrafınla Gemini/ChatGPT'ye ver ve çıkan sprite sheet'i bırak — arka plan ve koyu zemindeki beyaz kenar haleleri 3 aşamalı otomatik temizlenir.",
+      "Sıfır yapay zeka API maliyeti, sıfır kayıt ve düşük CPU/RAM tüketimiyle (dpr=1 şeffaf katman + uyarlanabilir 30/10 FPS) Windows ve macOS masaüstünde pencerelerin üzerinde veya yalnızca masaüstünde yaşayan 32-bit piksel evcil hayvan uygulaması. Kurulum: Windows (otomatik OTA güncellemeli Pichsel-Setup.exe) ya da macOS (Apple Silicon ve Intel için tek .dmg) sürümünü tek tıkla indirip kurabilir ya da doğrudan pichsel.vercel.app üzerinden kurulumsuz deneyebilirsin. Kullanım: İlk açılışta hazır Kedi (Mırmır) veya Köpek (Pati) seçip tek tıkla masaüstüne bırak; üzerine gelince 5 canlı barı gör, tıklayınca yüzen oyuncak panelinden mama, su, süpürge, lazer, fare, yumak, karton kutu, kedi otu, top, kemik, frizbi, ördek veya yatak yerleştir (sağ tık veya × ile kaldır). Kendi hayvanını oluşturmak için Kurulum sekmesinden tek tıkla HD promptu kopyalayıp fotoğrafınla Gemini/ChatGPT'ye ver ve çıkan sprite sheet'i bırak — arka plan ve koyu zemindeki beyaz kenar haleleri 3 aşamalı otomatik temizlenir.",
     platform: "Windows (.exe) · macOS (.dmg) · Web (Electron, React 19, TypeScript)",
-    status: "Canlı · v1.0.3 (Otomatik OTA)",
+    status: "Canlı · v1.0.4 (Otomatik OTA)",
     role: "Konsept · Electron şeffaf overlay & OTA · 2D sprite slicer · Fizik/davranış motoru · UI/UX",
     tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "GitHub Releases OTA"],
     highlights: [
-      "Kurulum & OTA: Windows (Pichsel-Setup.exe, otomatik güncelleme) ve macOS (.dmg) sürümleri GitHub Releases üzerinden ücretsiz indirilir; tarayıcıda pichsel.vercel.app üzerinden kurulumsuz çalışır",
+      "Kurulum & OTA: Windows (Pichsel-Setup.exe, otomatik güncelleme) ve macOS (universal .dmg) sürümleri tek tıkla ücretsiz iner; tarayıcıda pichsel.vercel.app üzerinden kurulumsuz çalışır",
       "Gerçekçi canlı oynanış: 2D serbest gezinme, 5 birbirine bağlı stat barı (Can, Tokluk, Su, Temizlik, İlgi), mama sonrası sindirim/kaka ve su sonrası çiş döngüsü, 18 gerçek kedi/köpek/oyuncak ses efekti, Ctrl+Shift+P Hayalet Modu ve Tatil Modu",
       "Kendi hayvanını üret (3 adım · 96 kare HD Atlas): + Yeni Karakter → HD promptu kopyala → fotoğrafınla Gemini/ChatGPT'de üret → sürükle bırak; 3 geçişli beyaz hale temizleyici, Paket 1–4 sekmeli düzenleme ve .pichsel.json dışa/içe aktarım",
       "Viral paylaşım: Tek tıkla 9:16 Instagram Hikaye PNG kartı üretimi ve WhatsApp / Instagram DM için dinamik Open Graph zengin önizleme linki",
@@ -115,11 +120,10 @@ export const projects: Project[] = [
     href: "https://pichsel.vercel.app/",
     ctaLabel: "Web’de Dene",
     websiteUrl: "https://pichsel.vercel.app/",
-    purchase: {
-      href: "https://github.com/cayankuzu/pichsel/releases/latest",
-      label: "Masaüstü İndir (.exe / .dmg)",
-      store: "GitHub Releases",
-    },
+    downloads: [
+      { os: "windows", href: "https://github.com/cayankuzu/pichsel/releases/latest/download/Pichsel-Setup.exe" },
+      { os: "mac", href: "https://github.com/cayankuzu/pichsel/releases/latest/download/Pichsel-mac.dmg" },
+    ],
     sourceUrl: "https://github.com/cayankuzu/pichsel",
     images: [
       {
@@ -142,9 +146,9 @@ export const projects: Project[] = [
     title: "Pixcast",
     hook: "Masaüstünün köşesinde, cam kubbesinde gerçek ve anlık hava durumunu yaşayan küçük bir piksel ada; sakini de kendi kendine craft yapıp masaüstünü kaplayan yeraltı dünyasını keşfediyor.",
     description:
-      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: ona karışmaz, onu taşıyamazsın; yalnızca zor anlarda yardım istediğinde tek tıkla yardım edersin. Kurulum: GitHub Releases'tan otomatik OTA güncellemeli Pixcast-Setup.exe'yi (Windows) indir ya da pixcast.vercel.app üzerinden kurulumsuz dene.",
-    platform: "Windows (.exe) · Web (Electron, React 19, TypeScript)",
-    status: "Canlı · v1.0.0 (Otomatik OTA)",
+      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: ona karışmaz, onu taşıyamazsın; yalnızca zor anlarda yardım istediğinde tek tıkla yardım edersin. Kurulum: Windows (otomatik OTA güncellemeli Pixcast-Setup.exe), macOS (Apple Silicon ve Intel için tek .dmg) ya da Linux (.AppImage) sürümünü tek tıkla indir veya pixcast.vercel.app üzerinden kurulumsuz dene.",
+    platform: "Windows (.exe) · macOS (.dmg) · Linux (.AppImage) · Web (Electron, React 19, TypeScript)",
+    status: "Canlı · v1.0.1 (Otomatik OTA)",
     role: "Konsept · Electron şeffaf overlay & OTA · Piksel render motoru · Otonom karakter AI & prosedürel dünya · UI/UX",
     tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "Open-Meteo", "GitHub Releases OTA"],
     highlights: [
@@ -156,11 +160,11 @@ export const projects: Project[] = [
     href: "https://pixcast.vercel.app/",
     ctaLabel: "Web’de Dene",
     websiteUrl: "https://pixcast.vercel.app/",
-    purchase: {
-      href: "https://github.com/cayankuzu/pixcast/releases/latest",
-      label: "Masaüstü İndir (.exe)",
-      store: "GitHub Releases",
-    },
+    downloads: [
+      { os: "windows", href: "https://github.com/cayankuzu/pixcast/releases/latest/download/Pixcast-Setup.exe" },
+      { os: "mac", href: "https://github.com/cayankuzu/pixcast/releases/latest/download/Pixcast-mac.dmg" },
+      { os: "linux", href: "https://github.com/cayankuzu/pixcast/releases/latest/download/Pixcast-linux.AppImage" },
+    ],
     sourceUrl: "https://github.com/cayankuzu/pixcast",
     images: [
       {
