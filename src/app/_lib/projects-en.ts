@@ -40,7 +40,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him; you only step in with one click when he asks for help. Installation: One-click download for Windows (Pixcast-Setup.exe, with automatic OTA updates), macOS (a single .dmg for Apple Silicon & Intel) or Linux (.AppImage), or try it without installing at pixcast.vercel.app.",
     platform: "Windows (.exe) · macOS (.dmg) · Linux (.AppImage) · Web (Electron, React 19, TypeScript)",
-    status: "Live · v1.0.1 (Auto OTA)",
+    status: "Live · v1.0.2 (Auto OTA)",
     role: "Concept · Electron transparent overlay & OTA · Pixel rendering engine · Autonomous character AI & procedural world · UI/UX",
     highlights: [
       "Live weather dome: your location's real weather lives in the island's own sky; rain fills the pond, snow covers the ground, lamps light up at night, and nothing spills outside the dome",

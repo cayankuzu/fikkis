@@ -148,7 +148,7 @@ export const projects: Project[] = [
     description:
       "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: ona karışmaz, onu taşıyamazsın; yalnızca zor anlarda yardım istediğinde tek tıkla yardım edersin. Kurulum: Windows (otomatik OTA güncellemeli Pixcast-Setup.exe), macOS (Apple Silicon ve Intel için tek .dmg) ya da Linux (.AppImage) sürümünü tek tıkla indir veya pixcast.vercel.app üzerinden kurulumsuz dene.",
     platform: "Windows (.exe) · macOS (.dmg) · Linux (.AppImage) · Web (Electron, React 19, TypeScript)",
-    status: "Canlı · v1.0.1 (Otomatik OTA)",
+    status: "Canlı · v1.0.2 (Otomatik OTA)",
     role: "Konsept · Electron şeffaf overlay & OTA · Piksel render motoru · Otonom karakter AI & prosedürel dünya · UI/UX",
     tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "Open-Meteo", "GitHub Releases OTA"],
     highlights: [
