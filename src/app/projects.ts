@@ -647,6 +647,57 @@ export const projects: Project[] = [
     tone: "red",
   },
   {
+    id: "floor-13",
+    featured: true,
+    category: "game",
+    tags: ["Korku", "Anlatı", "Piksel Sanat"],
+    desktopOnly: true,
+    title: "FLOOR 13 (13. Kat)",
+    hook: "Kulenin tek asansörcüsü sensin. Bazı yolcular hasta, bazıları yalan söylüyor, bazıları artık insan değil. Ve 13. kat bekliyor.",
+    description:
+      "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları termal/nabız tarayıcısı, sakin kayıt defteri, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir.",
+    platform: "Web · Windows · Tek oyunculu",
+    status: "Canlı · Ücretsiz · v1.0.0",
+    role: "Bağımsız oyun tasarımı · Dallanmalı anlatı, prosedürel piksel sanat ve shader'lar",
+    tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "WebGL 2"],
+    highlights: [
+      "5 gece, 12 birbirine bağlı yolcu ve kararlarını hatırlayan bina hafızası: enfekte katlar yayılır, geride bıraktıkların geri döner, 6 farklı son",
+      "Fiziksel kabin: pirinç tuşlar, kol, ağırlık ibresi, ışık şalteri, buğulu ayna; kriz anlarında kapı sürgüsü, fener flaşı ve acil fren QTE'leri",
+      "480×270 prosedürel hi-bit piksel sanat, kalp atışıyla bükülen CRT/film greni shader'ı, sentezlenmiş uğultu ve anında TR/EN dil geçişi",
+    ],
+    href: "https://cayankuzu.github.io/floor-13/",
+    ctaLabel: "Tarayıcıda oyna",
+    purchase: {
+      href: "https://github.com/cayankuzu/floor-13/releases/latest",
+      label: "Windows için indir",
+      store: "GitHub Releases",
+    },
+    sourceUrl: "https://github.com/cayankuzu/floor-13",
+    images: [
+      {
+        src: "/project-previews/floor-13-crisis.png",
+        caption: "Kriz anı: dönüşen yolcu, \"Mührü kır — kolu 13'e çek!\" ve kalp atışıyla kayan ekran",
+      },
+      {
+        src: "/project-previews/floor-13-mirror.png",
+        caption: "Kabin: pirinç panel, kol ve buğusu silinen aynada valizden uzanan ıslak bir el",
+      },
+      {
+        src: "/project-previews/floor-13-bars.png",
+        caption: "Lobideki parmaklıklar: termal/nabız tarayıcısı, belirtiler ve kimi alacağın kararı",
+      },
+      {
+        src: "/project-previews/floor-13-corridor.png",
+        caption: "Gece 3, bozuk koridor: sigorta oturur, motor uyanır ve bir şey seni kovalar",
+      },
+      {
+        src: "/project-previews/floor-13-menu.png",
+        caption: "Ana menü: asansör boşluğunda durmadan inen kabin ve kırmızı 13. kat levhası",
+      },
+    ],
+    tone: "red",
+  },
+  {
     id: "whats-in-the-box",
     featured: true,
     category: "game",

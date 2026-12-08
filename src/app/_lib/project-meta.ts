@@ -309,6 +309,7 @@ export const projectSubcategoryMap: Record<string, ProjectSubcategory> = {
   raddy: "game-pc",
   "whats-in-the-box": "game-pc",
   parking: "game-pc",
+  "floor-13": "game-pc",
   "trophe-as-cat": "game-pc",
   merbut: "game-pc",
   stresst: "game-pc",
@@ -381,6 +382,7 @@ const priorityOrder: string[] = [
   "kepce-operatoru",
   // Oyunlar (En iyiden en hafife)
   "raddy",
+  "floor-13",
   "whats-in-the-box",
   "stresst",
   "parking",
