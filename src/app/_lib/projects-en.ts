@@ -39,6 +39,38 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       },
     ],
   },
+  pixcast: {
+    title: "Pixcast",
+    hook: "A tiny pixel island living your real, live weather inside its own glass dome in the corner of your desktop, while its little explorer crafts and digs a whole underground world across your screen on his own.",
+    description:
+      "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him; you only step in with one click when he asks for help. Installation: Download Pixcast-Setup.exe (Windows, with automatic OTA updates) from GitHub Releases, or try it without installing at pixcast.vercel.app.",
+    platform: "Windows (.exe) · Web (Electron, React 19, TypeScript)",
+    status: "Live · v1.0.0 (Auto OTA)",
+    role: "Concept · Electron transparent overlay & OTA · Pixel rendering engine · Autonomous character AI & procedural world · UI/UX",
+    highlights: [
+      "Live weather dome: your location's real weather lives in the island's own sky; rain fills the pond, snow covers the ground, lamps light up at night, and nothing spills outside the dome",
+      "Like watching a streamer: an autonomous explorer with A* pathfinding who digs, places ladders, builds a bench and furnace and upgrades through 7 tool tiers; biome- and time-based monsters, critters and a golem boss deep below",
+      "God role: he only asks for help at critical moments (low health, out of ladders or torches, stuck); click the icon beside his head to send it",
+      "Real calendar: the island dresses up for Ramadan and Eid, Turkish national days, Halloween, Christmas/New Year, Easter, Lunar New Year and more; click the cottage to open its interior with a live window",
+    ],
+    ctaLabel: "Try on Web",
+    purchase: {
+      href: "https://github.com/cayankuzu/pixcast/releases/latest",
+      label: "Download Desktop (.exe)",
+      store: "GitHub Releases",
+    },
+    tags: ["Desktop App", "Live Weather", "Electron + OTA", "Autonomous Pixel Game"],
+    images: [
+      {
+        caption:
+          "Pixcast on the web: live weather card, gauges, weather scenarios, and the pixel island living in its own glass dome in the page corner",
+      },
+      {
+        caption:
+          "Desktop version: the explorer climbs a snowy mountain using ladders he placed himself, while the island lives its real weather under its own sky",
+      },
+    ],
+  },
   "ay-sonu": {
     title: "Ay Sonu — Stretch the Wage",
     hook: "Can one minimum-wage worker make it to the end of the month in Turkey? Test the 2026 net minimum wage against auto-updating real Turkish supermarket prices, rent, and monthly bills.",

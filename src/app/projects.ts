@@ -136,6 +136,47 @@ export const projects: Project[] = [
     tone: "coral",
   },
   {
+    id: "pixcast",
+    category: "web",
+    tags: ["Masaüstü Uygulaması", "Canlı Hava Durumu", "Electron + OTA", "Otonom Piksel Oyun"],
+    title: "Pixcast",
+    hook: "Masaüstünün köşesinde, cam kubbesinde gerçek ve anlık hava durumunu yaşayan küçük bir piksel ada; sakini de kendi kendine craft yapıp masaüstünü kaplayan yeraltı dünyasını keşfediyor.",
+    description:
+      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: ona karışmaz, onu taşıyamazsın; yalnızca zor anlarda yardım istediğinde tek tıkla yardım edersin. Kurulum: GitHub Releases'tan otomatik OTA güncellemeli Pixcast-Setup.exe'yi (Windows) indir ya da pixcast.vercel.app üzerinden kurulumsuz dene.",
+    platform: "Windows (.exe) · Web (Electron, React 19, TypeScript)",
+    status: "Canlı · v1.0.0 (Otomatik OTA)",
+    role: "Konsept · Electron şeffaf overlay & OTA · Piksel render motoru · Otonom karakter AI & prosedürel dünya · UI/UX",
+    tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "Open-Meteo", "GitHub Releases OTA"],
+    highlights: [
+      "Canlı hava kubbesi: konumunun gerçek hava durumu adanın kendi gökyüzünde yaşar; yağmur gölete düşer, kar zemini kaplar, gece lambalar yanar ve hiçbir hava olayı kubbenin dışına taşmaz",
+      "Bir yayıncıyı izler gibi: A* yol bulma ile kazan, merdiven koyan, tezgâh/fırın kurup 7 kademe alet geliştiren otonom kaşif; biyoma ve saate göre düşmanlar, canlılar ve derinlerde bir golem boss",
+      "Tanrı rolü: kaşif yalnızca kritik anlarda (canı azalınca, merdiveni/meşalesi bitince, sıkışınca) yardım ister; başının yanındaki ikona tıklayarak yardım gönderirsin",
+      "Gerçek takvim: Ramazan ve Kurban Bayramı, 23 Nisan, 29 Ekim, Cadılar Bayramı, Noel/Yılbaşı, Paskalya, Ay Yeni Yılı ve daha fazlasında ada süslenir; eve tıklayınca canlı pencereli ev içi açılır",
+    ],
+    href: "https://pixcast.vercel.app/",
+    ctaLabel: "Web’de Dene",
+    websiteUrl: "https://pixcast.vercel.app/",
+    purchase: {
+      href: "https://github.com/cayankuzu/pixcast/releases/latest",
+      label: "Masaüstü İndir (.exe)",
+      store: "GitHub Releases",
+    },
+    sourceUrl: "https://github.com/cayankuzu/pixcast",
+    images: [
+      {
+        src: "/project-previews/pixcast.png",
+        caption:
+          "Pixcast web sürümü: anlık hava kartı, ölçüm barları, hava senaryoları ve sayfanın köşesinde kendi cam kubbesinde yaşayan piksel ada",
+      },
+      {
+        src: "/project-previews/pixcast-desktop.png",
+        caption:
+          "Masaüstü sürümü: kaşif kendi koyduğu merdivenlerle karlı dağa tırmanırken ada, kendi gökyüzünde gerçek hava durumunu yaşıyor",
+      },
+    ],
+    tone: "blue",
+  },
+  {
     id: "ay-sonu",
     category: "web",
     tags: ["Canlı Market Verisi", "Yaşam Maliyeti", "Otomatik Cron", "React"],
