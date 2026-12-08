@@ -310,6 +310,28 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       { caption: "Student profile and event albums" },
     ],
   },
+  "stack-drift": {
+    title: "STACK DRIFT",
+    hook: "Drift through an open city, wreck buildings, shake off the police. How long can you survive?",
+    description:
+      "An open-city drift, destruction and police-chase game that runs in the browser with no install. The driving physics are built on a real tyre model, so the car does not slide on its own: a drift starts with Space, is held with the throttle, its angle is set with the steering, and the car straightens up when you lift off. Hundreds of pedestrians live in the city, from crowds waiting to cross to dog walkers, pigeon flocks and horses, and they scatter when a car comes close. Commit a crime and the police join in, with the chase getting tougher as the stars climb. Damage depends only on what you hit; cars that hit you just push you. Survival time, drift points and a combo multiplier chase the high score. Sunset, neon night, rain and fog; realistic PBR or pixel graphics; 2.5D, chase and cockpit cameras. Play with the keyboard on desktop or with touch controls on phones and tablets.",
+    platform: "Web (desktop · mobile · tablet) · Single player",
+    status: "Live · Free",
+    role: "Independent game design · Vehicle physics, collisions and city simulation",
+    highlights: [
+      "Driving built on a real tyre model: drifts that start with Space, are held on the throttle, caught with counter-steer and recover when you lift; live drift angle, points and combo",
+      "A living city: hundreds of pedestrians, crowds, dog walkers, pigeon flocks and horses; destructible street props, exploding barrels and a police chase that escalates with your crimes",
+      "Survival time and best time, fault-based damage (cars that hit you deal none), 4 atmospheres, realistic and pixel graphics, 3 cameras; touch controls on phones",
+    ],
+    ctaLabel: "Play in browser",
+    tags: ["Drift", "Open City", "Destruction"],
+    images: [
+      { caption: "Neon night: chase camera among lit-up towers" },
+      { caption: "Sunset drift: tyre smoke as the rear steps out, crowds on the pavement" },
+      { caption: "Rainy night: wet asphalt, street lamps and shop-window light" },
+      { caption: "2.5D camera: junctions, buildings and city traffic from above" },
+    ],
+  },
   beatter: {
     title: "beaTTer",
     hook: "A Rock-Paper-Scissors opponent that seals its move with SHA-256 on a frame before your hand lands: it reads your fingers in mid-air and, under the tournament setting, cannot lose a valid round by rule.",

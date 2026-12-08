@@ -471,6 +471,47 @@ export const projects: Project[] = [
     tone: "amber",
   },
   {
+    id: "stack-drift",
+    featured: true,
+    category: "game",
+    tags: ["Drift", "Açık Şehir", "Yıkım"],
+    title: "STACK DRIFT",
+    hook: "Açık şehirde drift at, binaları yık, polisi atlat. Ne kadar hayatta kalabilirsin?",
+    description:
+      "Tarayıcıda, kurulumsuz çalışan açık şehir drift, yıkım ve polis kaçışı oyunu. Gerçek lastik modeline dayanan sürüş fiziğinde araba kendi kendine kaymaz; drift Space ile başlar, gazla sürer, direksiyonla açısı ayarlanır ve gaz kesilince araba toparlanır. Şehirde yüzlerce yaya, karşıdan karşıya geçmeyi bekleyen kalabalıklar, köpek gezdirenler, güvercin sürüleri ve atlar yaşar; araba yaklaşınca dağılıp kaçarlar. Suç işlediğinde polis devreye girer, yıldızlar arttıkça takip sertleşir. Hasar yalnızca senin çarpmana göre hesaplanır; sana çarpan araçlar seni sadece iter. Hayatta kalma süresi, drift puanı ve kombo çarpanı rekor için yarışır. Gün batımı, neon gece, yağmur ve sis atmosferi; gerçekçi PBR veya piksel grafik; 2.5D, takip ve kokpit kamerası. Masaüstünde klavyeyle, telefonda ve tablette dokunmatik kontrollerle oynanır.",
+    platform: "Web (masaüstü · mobil · tablet) · Tek oyunculu",
+    status: "Canlı · Ücretsiz",
+    role: "Bağımsız oyun tasarımı · Araç fiziği, çarpışma ve şehir simülasyonu",
+    tools: ["Three.js", "React 19", "TypeScript", "Vite", "Vitest", "GitHub Pages"],
+    highlights: [
+      "Gerçek lastik modeline dayanan sürüş: Space ile başlayan, gazla sürdürülen, ters direksiyonla tutulan ve gaz kesilince toparlanan drift; canlı drift açısı, puan ve kombo",
+      "Yaşayan şehir: yüzlerce yaya, kalabalıklar, köpek gezdirenler, güvercin sürüleri ve atlar; yıkılabilir şehir eşyaları, patlayan variller ve suça göre tırmanan polis takibi",
+      "Hayatta kalma süresi ve rekor, kusura göre hasar (sana çarpan araç hasar vermez), 4 atmosfer, gerçekçi ve piksel grafik, 3 kamera; telefonda dokunmatik kontrol",
+    ],
+    href: "https://cayankuzu.github.io/stack-drift/",
+    ctaLabel: "Tarayıcıda oyna",
+    sourceUrl: "https://github.com/cayankuzu/stack-drift",
+    images: [
+      {
+        src: "/project-previews/stack-drift-neon.jpg",
+        caption: "Neon gece: ışıklı gökdelenler arasında takip kamerasıyla sürüş",
+      },
+      {
+        src: "/project-previews/stack-drift-drift.jpg",
+        caption: "Gün batımında drift: arka kayarken lastik dumanı, kaldırımda kalabalıklar",
+      },
+      {
+        src: "/project-previews/stack-drift-rain.jpg",
+        caption: "Yağmurlu gece: ıslak asfalt, sokak lambaları ve vitrin ışıkları",
+      },
+      {
+        src: "/project-previews/stack-drift-topdown.jpg",
+        caption: "2.5D kamera: kavşaklar, binalar ve şehir trafiği yukarıdan",
+      },
+    ],
+    tone: "violet",
+  },
+  {
     id: "beatter",
     featured: true,
     category: "game",

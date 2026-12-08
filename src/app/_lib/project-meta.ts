@@ -314,6 +314,7 @@ export const projectSubcategoryMap: Record<string, ProjectSubcategory> = {
   merbut: "game-pc",
   stresst: "game-pc",
   // Oyunlar — Web 3B, AI & Sandbox
+  "stack-drift": "game-3d-ai",
   beatter: "game-3d-ai",
   "battle-ground": "game-3d-ai",
   bibish: "game-3d-ai",
@@ -389,6 +390,7 @@ const priorityOrder: string[] = [
   "parking",
   "trophe-as-cat",
   "merbut",
+  "stack-drift",
   "beatter",
   "battle-ground",
   "bibish",
