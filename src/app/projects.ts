@@ -121,8 +121,8 @@ export const projects: Project[] = [
     ctaLabel: "Web’de Dene",
     websiteUrl: "https://pichsel.vercel.app/",
     downloads: [
-      { os: "windows", href: "https://github.com/cayankuzu/pichsel/releases/latest/download/Pichsel-Setup.exe" },
-      { os: "mac", href: "https://github.com/cayankuzu/pichsel/releases/latest/download/Pichsel-mac.dmg" },
+      { os: "windows", href: "https://pichsel.vercel.app/download/windows" },
+      { os: "mac", href: "https://pichsel.vercel.app/download/mac" },
     ],
     sourceUrl: "https://github.com/cayankuzu/pichsel",
     images: [
@@ -161,9 +161,8 @@ export const projects: Project[] = [
     ctaLabel: "Web’de Dene",
     websiteUrl: "https://pixcast.vercel.app/",
     downloads: [
-      { os: "windows", href: "https://github.com/cayankuzu/pixcast/releases/latest/download/Pixcast-Setup.exe" },
-      { os: "mac", href: "https://github.com/cayankuzu/pixcast/releases/latest/download/Pixcast-mac.dmg" },
-      { os: "linux", href: "https://github.com/cayankuzu/pixcast/releases/latest/download/Pixcast-linux.AppImage" },
+      { os: "windows", href: "https://pixcast.vercel.app/download/windows" },
+      { os: "mac", href: "https://pixcast.vercel.app/download/mac" },
     ],
     sourceUrl: "https://github.com/cayankuzu/pixcast",
     images: [
