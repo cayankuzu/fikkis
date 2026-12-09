@@ -557,9 +557,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "FLOOR 13",
     hook: "You are the tower's last elevator operator. Some passengers are sick, some are lying, some are no longer human. And Floor 13 is waiting.",
     description:
-      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars by looking closer (eyes that blink out of step, a chest that never rises, flies settling on a face, maggots working in a wound, eyes rolling back to the whites; hold the look and the true face shows, once), a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game. On itch.io for Windows: the demo with the first two nights is free, and the full game is $6.66 or more.",
+      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars by looking closer (eyes that blink out of step, a chest that never rises, flies settling on a face, maggots working in a wound, eyes rolling back to the whites; hold the look and the true face shows, once), a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game. The free demo (the first two nights) is a Windows download on itch.io.",
     platform: "Windows PC · Single player",
-    status: "Released · Free demo · Full version $6.66+ · v1.3.0",
+    status: "Released · Free demo on itch.io · v1.3.0",
     role: "Independent game design · Branching narrative, procedural pixel art & shaders",
     highlights: [
       "5 nights, 12 interlinked passengers and a building that remembers: infected floors spread, the ones you left behind come back, 6 endings",
@@ -662,15 +662,18 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Haluk Has Had Enough",
     hook: "His stress bar is his name: when it fills, the A falls off, and everything breaks.",
     description:
-      "A first-person office comedy: one week in about an hour. Every day the office takes something else from Haluk: his name, his dignity, his credit, his desk, his rank, his voice, his job. Dull work, Cenk's jokes and the meeting where the A falls; in the evening, at sTressT, the stress centre, you break things, then sort the pieces into the right bins. A week card and an incident report keep track of what is gone. In English and Turkish. The free demo (Monday and Tuesday, about 15 minutes) plays in the browser and on Windows via itch.io; the full week is in development.",
-    platform: "Web · Windows · Keyboard and mouse",
-    status: "In development · Free demo on itch.io",
+      "A first-person office comedy: one week in about an hour. Every day the office takes something else from Haluk: his name, his dignity, his credit, his desk, his rank, his voice, his job. Dull work, Cenk's jokes and the meeting where the A falls; in the evening, at sTressT, the stress centre, you break things, then sort the pieces into the right bins. A week card and an incident report keep track of what is gone. In English and Turkish. On itch.io for Windows: a free demo (After Hours and Before Closing on the whole office floor) and the full week for $6.66 or more; both update themselves from inside the game.",
+    platform: "Windows (itch.io) · Keyboard and mouse",
+    status: "Released · v2.5 · Free demo · Full version $6.66+",
     role: "Independent game design · Breaking and physics systems · Programming and production in Godot",
     highlights: [
       "Office by day, sTressT in the evening: break things with Jolt physics, then sort the pieces into the right bins",
-      "Godot 4.7.2 and typed GDScript; a single-threaded web build under a 40 MB download budget, made to run smoothly on old hardware",
+      "Godot 4.7.2 Forward+ with Low, Medium and High graphics presets; signed automatic updates from inside the game",
     ],
-    ctaLabel: "Play the demo on itch.io",
+    ctaLabel: "Download free demo",
+    purchase: { href: "https://memode.itch.io/haluk", label: "Get the full version ($6.66+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · free · Windows: After Hours (10 min of free breaking) and Before Closing (240 s) on the whole office floor, 51 clean radio songs. Full version · $6.66 or more: the 7-day story, the sTressT smash room and its tool tree, the Score Room, Daily Challenge, Speedrun, chaos modifiers and all 294 songs of MeMoDe Radio.",
     tags: ["Comedy", "First-person", "Physics"],
     images: [
       { caption: "The meeting: the bar is full and the A falls" },

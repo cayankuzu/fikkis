@@ -741,9 +741,9 @@ export const projects: Project[] = [
     title: "FLOOR 13 (13. Kat)",
     hook: "Kulenin tek asansörcüsü sensin. Bazı yolcular hasta, bazıları yalan söylüyor, bazıları artık insan değil. Ve 13. kat bekliyor.",
     description:
-      "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları yakından bakarak (ayrı ayrı kırpan gözler, kıpırdamayan göğüs, yüze konan sinekler, yarada kıpırdayan kurtçuklar, akına dönen gözler; uzun bakarsan gerçek yüz bir anlığına belirir), termal/nabız tarayıcısı, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son; tek oturuşta, yaklaşık 20 dakikada bitirilebilir. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir. Windows için itch.io'da: ilk iki geceyi içeren demo ücretsiz, tam sürüm 6.66 $ ve üzeri.",
+      "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları yakından bakarak (ayrı ayrı kırpan gözler, kıpırdamayan göğüs, yüze konan sinekler, yarada kıpırdayan kurtçuklar, akına dönen gözler; uzun bakarsan gerçek yüz bir anlığına belirir), termal/nabız tarayıcısı, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son; tek oturuşta, yaklaşık 20 dakikada bitirilebilir. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir. Ücretsiz demo (ilk iki gece) itch.io'dan Windows için indirilir.",
     platform: "Windows PC · Tek oyunculu",
-    status: "Yayında · Demo ücretsiz · Tam sürüm 6.66 $+ · v1.3.0",
+    status: "Yayında · Ücretsiz demo itch.io'da · v1.3.0",
     role: "Bağımsız oyun tasarımı · Dallanmalı anlatı, prosedürel piksel sanat ve shader'lar",
     tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "WebGL 2"],
     highlights: [
@@ -941,9 +941,9 @@ export const projects: Project[] = [
     title: "Haluk'un 7 Günü",
     hook: "Stres barı kendi adı: her işin usulüne uygun bir yolu ve en az iki Haluk yolu var; dolunca A düşer.",
     description:
-      "Birinci şahıs Türk ofis kaos komedisi: Pazartesi'den Pazar'a 7 gün, 96 farklı görev yolu ve 90→0 final. Plaza'da adı sürekli 'Haldun' diye yanlış söylenen Haluk olarak günlük işleri ister usulüne uygun yap, ister masayı devir, fotokopiyi tekmele, 5 farklı ofis patlamasını zincirle veya Osmanlı tokadıyla ortalığı dağıt. Akşam sTressT hurdacısında Sabri Usta tezgâhından alet yükselt, 2 dakikalık skor odasında rekor kır; oyun içinde [M] ile 294 parçalık MeMoDe Radyo'yu aç, F10 fotoğraf moduyla anı yakala. Günlük Meydan Okuma, 4 dakikalık hız koşusu, serbest ofis modu ve ayarlanabilir kan/grafik seçenekleriyle ücretsiz tam Windows PC sürümü itch.io'da.",
-    platform: "Windows PC · Klavye ve fare",
-    status: "Yayında · V2 Tam Sürüm (Ücretsiz)",
+      "Birinci şahıs Türk ofis kaos komedisi: Pazartesi'den Pazar'a 7 gün, 96 farklı görev yolu ve 90→0 final. Plaza'da adı sürekli 'Haldun' diye yanlış söylenen Haluk olarak günlük işleri ister usulüne uygun yap, ister masayı devir, fotokopiyi tekmele, 5 farklı ofis patlamasını zincirle veya Osmanlı tokadıyla ortalığı dağıt. Akşam sTressT hurdacısında Sabri Usta tezgâhından alet yükselt, 2 dakikalık skor odasında rekor kır; oyun içinde [M] ile 294 parçalık MeMoDe Radyo'yu aç, F10 fotoğraf moduyla anı yakala. Günlük Meydan Okuma, 4 dakikalık hız koşusu, kaos ayarları ve ayarlanabilir kan/grafik seçenekleri. Windows için itch.io'da ücretsiz demo ve 6.66 $ ve üzeri tam sürüm var; ikisi de oyunun içinden imzalı güncellemeler alır.",
+    platform: "Windows (itch.io) · Klavye ve fare",
+    status: "Yayında · v2.5 · Demo ücretsiz · Tam sürüm 6.66 $+",
     role: "Bağımsız oyun tasarımı · Jolt fizik & kırılma sistemleri · Godot 4.7.2 Forward+ programlama",
     tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "Forward+"],
     highlights: [
@@ -952,8 +952,10 @@ export const projects: Project[] = [
       "Forward+ İmza Görünüm B, ayarlanabilir grafik/kan seçenekleri ve Türkçe / İngilizce tam dil desteği",
     ],
     href: "https://memode.itch.io/haluk",
-    ctaLabel: "Windows'ta ücretsiz indir",
-    purchase: { href: "https://memode.itch.io/haluk", label: "Windows tam sürümünü indir", store: "itch.io" },
+    ctaLabel: "Ücretsiz demoyu indir",
+    purchase: { href: "https://memode.itch.io/haluk", label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · ücretsiz · Windows: bütün ofis katında Mesai Dışı (10 dk serbest kırma) ve Mesai Bitmeden (240 sn), 51 küfürsüz radyo şarkısı. Tam sürüm · 6.66 $ ve üzeri: 7 günlük hikâye, sTressT kırma odası ve alet ağacı, Skor Odası, Günlük Meydan Okuma, Hız Koşusu, kaos ayarları ve 294 şarkılık MeMoDe Radyo.",
     images: [
       {
         src: "/project-previews/haluk-v2-cover.png",
