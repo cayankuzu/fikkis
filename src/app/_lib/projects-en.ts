@@ -562,16 +562,21 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "FLOOR 13",
     hook: "You are the tower's last elevator operator. Some passengers are sick, some are lying, some are no longer human. And Floor 13 is waiting.",
     description:
-      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars by looking closer (eyes that blink out of step, a chest that never rises, flies settling on a face, maggots working in a wound, eyes rolling back to the whites; hold the look and the true face shows, once), a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game. The free demo (the first two nights) is a Windows download on itch.io.",
-    platform: "Windows PC · Single player",
-    status: "Released · Free demo on itch.io · v1.3.0",
+      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars by looking closer (eyes that blink out of step, a chest that never rises, flies settling on a face, maggots working in a wound, eyes rolling back to the whites; hold the look and the true face shows, once), a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game.",
+    platform: "Web · Windows · Single player",
+    status: "Live · Free · v1.3.0",
     role: "Independent game design · Branching narrative, procedural pixel art & shaders",
     highlights: [
       "5 nights, 12 interlinked passengers and a building that remembers: infected floors spread, the ones you left behind come back, 6 endings",
       "A physical cabin: brass buttons, lever, weight needle, light switch, fogged mirror, plus door-bolt, flashlight-flash and emergency-brake crisis QTEs",
       "480×270 procedural hi-bit pixel art, a CRT/film-grain shader that warps with your heartbeat, synthesized drones and live TR/EN switching",
     ],
-    ctaLabel: "Open on itch.io",
+    ctaLabel: "Play in browser",
+    purchase: {
+      href: "https://github.com/cayankuzu/floor-13/releases/latest",
+      label: "Download for Windows",
+      store: "GitHub Releases",
+    },
     tags: ["Horror", "Narrative", "Pixel Art"],
     images: [
       { caption: "Crisis: a turning passenger, \"Pull it down to 13!\", one key and a screen that shifts with your heartbeat" },
@@ -777,15 +782,15 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "AudioRoom",
     hook: "Don't just listen to an album; walk inside its world.",
     description:
-      "A library of music experiences transforming albums and singles into walkable, playable 3D worlds. Four worlds are live, with two upcoming album worlds in the catalog. An independent fan project with no official affiliation to the artists.",
-    platform: "Responsive web hub · 3D worlds",
-    status: "Live · Evolving · 4 live / 2 upcoming",
+      "A library of music experiences transforming albums and singles into walkable, playable 3D worlds. On itch.io for Windows: the Mükemmel Boşluk demo is free, and the full version with every world and a music video for every song is $6.66 or more. An independent fan project with no official affiliation to the artists.",
+    platform: "Windows (itch.io) · 3D album worlds",
+    status: "Completed · Free demo · Full version $6.66+",
     role: "Concept & experience design · Product/UI-UX · Creative frontend engineering",
     highlights: [
       "Four playable 3D music worlds for Hayko Cepkin, Henry the Lee, and Redd",
-      "Redd 21 and Pink Floyd / The Dark Side of the Moon worlds coming soon",
+      "Free demo and full version on itch.io, with signed automatic updates",
     ],
-    ctaLabel: "Explore worlds",
+    ctaLabel: "Open on itch.io",
     tags: ["3D", "Audio", "WebGL"],
     images: [
       { caption: "Redd — Mükemmel Boşluk world" },
