@@ -740,9 +740,9 @@ export const projects: Project[] = [
     title: "FLOOR 13 (13. Kat)",
     hook: "Kulenin tek asansörcüsü sensin. Bazı yolcular hasta, bazıları yalan söylüyor, bazıları artık insan değil. Ve 13. kat bekliyor.",
     description:
-      "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları yakından bakarak (ayrı ayrı kırpan gözler, kıpırdamayan göğüs, yüze konan sinekler, yarada kıpırdayan kurtçuklar, akına dönen gözler; uzun bakarsan gerçek yüz bir anlığına belirir), termal/nabız tarayıcısı, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son; tek oturuşta, yaklaşık 20 dakikada bitirilebilir. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir.",
-    platform: "Web · Windows · Tek oyunculu",
-    status: "Canlı · Ücretsiz · v1.3.0",
+      "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları yakından bakarak (ayrı ayrı kırpan gözler, kıpırdamayan göğüs, yüze konan sinekler, yarada kıpırdayan kurtçuklar, akına dönen gözler; uzun bakarsan gerçek yüz bir anlığına belirir), termal/nabız tarayıcısı, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son; tek oturuşta, yaklaşık 20 dakikada bitirilebilir. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir. Ücretsiz demo (ilk iki gece) itch.io'dan Windows için indirilir.",
+    platform: "Windows PC · Tek oyunculu",
+    status: "Yayında · Ücretsiz demo itch.io'da · v1.3.0",
     role: "Bağımsız oyun tasarımı · Dallanmalı anlatı, prosedürel piksel sanat ve shader'lar",
     tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "WebGL 2"],
     highlights: [
@@ -750,14 +750,8 @@ export const projects: Project[] = [
       "Fiziksel kabin: pirinç tuşlar, kol, ağırlık ibresi, ışık şalteri, buğulu ayna; kriz anlarında kapı sürgüsü, fener flaşı ve acil fren QTE'leri",
       "480×270 prosedürel hi-bit piksel sanat, kalp atışıyla bükülen CRT/film greni shader'ı, sentezlenmiş uğultu ve anında TR/EN dil geçişi",
     ],
-    href: "https://cayankuzu.github.io/floor-13/",
-    ctaLabel: "Tarayıcıda oyna",
-    purchase: {
-      href: "https://github.com/cayankuzu/floor-13/releases/latest",
-      label: "Windows için indir",
-      store: "GitHub Releases",
-    },
-    sourceUrl: "https://github.com/cayankuzu/floor-13",
+    href: "https://memode.itch.io/floor-13",
+    ctaLabel: "itch.io'da aç",
     images: [
       {
         src: "/project-previews/floor-13-crisis.png",
