@@ -606,20 +606,18 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Trophe As Cat",
     hook: "One cat. One box. Total chaos. Professor Schrödinger has sealed a whole city in a box, and you are the cat.",
     description:
-      "A 3D chaos sandbox where you play Trophe, an immortal cat loose in Kediköy, a city inside Professor Schrödinger's cardboard box. There is no story to follow and no quest list; there is a Chaos Meter, and the Professor is watching it fill. Buildings come down piece by piece with realistic physics, glass shatters and the debris stays where it lands; people scream, run, fight back and call the police. Rob shops, steal cars, dig real holes and bury things. Police stars climb from the watchman to SWAT, soldiers, helicopters and tanks, while animal-control paws are a separate meter. Prove the Professor's hypotheses through plain chaos to unlock new cats, mutators and toys, and when the simulation glitches, the lab repairs itself. Kediköy Radyo plays hundreds of absurd Turkish songs. A short demo plays in the browser, and the full game is a Windows download on itch.io.",
-    platform: "Web · Windows · Single player",
-    status: "Completed · Free · v0.12.1",
+      "A 3D chaos sandbox where you play Trophe, an immortal cat loose in Kediköy, a city inside Professor Schrödinger's cardboard box. There is no story to follow and no quest list; there is a Chaos Meter, and the Professor is watching it fill. Buildings come down piece by piece with realistic physics, glass shatters and the debris stays where it lands; people scream, run, fight back and call the police. Rob shops, steal cars, dig real holes and bury things. Police stars climb from the watchman to SWAT, soldiers, helicopters and tanks, while animal-control paws are a separate meter. Prove the Professor's hypotheses through plain chaos to unlock new cats, mutators and toys, and when the simulation glitches, the lab repairs itself. Kediköy Radyo plays hundreds of absurd Turkish songs. On itch.io there is a free Windows demo (the whole city, 13 minutes a session, up to three stars) and the full game for $6.66 or more; both get their updates inside the game.",
+    platform: "Windows (itch.io) · Single player",
+    status: "Live · v0.14.0 · Free demo · Full version $6.66+",
     role: "Independent game design · Destruction, physics & chaos systems",
     highlights: [
       "Buildings that collapse with realistic physics, ragdolls and dismemberment; police pursuit that escalates to tanks",
       "Schrödinger experiments, unlockable cats and mutators, self-repairing comic glitches and an in-game radio",
     ],
-    ctaLabel: "Play demo in browser",
-    purchase: {
-      href: "https://memode.itch.io/trophe-as-cat",
-      label: "Download full version",
-      store: "itch.io",
-    },
+    ctaLabel: "Download free demo",
+    purchase: { href: "https://memode.itch.io/trophe-as-cat", label: "Get the full version ($6.66+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · free · Windows: the whole city, 13 minutes a session, up to three stars, up to the crack in the lid; clean radio songs only. Full version · $6.66 or more: five stars and the tank, the open box and the Professor's hand, the finale, every cat and the whole radio.",
     tags: ["Sandbox", "Destruction", "Indie game"],
     images: [
       { caption: "Chaos in Kediköy: whatever breaks stays where it lands" },

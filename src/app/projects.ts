@@ -85,7 +85,7 @@ export type Project = {
 /** Merbut'un itch.io sayfası: tam oyun sayfada tarayıcıda oynar, Windows sürümü aynı sayfadan indirilir. */
 export const MERBUT_ITCH_URL = "https://memode.itch.io/merbut";
 
-/** Trophe As Cat'in itch.io sayfası: tarayıcı demosu sayfada oynar, tam sürüm aynı sayfadan indirilir. */
+/** Trophe As Cat'in itch.io sayfası: ücretsiz Windows demosu ve 6.66 $ ve üzeri tam sürüm aynı sayfada. */
 export const TROPHE_AS_CAT_ITCH_URL = "https://memode.itch.io/trophe-as-cat";
 
 /** parKING'in itch.io sayfası: ücretsiz tam Windows PC sürümü itch.io'dan indirilir. */
@@ -865,9 +865,9 @@ export const projects: Project[] = [
     title: "Trophe As Cat",
     hook: "Bir kedi. Bir kutu. Tam kaos. Profesör Schrödinger koca bir şehri kutuya kapattı; kedi sensin.",
     description:
-      "Profesör Schrödinger'in karton kutusunun içindeki Kediköy'de ölümsüz kedi Trophe olarak kaos çıkardığın 3D sandbox oyunu. Hikâye ya da görev listesi yok; bir Kaos Ölçeri var ve Profesör dolmasını izliyor. Binalar gerçekçi fizikle parça parça çöker, cam tuzla buz olur, moloz düştüğü yerde kalır; insanlar bağırır, kaçar, karşılık verir, polisi arar. Dükkân soyarsın, araba çalarsın, gerçek çukurlar kazıp bir şeyleri gömersin. Polis yıldızları bekçiden SWAT'a, oradan askerlere, helikopterlere ve tanklara kadar çıkar; barınak patileri ayrı bir göstergedir. Profesörün hipotezlerini kaosla kanıtlayıp yeni kediler, mutasyonlar ve oyuncaklar açarsın; simülasyon arıza verdiğinde laboratuvar kendini onarır. Oyun içi Kediköy Radyo'da yüzlerce absürt Türkçe şarkı çalar. Tarayıcıda kısa bir demo oynanır, tam oyun itch.io'dan Windows için indirilir.",
-    platform: "Web · Windows · Tek oyunculu",
-    status: "Tamamlandı · Ücretsiz · v0.12.1",
+      "Profesör Schrödinger'in karton kutusunun içindeki Kediköy'de ölümsüz kedi Trophe olarak kaos çıkardığın 3D sandbox oyunu. Hikâye ya da görev listesi yok; bir Kaos Ölçeri var ve Profesör dolmasını izliyor. Binalar gerçekçi fizikle parça parça çöker, cam tuzla buz olur, moloz düştüğü yerde kalır; insanlar bağırır, kaçar, karşılık verir, polisi arar. Dükkân soyarsın, araba çalarsın, gerçek çukurlar kazıp bir şeyleri gömersin. Polis yıldızları bekçiden SWAT'a, oradan askerlere, helikopterlere ve tanklara kadar çıkar; barınak patileri ayrı bir göstergedir. Profesörün hipotezlerini kaosla kanıtlayıp yeni kediler, mutasyonlar ve oyuncaklar açarsın; simülasyon arıza verdiğinde laboratuvar kendini onarır. Oyun içi Kediköy Radyo'da yüzlerce absürt Türkçe şarkı çalar. Windows için itch.io'da ücretsiz demo (bütün şehir, oturum başına 13 dakika, 3 yıldıza kadar) ve 6.66 $ ve üzeri tam sürüm var; ikisi de güncellemeleri oyunun içinden alır.",
+    platform: "Windows (itch.io) · Tek oyunculu",
+    status: "Canlı · v0.14.0 · Demo ücretsiz · Tam sürüm 6.66 $+",
     role: "Bağımsız oyun tasarımı · Yıkım, fizik ve kaos sistemleri",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Voxel Tools"],
     highlights: [
@@ -875,8 +875,10 @@ export const projects: Project[] = [
       "Schrödinger deneyleri, açılan kediler ve mutasyonlar, kendini onaran komik arızalar ve oyun içi radyo",
     ],
     href: TROPHE_AS_CAT_ITCH_URL,
-    ctaLabel: "Demoyu web'de oyna",
-    purchase: { href: TROPHE_AS_CAT_ITCH_URL, label: "Tam sürümü indir", store: "itch.io" },
+    ctaLabel: "Ücretsiz demoyu indir",
+    purchase: { href: TROPHE_AS_CAT_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · ücretsiz · Windows: bütün şehir, oturum başına 13 dakika, 3 yıldıza kadar, kapak çatlayana kadar; yalnızca temiz radyo şarkıları. Tam sürüm · 6.66 $ ve üzeri: beş yıldız ve tank, açılan kutu ve Profesör'ün eli, final, bütün kediler ve radyonun tamamı.",
     images: [
       {
         src: "/project-previews/trophe-as-cat-chaos.jpg",
