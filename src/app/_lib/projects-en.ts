@@ -38,9 +38,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Pixcast",
     hook: "A tiny pixel island living your real, live weather inside its own glass dome in the corner of your desktop, while its little explorer crafts and digs a whole underground world across your screen on his own.",
     description:
-      "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him; you only step in with one click when he asks for help. Installation: One-click download for Windows (Pixcast-Setup.exe, with automatic OTA updates), macOS (a single .dmg for Apple Silicon & Intel) or Linux (.AppImage), or try it without installing at pixcast.vercel.app.",
-    platform: "Windows (.exe) · macOS (.dmg) · Linux (.AppImage) · Web (Electron, React 19, TypeScript)",
-    status: "Live · v1.0.2 (Auto OTA)",
+      "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him; you only step in with one click when he asks for help. On itch.io for Windows: a free demo and the full version for $6.66 or more; both get signed updates from inside the app.",
+    platform: "Windows (itch.io) · Electron, React 19, TypeScript",
+    status: "Live · v1.1.0 · Free demo · Full version $6.66+",
     role: "Concept · Electron transparent overlay & OTA · Pixel rendering engine · Autonomous character AI & procedural world · UI/UX",
     highlights: [
       "Live weather dome: your location's real weather lives in the island's own sky; rain fills the pond, snow covers the ground, lamps light up at night, and nothing spills outside the dome",
@@ -48,12 +48,15 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       "God role: he only asks for help at critical moments (low health, out of ladders or torches, stuck); click the icon beside his head to send it",
       "Real calendar: the island dresses up for Ramadan and Eid, Turkish national days, Halloween, Christmas/New Year, Easter, Lunar New Year and more; click the cottage to open its interior with a live window",
     ],
-    ctaLabel: "Try on Web",
+    ctaLabel: "Download free demo",
+    purchase: { href: "https://memode.itch.io/pixcast", label: "Get the full version ($6.66+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · free · Windows: the live-weather dome, the island, the explorer and his underground world, sound and updates; tools up to copper, 3 of the 5 weather groups in the Studio. Full version · $6.66 or more: iron, gold and meteorite tools with their achievements, and all 25 weather scenarios including snow and storms.",
     tags: ["Desktop App", "Live Weather", "Electron + OTA", "Autonomous Pixel Game"],
     images: [
       {
         caption:
-          "Pixcast on the web: live weather card, gauges, weather scenarios, and the pixel island living in its own glass dome in the page corner",
+          "Pixcast: live weather card, gauges, weather scenarios, and the pixel island living in its own glass dome in the corner",
       },
       {
         caption:

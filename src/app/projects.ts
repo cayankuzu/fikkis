@@ -91,6 +91,9 @@ export const TROPHE_AS_CAT_ITCH_URL = "https://memode.itch.io/trophe-as-cat";
 /** parKING'in itch.io sayfası: ücretsiz tam Windows PC sürümü itch.io'dan indirilir. */
 export const PARKING_ITCH_URL = "https://memode.itch.io/parking";
 
+/** Pixcast'in itch.io sayfası: ücretsiz demo ve 6.66 $ ve üzeri tam sürüm aynı sayfadan indirilir. */
+export const PIXCAST_ITCH_URL = "https://memode.itch.io/pixcast";
+
 /** What's in the box?'ın itch.io sayfası: ücretsiz web demosu sayfada oynar, tam oyun aynı sayfadan Windows için indirilir. */
 export const WHATS_IN_THE_BOX_ITCH_URL = "https://memode.itch.io/whats-in-the-box";
 
@@ -149,30 +152,27 @@ export const projects: Project[] = [
     title: "Pixcast",
     hook: "Masaüstünün köşesinde, cam kubbesinde gerçek ve anlık hava durumunu yaşayan küçük bir piksel ada; sakini de kendi kendine craft yapıp masaüstünü kaplayan yeraltı dünyasını keşfediyor.",
     description:
-      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: ona karışmaz, onu taşıyamazsın; yalnızca zor anlarda yardım istediğinde tek tıkla yardım edersin. Kurulum: Windows (otomatik OTA güncellemeli Pixcast-Setup.exe), macOS (Apple Silicon ve Intel için tek .dmg) ya da Linux (.AppImage) sürümünü tek tıkla indir veya pixcast.vercel.app üzerinden kurulumsuz dene.",
-    platform: "Windows (.exe) · macOS (.dmg) · Linux (.AppImage) · Web (Electron, React 19, TypeScript)",
-    status: "Canlı · v1.0.2 (Otomatik OTA)",
+      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: ona karışmaz, onu taşıyamazsın; yalnızca zor anlarda yardım istediğinde tek tıkla yardım edersin. Windows için itch.io'da ücretsiz demo ve 6.66 $ ve üzeri tam sürüm var; ikisi de uygulamanın içinden imzalı güncellemeler alır.",
+    platform: "Windows (itch.io) · Electron, React 19, TypeScript",
+    status: "Canlı · v1.1.0 · Demo ücretsiz · Tam sürüm 6.66 $+",
     role: "Konsept · Electron şeffaf overlay & OTA · Piksel render motoru · Otonom karakter AI & prosedürel dünya · UI/UX",
-    tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "Open-Meteo", "GitHub Releases OTA"],
+    tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "Open-Meteo", "İmzalı OTA"],
     highlights: [
       "Canlı hava kubbesi: konumunun gerçek hava durumu adanın kendi gökyüzünde yaşar; yağmur gölete düşer, kar zemini kaplar, gece lambalar yanar ve hiçbir hava olayı kubbenin dışına taşmaz",
       "Bir yayıncıyı izler gibi: A* yol bulma ile kazan, merdiven koyan, tezgâh/fırın kurup 7 kademe alet geliştiren otonom kaşif; biyoma ve saate göre düşmanlar, canlılar ve derinlerde bir golem boss",
       "Tanrı rolü: kaşif yalnızca kritik anlarda (canı azalınca, merdiveni/meşalesi bitince, sıkışınca) yardım ister; başının yanındaki ikona tıklayarak yardım gönderirsin",
       "Gerçek takvim: Ramazan ve Kurban Bayramı, 23 Nisan, 29 Ekim, Cadılar Bayramı, Noel/Yılbaşı, Paskalya, Ay Yeni Yılı ve daha fazlasında ada süslenir; eve tıklayınca canlı pencereli ev içi açılır",
     ],
-    href: "https://pixcast.vercel.app/",
-    ctaLabel: "Web’de Dene",
-    websiteUrl: "https://pixcast.vercel.app/",
-    downloads: [
-      { os: "windows", href: "https://pixcast.vercel.app/download/windows" },
-      { os: "mac", href: "https://pixcast.vercel.app/download/mac" },
-    ],
-    sourceUrl: "https://github.com/cayankuzu/pixcast",
+    href: PIXCAST_ITCH_URL,
+    ctaLabel: "Ücretsiz demoyu indir",
+    purchase: { href: PIXCAST_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · ücretsiz · Windows: canlı havalı kubbe, ada, kaşif ve yeraltı dünyası, ses ve güncellemeler; aletler bakıra kadar, Stüdyo'da 5 hava grubundan 3'ü. Tam sürüm · 6.66 $ ve üzeri: demir, altın ve göktaşı aletleri ve onlara bağlı başarımlar, kar ve fırtına dahil 25 hava senaryosunun hepsi.",
     images: [
       {
         src: "/project-previews/pixcast.png",
         caption:
-          "Pixcast web sürümü: anlık hava kartı, ölçüm barları, hava senaryoları ve sayfanın köşesinde kendi cam kubbesinde yaşayan piksel ada",
+          "Pixcast: anlık hava kartı, ölçüm barları, hava senaryoları ve köşede kendi cam kubbesinde yaşayan piksel ada",
       },
       {
         src: "/project-previews/pixcast-desktop.png",
