@@ -652,6 +652,14 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       { caption: "Combat in Aku Metropolis and Jack's shield" },
     ],
   },
+  parking: {
+    platform: "Windows (itch.io) · Online 2–16 players",
+    status: "Live · v0.19 · Free demo · Full version $6.66+",
+    ctaLabel: "Download free demo",
+    purchase: { href: "https://memode.itch.io/parking", label: "Get the full version ($6.66+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · free · Windows: 1 track, Classic and the WRECK PARTY derby, 2–4 player online/LAN rooms, solo practice and CRASH TEST. Full version · $6.66 or more: every track, 2–16 player rooms, a 5-cup career, SCRAP upgrades and all of KORNA FM.",
+  },
   stresst: {
     title: "Haluk Has Had Enough",
     hook: "His stress bar is his name: when it fills, the A falls off, and everything breaks.",

@@ -822,9 +822,9 @@ export const projects: Project[] = [
     title: "parKING",
     hook: "Biri römorku çeker, herkes hareket eden römorka park etmeye çalışır. Gerisi kaos.",
     description:
-      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve 294 şarkılık KORNA FM. Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; ücretsiz Windows PC sürümü küçük düzeltmeleri imzalı (RSA) yamalarla kendiliğinden alır.",
-    platform: "Windows PC · Çevrimiçi 2–16 oyuncu",
-    status: "Canlı · Ücretsiz · v0.19",
+      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve 294 şarkılık KORNA FM. Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; Windows için itch.io'da ücretsiz demo ve 6.66 $ ve üzeri tam sürüm var; ikisi de oyunun içinden imzalı (RSA) güncellemeler alır.",
+    platform: "Windows (itch.io) · Çevrimiçi 2–16 oyuncu",
+    status: "Canlı · v0.19 · Demo ücretsiz · Tam sürüm 6.66 $+",
     role: "Bağımsız oyun tasarımı · Araç fiziği, hasar ve çevrimiçi ağ",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
@@ -833,8 +833,10 @@ export const projects: Project[] = [
       "0.19 KIRIM güncellemesi: vurulduğu yerden ezilen kaporta, kopan kapı ve çamurluklar, PERT PARTİSİ derbi modu, tek kişilik HURDALIK ve ÇARPIŞMA TESTİ etkinlikleri, dünya sıralamaları, HURDA parası, yükseltmeler ve 5 kupalı kariyer",
     ],
     href: PARKING_ITCH_URL,
-    ctaLabel: "Windows için indir",
-    purchase: { href: PARKING_ITCH_URL, label: "itch.io'dan indir (Ücretsiz)", store: "itch.io" },
+    ctaLabel: "Ücretsiz demoyu indir",
+    purchase: { href: PARKING_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · ücretsiz · Windows: 1 pist, Klasik ve PERT PARTİSİ derbi modları, 2–4 kişilik çevrimiçi/LAN odalar, tek kişilik antrenman ve ÇARPIŞMA TESTİ. Tam sürüm · 6.66 $ ve üzeri: bütün pistler, 2–16 kişilik odalar, 5 kupalı kariyer, HURDA yükseltmeleri ve KORNA FM'in tamamı.",
     images: [
       {
         src: "/project-previews/parking-race.png",
