@@ -94,6 +94,9 @@ export const PARKING_ITCH_URL = "https://memode.itch.io/parking";
 /** Pixcast'in itch.io sayfası: ücretsiz demo ve 6.66 $ ve üzeri tam sürüm aynı sayfadan indirilir. */
 export const PIXCAST_ITCH_URL = "https://memode.itch.io/pixcast";
 
+/** Pichsel'in itch.io sayfası: ücretsiz demo ve 6.66 $ ve üzeri tam sürüm aynı sayfadan indirilir (Windows ve macOS). */
+export const PICHSEL_ITCH_URL = "https://memode.itch.io/pichsel";
+
 /** What's in the box?'ın itch.io sayfası: ücretsiz web demosu sayfada oynar, tam oyun aynı sayfadan Windows için indirilir. */
 export const WHATS_IN_THE_BOX_ITCH_URL = "https://memode.itch.io/whats-in-the-box";
 
@@ -112,25 +115,22 @@ export const projects: Project[] = [
     title: "Pichsel",
     hook: "Kendi kedini veya köpeğini fotoğrafından gerçekçi 32-bit piksel sanatına dönüştürüp Windows & macOS masaüstünde canlı olarak yaşatan etkileşimli masaüstü arkadaşı.",
     description:
-      "Sıfır yapay zeka API maliyeti, sıfır kayıt ve düşük CPU/RAM tüketimiyle (dpr=1 şeffaf katman + uyarlanabilir 30/10 FPS) Windows ve macOS masaüstünde pencerelerin üzerinde veya yalnızca masaüstünde yaşayan 32-bit piksel evcil hayvan uygulaması. Kurulum: Windows (otomatik OTA güncellemeli Pichsel-Setup.exe) ya da macOS (Apple Silicon ve Intel için tek .dmg) sürümünü tek tıkla indirip kurabilir ya da doğrudan pichsel.vercel.app üzerinden kurulumsuz deneyebilirsin. Kullanım: İlk açılışta hazır Kedi (Mırmır) veya Köpek (Pati) seçip tek tıkla masaüstüne bırak; üzerine gelince 5 canlı barı gör, tıklayınca yüzen oyuncak panelinden mama, su, süpürge, lazer, fare, yumak, karton kutu, kedi otu, top, kemik, frizbi, ördek veya yatak yerleştir (sağ tık veya × ile kaldır). Kendi hayvanını oluşturmak için Kurulum sekmesinden tek tıkla HD promptu kopyalayıp fotoğrafınla Gemini/ChatGPT'ye ver ve çıkan sprite sheet'i bırak — arka plan ve koyu zemindeki beyaz kenar haleleri 3 aşamalı otomatik temizlenir.",
-    platform: "Windows (.exe) · macOS (.dmg) · Web (Electron, React 19, TypeScript)",
-    status: "Canlı · v1.0.4 (Otomatik OTA)",
+      "Sıfır yapay zeka API maliyeti, sıfır kayıt ve düşük CPU/RAM tüketimiyle (dpr=1 şeffaf katman + uyarlanabilir 30/10 FPS) Windows ve macOS masaüstünde pencerelerin üzerinde veya yalnızca masaüstünde yaşayan 32-bit piksel evcil hayvan uygulaması. Kullanım: hazır Kedi (Mırmır) veya Köpek (Pati) seçip tek tıkla masaüstüne bırak; üzerine gelince 5 canlı barı gör, tıklayınca yüzen oyuncak panelinden mama, su, süpürge, lazer, fare, yumak, karton kutu, kedi otu, top, kemik, frizbi, ördek veya yatak yerleştir (sağ tık veya × ile kaldır). Tam sürümde kendi hayvanını oluşturmak için Kurulum sekmesinden HD promptu kopyalayıp fotoğrafınla Gemini/ChatGPT'ye ver ve çıkan sprite sheet'i bırak; arka plan ve beyaz kenar haleleri 3 aşamalı otomatik temizlenir. Windows ve macOS için itch.io'da ücretsiz demo ve 6.66 $ ve üzeri tam sürüm var; ikisi de uygulamanın içinden imzalı güncellemeler alır.",
+    platform: "Windows · macOS (itch.io) · Electron, React 19, TypeScript",
+    status: "Canlı · v1.3.0 · Demo ücretsiz · Tam sürüm 6.66 $+",
     role: "Konsept · Electron şeffaf overlay & OTA · 2D sprite slicer · Fizik/davranış motoru · UI/UX",
-    tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "GitHub Releases OTA"],
+    tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "İmzalı OTA"],
     highlights: [
-      "Kurulum & OTA: Windows (Pichsel-Setup.exe, otomatik güncelleme) ve macOS (universal .dmg) sürümleri tek tıkla ücretsiz iner; tarayıcıda pichsel.vercel.app üzerinden kurulumsuz çalışır",
+      "itch.io'da: ücretsiz demo (hazır Mırmır ve Pati ile bütün masaüstü yaşamı) ve 6.66 $ ve üzeri tam sürüm (kendi hayvanını oluşturma dahil); Windows kurulum ve portable, macOS universal .dmg, imzalı otomatik güncelleme",
       "Gerçekçi canlı oynanış: 2D serbest gezinme, 5 birbirine bağlı stat barı (Can, Tokluk, Su, Temizlik, İlgi), mama sonrası sindirim/kaka ve su sonrası çiş döngüsü, 18 gerçek kedi/köpek/oyuncak ses efekti, Ctrl+Shift+P Hayalet Modu ve Tatil Modu",
-      "Kendi hayvanını üret (3 adım · 96 kare HD Atlas): + Yeni Karakter → HD promptu kopyala → fotoğrafınla Gemini/ChatGPT'de üret → sürükle bırak; 3 geçişli beyaz hale temizleyici, Paket 1–4 sekmeli düzenleme ve .pichsel.json dışa/içe aktarım",
+      "Tam sürüm · kendi hayvanını üret (3 adım · 96 kare HD Atlas): + Yeni Karakter → HD promptu kopyala → fotoğrafınla Gemini/ChatGPT'de üret → sürükle bırak; 3 geçişli beyaz hale temizleyici, Paket 1–4 sekmeli düzenleme ve .pichsel.json dışa/içe aktarım",
       "Viral paylaşım: Tek tıkla 9:16 Instagram Hikaye PNG kartı üretimi ve WhatsApp / Instagram DM için dinamik Open Graph zengin önizleme linki",
     ],
-    href: "https://pichsel.vercel.app/",
-    ctaLabel: "Web’de Dene",
-    websiteUrl: "https://pichsel.vercel.app/",
-    downloads: [
-      { os: "windows", href: "https://pichsel.vercel.app/download/windows" },
-      { os: "mac", href: "https://pichsel.vercel.app/download/mac" },
-    ],
-    sourceUrl: "https://github.com/cayankuzu/pichsel",
+    href: PICHSEL_ITCH_URL,
+    ctaLabel: "Ücretsiz demoyu indir",
+    purchase: { href: PICHSEL_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · ücretsiz · Windows ve macOS: hazır kedi Mırmır ve köpek Pati ile masaüstündeki her şey (canlı statlar, besleme, oyuncak ve mama kapları, Market, aksesuarlar, temalar, günlük ödüller, Hayalet Modu, güncellemeler). Tam sürüm · 6.66 $ ve üzeri: ek olarak kendi hayvanının fotoğrafından 96 karelik HD piksel dost, sınırsız karakter, .pichsel.json içe / dışa aktarma ve Market'te özel AI animasyonları.",
     images: [
       {
         src: "/project-previews/pichsel.png",

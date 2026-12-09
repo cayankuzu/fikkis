@@ -11,17 +11,20 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Pichsel",
     hook: "Turn your own cat or dog photo into a realistic 32-bit pixel art companion that lives right on your Windows & macOS desktop.",
     description:
-      "A lightweight, zero-API, zero-signup 32-bit pixel desktop pet for Windows & macOS (plus an interactive web preview) engineered for minimal CPU/RAM usage (dpr=1 transparent overlay + adaptive 30/10 FPS). Installation: One-click download of Pichsel-Setup.exe (Windows, with automatic OTA updates) or a single .dmg for macOS (Apple Silicon & Intel), or try it immediately in your browser at pichsel.vercel.app. How to use: Pick starter Cat (Mochi) or Dog (Milo) and drop them onto your desktop; hover for 5 live stat bars, click for the floating pixel toy dock, place bowls & toys anywhere (right-click or × to remove), press Ctrl+Shift+P for Ghost Focus Mode, or open the Create tab to turn your own pet photo into a 96-frame 4-pack HD Atlas via Gemini/ChatGPT.",
-    platform: "Windows (.exe) · macOS (.dmg) · Web (Electron, React 19, TypeScript)",
-    status: "Live · v1.0.4 (Auto OTA)",
+      "A lightweight, zero-API, zero-signup 32-bit pixel desktop pet for Windows & macOS, engineered for minimal CPU/RAM usage (dpr=1 transparent overlay + adaptive 30/10 FPS). How to use: pick the starter Cat (Mochi) or Dog (Milo) and drop them onto your desktop; hover for 5 live stat bars, click for the floating pixel toy dock, place bowls & toys anywhere (right-click or × to remove), press Ctrl+Shift+P for Ghost Mode. In the full version, open the Create tab to turn your own pet photo into a 96-frame 4-pack HD Atlas via Gemini/ChatGPT. On itch.io for Windows and macOS: a free demo and the full version for $6.66 or more; both get signed updates from inside the app.",
+    platform: "Windows · macOS (itch.io) · Electron, React 19, TypeScript",
+    status: "Live · v1.3.0 · Free demo · Full version $6.66+",
     role: "Concept · Electron transparent overlay & OTA · 2D sprite slicer · Behavior/physics engine · UI/UX",
     highlights: [
-      "Install & OTA: Free one-click Windows installer (Pichsel-Setup.exe with automatic OTA updates) and universal macOS .dmg, plus zero-install web preview at pichsel.vercel.app",
+      "On itch.io: a free demo (the whole desktop life with Mochi and Milo) and the full version for $6.66 or more (including creating your own pet); Windows installer and portable, universal macOS .dmg, signed automatic updates",
       "Living interconnected gameplay: True 2D roaming, 5 interconnected stat bars, realistic digestion/poop & hydration/pee cycles, 18 real pet & toy SFX, Ghost Mode (Ctrl+Shift+P), and Vacation Mode",
-      "Create your own pet (3 steps · 96-frame HD Atlas): + New Character → copy HD prompt → generate with your pet photo in Gemini/ChatGPT → drop sheet; 3-pass white-halo defringer, Pack 1–4 tabs, and .pichsel.json export/import",
+      "Full version · create your own pet (3 steps · 96-frame HD Atlas): + New Character → copy HD prompt → generate with your pet photo in Gemini/ChatGPT → drop sheet; 3-pass white-halo defringer, Pack 1–4 tabs, and .pichsel.json export/import",
       "Viral sharing: One-click 9:16 Instagram Story PNG card generator and dynamic Open Graph rich preview links for WhatsApp & Instagram DM",
     ],
-    ctaLabel: "Try on Web",
+    ctaLabel: "Download free demo",
+    purchase: { href: "https://memode.itch.io/pichsel", label: "Get the full version ($6.66+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · free · Windows and macOS: everything on the desktop with the starter cat Mochi and dog Milo (live stats, feeding, toys and bowls, Market, accessories, themes, daily rewards, Ghost Mode, updates). Full version · $6.66 or more: also turns a photo of your own pet into a 96-frame HD pixel pet, unlimited characters, .pichsel.json import / export and custom AI animations in the Market.",
     tags: ["Desktop App", "32-Bit Pixel Art", "Electron + OTA", "Interactive Pet"],
     images: [
       {
