@@ -629,20 +629,18 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Merbut",
     hook: "Two heroes, ten realms, and a singular destiny leading to Aku.",
     description:
-      "Local two-player 2.5D action game where Hazrat Ali and Samurai Jack are controlled on the same keyboard or with two gamepads. Ten realms each with its own mechanic, Aku's Shadow, and a three-phase Aku boss; original album-cover-style artwork and dynamic combat music. The full game is free on itch.io: play it in the browser, or download it for Windows and play offline. An unofficial, independent fan game.",
-    platform: "Web · Windows · Local two-player",
-    status: "Live · Free · v3.2.0",
+      "Local two-player 2.5D action game where Hazrat Ali and Samurai Jack are controlled on the same keyboard or with two gamepads. Ten realms each with its own mechanic, Aku's Shadow, and a three-phase Aku boss; original album-cover-style artwork and dynamic combat music. On itch.io for Windows: a free demo with the first two realms and the full game for $6.66 or more; both update themselves from inside the game. An unofficial, independent fan game.",
+    platform: "Windows (itch.io) · Local two-player",
+    status: "Released · v3.3.0 · Free demo · Full version $6.66+",
     role: "Independent game design · Combat, progression & boss systems",
     highlights: [
       "Ten realms, ten mechanics; four difficulty tiers, 19 achievements, and save-state continuation",
       "Three-hit combo chains, Twin Strike, projectile deflection, and a time-portal finale",
     ],
-    ctaLabel: "Play in browser",
-    purchase: {
-      href: "https://memode.itch.io/merbut",
-      label: "Download for Windows",
-      store: "itch.io",
-    },
+    ctaLabel: "Download free demo",
+    purchase: { href: "https://memode.itch.io/merbut", label: "Get the full version ($6.66+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · free · Windows: the first two realms (Aku City and Sunset Harbor), 3 min 33 s of play in total. Full version · $6.66 or more: all ten realms, the Aku's Shadow and Aku boss fights, four difficulties, 19 achievements and chapter select.",
     tags: ["Action", "Co-op", "Indie game"],
     images: [
       { caption: "Main menu: hero and Aku's legion face to face" },

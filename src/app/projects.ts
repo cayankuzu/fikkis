@@ -82,7 +82,7 @@ export type Project = {
   tone: ProjectTone;
 };
 
-/** Merbut'un itch.io sayfası: tam oyun sayfada tarayıcıda oynar, Windows sürümü aynı sayfadan indirilir. */
+/** Merbut'un itch.io sayfası: ücretsiz Windows demosu ve 6.66 $ ve üzeri tam sürüm aynı sayfada. */
 export const MERBUT_ITCH_URL = "https://memode.itch.io/merbut";
 
 /** Trophe As Cat'in itch.io sayfası: ücretsiz Windows demosu ve 6.66 $ ve üzeri tam sürüm aynı sayfada. */
@@ -903,9 +903,9 @@ export const projects: Project[] = [
     title: "Merbut",
     hook: "İki kahraman, on diyar ve Aku’ya uzanan tek bir kader.",
     description:
-      "Hz. Ali ve Samuray Jack'in aynı klavyede ya da iki gamepad ile yönetildiği yerel iki oyunculu 2.5D aksiyon oyunu. Her biri kendi mekaniğine sahip on diyar, Aku'nun Gölgesi ve üç evreli Aku; albüm kapağı estetiğinde özgün tablolar ve dövüşe göre değişen özgün müzikle. Tam oyun itch.io'da ücretsiz: tarayıcıda oynanır ya da Windows için indirilip internetsiz çalışır. Resmi olmayan, bağımsız bir hayran oyunudur.",
-    platform: "Web · Windows · Yerel iki oyunculu",
-    status: "Canlı · Ücretsiz · v3.2.0",
+      "Hz. Ali ve Samuray Jack'in aynı klavyede ya da iki gamepad ile yönetildiği yerel iki oyunculu 2.5D aksiyon oyunu. Her biri kendi mekaniğine sahip on diyar, Aku'nun Gölgesi ve üç evreli Aku; albüm kapağı estetiğinde özgün tablolar ve dövüşe göre değişen özgün müzikle. Windows için itch.io'da: ilk iki diyarı içeren ücretsiz demo ve 6.66 $ ve üzeri tam sürüm; ikisi de oyunun içinden imzalı güncellemeler alır. Resmi olmayan, bağımsız bir hayran oyunudur.",
+    platform: "Windows (itch.io) · Yerel iki oyunculu",
+    status: "Yayında · v3.3.0 · Demo ücretsiz · Tam sürüm 6.66 $+",
     role: "Bağımsız oyun tasarımı · Savaş, ilerleme ve boss sistemleri",
     tools: ["React", "TypeScript", "React Three Fiber", "Three.js"],
     highlights: [
@@ -913,8 +913,10 @@ export const projects: Project[] = [
       "Üçlü saldırı zinciri, Çifte Hamle ve mermi savuşturma; zaman portalıyla biten final",
     ],
     href: MERBUT_ITCH_URL,
-    ctaLabel: "Web'de oyna",
-    purchase: { href: MERBUT_ITCH_URL, label: "Windows için indir", store: "itch.io" },
+    ctaLabel: "Ücretsiz demoyu indir",
+    purchase: { href: MERBUT_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · ücretsiz · Windows: ilk iki diyar (Aku Metropolü ve Günbatımı Limanı), toplam 3 dk 33 sn oynama süresi. Tam sürüm · 6.66 $ ve üzeri: on diyarın tamamı, Aku'nun Gölgesi ve Aku boss dövüşleri, dört zorluk, 19 başarım ve bölüm seçimi.",
     images: [
       {
         src: "/project-previews/merbut-menu.png",
@@ -930,7 +932,6 @@ export const projects: Project[] = [
       },
     ],
     video: "/project-previews/videos/merbut-gameplay.mp4",
-    sourceUrl: "https://github.com/cayankuzu/merbut",
     tone: "red",
   },
   {
