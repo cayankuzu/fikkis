@@ -700,20 +700,18 @@ export const projects: Project[] = [
     title: "RADDY",
     hook: "Üç ekip, altı oyuncu, tek kâğıt harita. Navigatör yolu okur, sürücü çamurlu ön camdan bakar.",
     description:
-      "Altı oyuncuya kadar (üç iki kişilik ekip) çevrimiçi oynanan co-op ralli oyunu. Sürücü yalnızca önündeki çakıl yola odaklanırken navigatör fiziksel kâğıt haritayı açıp yakınlaştırır, virajları ve engelleri dahili 3D yakınlık sesli sohbetiyle aktarır. 120 Hz Jolt fizik motorunda 4 seçilebilir sürüş hissi (Ralli Dengeli, Kolay Kavrama, Pro Simülasyon, Klasik), göz hizası kokpit kamerası, canlı aynalar, B tuşuyla önden görünüm ve kademeli olarak motor gücünü, son hızı, freni ve direksiyonu bozan gerçekçi hasar sistemi. Kara Çam Geçidi'nden Kızıl Kanyon ve Buzul Sırtı'na 4–4.8 km uzunluğunda 6 etap; yol kenarında fırlayan tabelalar, parçalanan saman balyaları, koyun sürüleri, uçup giden harita ve 3D Servis Parkı lobisinde 13 seçilebilir takım rengi. Modem ayarı gerektirmeyen 6 haneli oda kodu (Cloudflare relay), tek kişilik mod, RADDY FM ve dahili OTA güncelleme kontrolüyle ücretsiz tam Windows PC sürümü.",
-    platform: "Windows · Çevrimiçi 1–6 oyuncu · Tek kişilik",
-    status: "Canlı · Ücretsiz · v0.2.0",
+      "Altı oyuncuya kadar (üç iki kişilik ekip) çevrimiçi oynanan co-op ralli oyunu. Sürücü yalnızca önündeki çakıl yola odaklanırken navigatör fiziksel kâğıt haritayı açıp yakınlaştırır, virajları ve engelleri dahili 3D yakınlık sesli sohbetiyle aktarır. 120 Hz Jolt fizik motorunda 4 seçilebilir sürüş hissi (Ralli Dengeli, Kolay Kavrama, Pro Simülasyon, Klasik), göz hizası kokpit kamerası, canlı aynalar, B tuşuyla önden görünüm ve kademeli olarak motor gücünü, son hızı, freni ve direksiyonu bozan gerçekçi hasar sistemi. Kara Çam Geçidi'nden Kızıl Kanyon ve Buzul Sırtı'na 4–4.8 km uzunluğunda 6 etap; yol kenarında fırlayan tabelalar, parçalanan saman balyaları, koyun sürüleri, uçup giden harita ve 3D Servis Parkı lobisinde 13 seçilebilir takım rengi. Modem ayarı gerektirmeyen 6 haneli oda kodu (Cloudflare relay), tek kişilik mod, RADDY FM ve dahili OTA güncelleme kontrolüyle ücretsiz Windows PC oyunu. Ücretsiz demo itch.io'dan indirilir: Kara Çam Geçidi etabı, her hava ve günün her saati, tek kişilik ya da iki kişilik ekip olarak çevrimiçi.",
+    platform: "Windows PC · Çevrimiçi 1–6 oyuncu · Tek kişilik",
+    status: "Yayında · Ücretsiz demo itch.io'da · v0.5.0",
     role: "Bağımsız oyun tasarımı · Araç fiziği, prosedürel etaplar ve çevrimiçi ağ",
     tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
       "Sürücü + navigatör iş birliği: fiziksel kâğıt harita, 3D yakınlık sesli sohbet ve sıfır ekran kalabalığı",
       "4–4.8 km uzunluğunda 6 ralli etabı, 4 sürüş hissi profili, kademeli mekanik hasar ve dinamik yol kenarı fiziği",
-      "6 haneli oda koduyla 3 ekip (13 seçilebilir takım rengi), tek kişilik mod ve ücretsiz tam Windows x64 sürümü",
+      "6 haneli oda koduyla 3 ekip (13 seçilebilir takım rengi), tek kişilik mod ve itch.io'da ücretsiz Windows demosu",
     ],
     href: RADDY_ITCH_URL,
-    ctaLabel: "Windows için indir",
-    purchase: { href: RADDY_ITCH_URL, label: "Tam sürümü indir", store: "itch.io" },
-    sourceUrl: "https://github.com/cayankuzu/raddy",
+    ctaLabel: "itch.io'da aç",
     images: [
       {
         src: "/project-previews/raddy-cockpit.jpg",

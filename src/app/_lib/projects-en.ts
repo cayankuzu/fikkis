@@ -535,21 +535,16 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "RADDY",
     hook: "Three crews, six players, one paper map. The navigator reads the road; the driver sees it through a muddy windscreen.",
     description:
-      "An online co-op rally game for up to six players across three two-seat crews. The driver sees only the gravel road ahead while the navigator holds the physical paper map, zooms into pace notes, and calls every crest, dip and hairpin over built-in 3D proximity voice chat. Features a 120 Hz Jolt suspension model with 4 selectable driving feel presets (Rally Balanced, Easy Grip, Pro Sim, Classic), eye-level cockpit camera with live mirrors, hold-B front view, and progressive mechanical damage that weakens engine power, top speed, brakes and steering until 100% destruction. Race across six 4–4.8 km Turkish stages from pine forests to red canyons and snowy passes with dynamic roadside physics, stray sheep flocks, 13 selectable team colours in the 3D Service Park lobby, 6-character online room codes via Cloudflare relay, Solo mode with AI co-driver, RADDY FM, and built-in OTA update checks. Free full Windows x64 download on itch.io.",
-    platform: "Windows · Online 1–6 players · Single player",
-    status: "Live · Free · v0.2.0",
+      "An online co-op rally game for up to six players across three two-seat crews. The driver sees only the gravel road ahead while the navigator holds the physical paper map, zooms into pace notes, and calls every crest, dip and hairpin over built-in 3D proximity voice chat. Features a 120 Hz Jolt suspension model with 4 selectable driving feel presets (Rally Balanced, Easy Grip, Pro Sim, Classic), eye-level cockpit camera with live mirrors, hold-B front view, and progressive mechanical damage that weakens engine power, top speed, brakes and steering until 100% destruction. Race across six 4–4.8 km Turkish stages from pine forests to red canyons and snowy passes with dynamic roadside physics, stray sheep flocks, 13 selectable team colours in the 3D Service Park lobby, 6-character online room codes via Cloudflare relay, Solo mode with AI co-driver, RADDY FM, and built-in OTA update checks. The free demo is a Windows download on itch.io: Black Pine Pass in every weather and time of day, solo or online as a crew of two.",
+    platform: "Windows PC · Online 1–6 players · Single player",
+    status: "Out now · Free demo on itch.io · v0.5.0",
     role: "Independent game design · Vehicle physics, procedural stages & networking",
     highlights: [
       "Driver + navigator co-op with a physical paper map, 3D proximity voice chat and zero screen clutter",
       "Six 4–4.8 km rally stages, 4 driving feel presets, progressive mechanical damage and dynamic roadside physics",
-      "6-character online room codes for up to 3 crews (13 team colours), Solo mode and free full Windows x64 download",
+      "6-character online room codes for up to 3 crews (13 team colours), Solo mode and a free Windows demo on itch.io",
     ],
-    ctaLabel: "Download for Windows",
-    purchase: {
-      href: "https://memode.itch.io/raddy",
-      label: "Download full version",
-      store: "itch.io",
-    },
+    ctaLabel: "Open on itch.io",
     tags: ["Racing", "Co-op", "Physics"],
     images: [
       { caption: "Eye-level cockpit, live rearview mirror and Kara Çam Geçidi start" },
