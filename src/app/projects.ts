@@ -97,7 +97,7 @@ export const PIXCAST_ITCH_URL = "https://memode.itch.io/pixcast";
 /** Pichsel'in itch.io sayfası: ücretsiz demo ve 6.66 $ ve üzeri tam sürüm aynı sayfadan indirilir (Windows ve macOS). */
 export const PICHSEL_ITCH_URL = "https://memode.itch.io/pichsel";
 
-/** What's in the box?'ın itch.io sayfası: ücretsiz web demosu sayfada oynar, tam oyun aynı sayfadan Windows için indirilir. */
+/** What's in the box?'ın itch.io sayfası: ücretsiz Windows demosu ve 6.66 $ ve üzeri tam sürüm aynı sayfadan indirilir. */
 export const WHATS_IN_THE_BOX_ITCH_URL = "https://memode.itch.io/whats-in-the-box";
 
 /** RADDY'nin itch.io sayfası: ücretsiz tam Windows x64 PC sürümü itch.io'dan indirilir. */
@@ -785,19 +785,21 @@ export const projects: Project[] = [
     title: "What's in the box?",
     hook: "33.333 kapalı ayakkabı kutusu. Birinde 128 milyar dolar var; ötekilerde ne olduğunu açmadan bilemezsin.",
     description:
-      "Loş bir depoda geçen birinci şahıs bir komedi ve hafif korku oyunu: ortada 33.333 kapalı ayakkabı kutusundan bir yığın var (web demosunda 3.333). Kutuları elle yavaş yavaş açarsın, yumruklarsın, duvara fırlatırsın ya da bir kutudan çıkan aletle girişirsin: maket bıçağı, çekiç, kazma, balta, kürek, bomba ve üç efsanevi alet; aletler kullandıkça aşınır. İçinden salatalıktan itfaiye aracına kadar gerçek boyutlu absürt 3D nesneler, fobi korkutmaları (örümcekler, böcekler, gözler, oyuncak bebekler…; her kategori kapatılabilir), yakalanacak yaratıklar ya da hiçbir şey çıkar. Aynı 5 saat içinde başlayan herkes için aynı olan tek bir kutuda 128 milyar dolar oyun parası saklı. Gerçekçi yıkım, patlamalar ve yığında çığlar; kombo çarpanı ve rütbeleriyle işleyen bir hasar faturası; zamanla tükenen el feneri, gaz lambası ve mum. Taşınabilir radyo 3D konumsal sesle çalar ve çalma listeleri, karıştırma, tekrar ve ileri sarmayla tam bir müzik çalardır: Suno ile yapılmış 142 özgün şarkı; bazı kutulardan gramofon çıkar. Ücretsiz web demosu tarayıcıda oynanır, tam oyun itch.io'dan Windows için indirilir.",
-    platform: "Web · Windows · Tek oyunculu",
-    status: "Canlı · v0.1.0",
+      "Loş bir depoda geçen birinci şahıs bir komedi ve hafif korku oyunu: ortada 33.333 kapalı ayakkabı kutusundan bir yığın var. Kutuları elle yavaş yavaş açarsın, yumruklarsın, duvara fırlatırsın ya da bir kutudan çıkan aletle girişirsin: maket bıçağı, çekiç, kazma, balta, kürek, bomba ve üç efsanevi alet; aletler kullandıkça aşınır. İçinden salatalıktan itfaiye aracına kadar gerçek boyutlu absürt 3D nesneler, fobi korkutmaları (örümcekler, böcekler, gözler, oyuncak bebekler…; her kategori kapatılabilir), yakalanacak yaratıklar ya da hiçbir şey çıkar. Aynı 5 saat içinde başlayan herkes için aynı olan tek bir kutuda 128 milyar dolar oyun parası saklı. Gerçekçi yıkım, patlamalar ve yığında çığlar; kombo çarpanı ve rütbeleriyle işleyen bir hasar faturası; zamanla tükenen el feneri, gaz lambası ve mum. Taşınabilir radyo 3D konumsal sesle çalar ve çalma listeleri, karıştırma, tekrar ve ileri sarmayla tam bir müzik çalardır: Suno ile yapılmış 142 özgün şarkı; bazı kutulardan gramofon çıkar. Windows için itch.io'da: 333 kutuluk demo ücretsiz, tam sürüm 6.66 $ ve üzeri; ikisi de oyunun içinden güncellenir.",
+    platform: "Windows (itch.io) · Tek oyunculu",
+    status: "Canlı · v0.2.0 · Demo ücretsiz · Tam sürüm 6.66 $+",
     role: "Bağımsız oyun tasarımı · Fizik, yıkım ve sürpriz sistemleri",
-    tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "WebGL 2"],
+    tools: ["Godot 4.7.2", "GDScript", "Jolt Physics"],
     highlights: [
       "Elle, yumrukla, duvara fırlatarak ya da aşınan aletlerle aç; patlamalar, yığında çığlar ve kombo çarpanlı hasar faturası",
       "Aynı 5 saatte başlayan herkes için aynı yığında 128 milyar dolarlık tek kutu; 3D sesli taşınabilir radyo ve 142 özgün şarkı",
-      "Masaüstünde Forward+ ve Low'dan Ultra'ya grafik ayarları; web demosu Compatibility renderer ile 40 MB'ın altında",
+      "Low'dan Ultra'ya grafik ayarları, eski bilgisayarlar için OpenGL; oyunun içinden imzalı otomatik güncelleme",
     ],
     href: WHATS_IN_THE_BOX_ITCH_URL,
-    ctaLabel: "Demoyu web'de oyna",
-    purchase: { href: WHATS_IN_THE_BOX_ITCH_URL, label: "Tam sürümü indir", store: "itch.io" },
+    ctaLabel: "Ücretsiz demoyu indir",
+    purchase: { href: WHATS_IN_THE_BOX_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    downloadStatus:
+      "Demo · ücretsiz · Windows: 333 kutu; bütün aletler, eşyalar ve korkular; 2 şarkılık radyo. 128 milyar dolarlık kutu yalnız tam sürümde. Tam sürüm · 6.66 $ ve üzeri: 33.333 kutu, 128 milyar dolarlık kutu ve 142 şarkının hepsi.",
     images: [
       {
         src: "/project-previews/whats-in-the-box-heap.jpg",
