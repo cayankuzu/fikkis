@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import {
   IconArrowUpRight,
+  IconDraftLab,
   IconGithub,
   IconInstagram,
   IconItch,
@@ -34,6 +35,12 @@ export const contactLinks: {
     handle: "@memode",
     href: "https://memode.itch.io/",
     icon: <IconItch size={18} />,
+  },
+  {
+    label: "DraftLab",
+    handle: "@memode",
+    href: "https://getdraftlab.com/u/memode",
+    icon: <IconDraftLab size={18} />,
   },
   {
     label: "Instagram",
