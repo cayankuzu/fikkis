@@ -916,7 +916,7 @@ export const projects: Project[] = [
     ctaLabel: "Ücretsiz demoyu indir",
     purchase: { href: MERBUT_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
     downloadStatus:
-      "Demo · ücretsiz · Windows: ilk iki diyar (Aku Metropolü ve Günbatımı Limanı), toplam 3 dk 33 sn oynama süresi. Tam sürüm · 6.66 $ ve üzeri: on diyarın tamamı, Aku'nun Gölgesi ve Aku boss dövüşleri, dört zorluk, 19 başarım ve bölüm seçimi.",
+      "Demo · ücretsiz · Windows: ilk iki diyar (Aku Metropolü ve Günbatımı Limanı), her açılışta 6 dakika oynama (kapatıp açınca 6 dakika daha). Tam sürüm · 6.66 $ ve üzeri: on diyarın tamamı, Aku'nun Gölgesi ve Aku boss dövüşleri, dört zorluk, 19 başarım ve bölüm seçimi.",
     images: [
       {
         src: "/project-previews/merbut-menu.png",

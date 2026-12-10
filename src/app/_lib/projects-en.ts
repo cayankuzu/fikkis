@@ -646,7 +646,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     ctaLabel: "Download free demo",
     purchase: { href: "https://memode.itch.io/merbut", label: "Get the full version ($6.66+)", store: "itch.io" },
     downloadStatus:
-      "Demo · free · Windows: the first two realms (Aku Metropolis and Sunset Harbor), 3 min 33 s of play in total. Full version · $6.66 or more: all ten realms, the Aku's Shadow and Aku boss fights, four difficulties, 19 achievements and chapter select.",
+      "Demo · free · Windows: the first two realms (Aku Metropolis and Sunset Harbor), 6 minutes of play each time you start it. Full version · $6.66 or more: all ten realms, the Aku's Shadow and Aku boss fights, four difficulties, 19 achievements and chapter select.",
     tags: ["Action", "Co-op", "Indie game"],
     images: [
       { caption: "Main menu: hero and Aku's legion face to face" },
