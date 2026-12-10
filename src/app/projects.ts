@@ -789,7 +789,7 @@ export const projects: Project[] = [
     description:
       "Loş bir depoda geçen birinci şahıs bir komedi ve hafif korku oyunu: ortada 33.333 kapalı ayakkabı kutusundan bir yığın var. Kutuları elle yavaş yavaş açarsın, yumruklarsın, duvara fırlatırsın ya da bir kutudan çıkan aletle girişirsin: maket bıçağı, çekiç, kazma, balta, kürek, bomba ve üç efsanevi alet; aletler kullandıkça aşınır. İçinden salatalıktan itfaiye aracına kadar gerçek boyutlu absürt 3D nesneler, fobi korkutmaları (örümcekler, böcekler, gözler, oyuncak bebekler…; her kategori kapatılabilir), yakalanacak yaratıklar ya da hiçbir şey çıkar. Aynı 5 saat içinde başlayan herkes için aynı olan tek bir kutuda 128 milyar dolar oyun parası saklı. Gerçekçi yıkım, patlamalar ve yığında çığlar; kombo çarpanı ve rütbeleriyle işleyen bir hasar faturası; zamanla tükenen el feneri, gaz lambası ve mum. Taşınabilir radyo 3D konumsal sesle çalar ve çalma listeleri, karıştırma, tekrar ve ileri sarmayla tam bir müzik çalardır: Suno ile yapılmış 142 özgün şarkı; bazı kutulardan gramofon çıkar. Windows için itch.io'da: 333 kutuluk demo ücretsiz, tam sürüm 6.66 $ ve üzeri; ikisi de oyunun içinden güncellenir.",
     platform: "Windows (itch.io) · Tek oyunculu",
-    status: "Canlı · v0.2.0 · Demo ücretsiz · Tam sürüm 6.66 $+",
+    status: "Canlı · v0.2.1 · Demo ücretsiz · Tam sürüm 6.66 $+",
     role: "Bağımsız oyun tasarımı · Fizik, yıkım ve sürpriz sistemleri",
     tools: ["Godot 4.7.2", "GDScript", "Jolt Physics"],
     highlights: [
@@ -801,7 +801,7 @@ export const projects: Project[] = [
     ctaLabel: "Ücretsiz demoyu indir",
     purchase: { href: WHATS_IN_THE_BOX_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
     downloadStatus:
-      "Demo · ücretsiz · Windows: 333 kutu; bütün aletler, eşyalar ve korkular; 2 şarkılık radyo. 128 milyar dolarlık kutu yalnız tam sürümde. Tam sürüm · 6.66 $ ve üzeri: 33.333 kutu, 128 milyar dolarlık kutu ve 142 şarkının hepsi.",
+      "Demo · ücretsiz · Windows: 333 kutu; 173 eşyanın 57'si, 9 aletin 4'ü, 12 korku türünün 3'ü (örümcek, oyuncak bebek, karanlık), 2 şarkılık radyo. Tam sürüm · 6.66 $ ve üzeri: 33.333 kutu, bütün eşyalar, aletler ve korkular, 128 milyar dolarlık kutu ve 142 şarkı.",
     images: [
       {
         src: "/project-previews/whats-in-the-box-heap.jpg",
