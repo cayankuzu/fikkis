@@ -184,6 +184,7 @@ export const siteCopy = {
       byMeMoDe: "© 2026 Çayan Kuzu · MeMoDe tarafından",
       version: "Versiyon",
       backToTop: "Başa dön",
+      groups: { work: "Profesyonel", games: "Oyunlar", social: "Video & topluluk" },
     },
     sheet: {
       aboutHeading: "Proje hakkında",
@@ -407,6 +408,7 @@ export const siteCopy = {
       byMeMoDe: "© 2026 Çayan Kuzu · by MeMoDe",
       version: "Version",
       backToTop: "Back to top",
+      groups: { work: "Professional", games: "Games", social: "Video & community" },
     },
     sheet: {
       aboutHeading: "About the project",

@@ -312,7 +312,7 @@ function HomeInner() {
             </div>
           </div>
 
-          <ContactLinks className="contactList" />
+          <ContactLinks className="contactGroups" />
         </div>
 
         <div className="container">

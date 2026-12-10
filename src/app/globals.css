@@ -1712,9 +1712,8 @@ video.viewerMedia {
 
 .footerTop {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  align-items: end;
-  gap: clamp(40px, 6vw, 96px);
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(48px, 6vw, 80px);
 }
 
 .footerTitle {
@@ -1766,18 +1765,38 @@ video.viewerMedia {
   border-color: rgb(255 255 255 / 0.8);
 }
 
-.contactList {
-  border-top: 1px solid rgb(255 255 255 / 0.14);
+/* Bağlantılar üç grupta yan yana: profesyonel, oyunlar, video ve topluluk. */
+.contactGroups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px clamp(24px, 4vw, 56px);
+}
+
+.contactGroupTitle {
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgb(255 255 255 / 0.22);
+  color: rgb(255 255 255 / 0.5);
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .contactList a {
   display: grid;
-  padding: 17px 4px;
-  grid-template-columns: auto auto minmax(0, 1fr) auto;
+  padding: 14px 4px;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
   align-items: center;
-  gap: 12px;
+  column-gap: 14px;
+  row-gap: 2px;
   border-bottom: 1px solid rgb(255 255 255 / 0.14);
   transition: padding 0.35s var(--ease);
+}
+
+.contactList .contactIcon {
+  grid-row: 1 / span 2;
 }
 
 .contactList li:first-child a {
@@ -1800,7 +1819,8 @@ video.viewerMedia {
 
 .contactHandle {
   overflow: hidden;
-  justify-self: end;
+  grid-column: 2;
+  grid-row: 2;
   color: rgb(255 255 255 / 0.55);
   font-family: var(--font-code);
   font-size: 0.8125rem;
@@ -1809,6 +1829,8 @@ video.viewerMedia {
 }
 
 .contactArrow {
+  grid-column: 3;
+  grid-row: 1 / span 2;
   color: rgb(255 255 255 / 0.45);
   transition:
     color 0.2s ease,
@@ -2200,20 +2222,8 @@ video.viewerMedia {
     flex: 1 1 auto;
   }
 
-  .contactList a {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-  }
-
-  .contactHandle {
-    grid-column: 2;
-    grid-row: 2;
-    justify-self: start;
-    margin-top: -8px;
-  }
-
-  .contactArrow {
-    grid-column: 3;
-    grid-row: 1 / span 2;
+  .contactGroups {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

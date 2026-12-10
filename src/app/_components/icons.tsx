@@ -111,6 +111,26 @@ export function IconGameJolt(props: IconProps) {
   );
 }
 
+/** YouTube: yuvarlatılmış ekran ve oynat üçgeni. */
+export function IconYouTube(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <rect x="2.5" y="5.5" width="19" height="13" rx="4" />
+      <path d="m10 9.25 5 2.75-5 2.75z" />
+    </Stroke>
+  );
+}
+
+/** TikTok: nota. */
+export function IconTikTok(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <path d="M14 3.5v11.25a3.75 3.75 0 1 1-3.75-3.75" />
+      <path d="M14 3.5a5 5 0 0 0 5 5" />
+    </Stroke>
+  );
+}
+
 /** Newgrounds: NG monogramı. */
 export function IconNewgrounds(props: IconProps) {
   return (
