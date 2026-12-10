@@ -21,8 +21,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       "Full version · create your own pet (3 steps · 96-frame HD Atlas): + New Character → copy HD prompt → generate with your pet photo in Gemini/ChatGPT → drop sheet; 3-pass white-halo defringer, Pack 1–4 tabs, and .pichsel.json export/import",
       "Viral sharing: One-click 9:16 Instagram Story PNG card generator and dynamic Open Graph rich preview links for WhatsApp & Instagram DM",
     ],
-    ctaLabel: "Download free demo",
-    purchase: { href: "https://memode.itch.io/pichsel", label: "Get the full version ($6.66+)", store: "itch.io" },
+    ctaLabel: "Get it on itch.io",
     downloadStatus:
       "Demo · free · Windows and macOS: everything on the desktop with the starter cat Mochi and dog Milo (live stats, feeding, toys and bowls, Market, accessories, themes, daily rewards, Ghost Mode, updates). Full version · $6.66 or more: also turns a photo of your own pet into a 96-frame HD pixel pet, unlimited characters, .pichsel.json import / export and custom AI animations in the Market.",
     tags: ["Desktop App", "32-Bit Pixel Art", "Electron + OTA", "Interactive Pet"],

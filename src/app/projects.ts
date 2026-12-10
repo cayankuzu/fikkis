@@ -127,8 +127,7 @@ export const projects: Project[] = [
       "Viral paylaşım: Tek tıkla 9:16 Instagram Hikaye PNG kartı üretimi ve WhatsApp / Instagram DM için dinamik Open Graph zengin önizleme linki",
     ],
     href: PICHSEL_ITCH_URL,
-    ctaLabel: "Ücretsiz demoyu indir",
-    purchase: { href: PICHSEL_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    ctaLabel: "itch.io'da indir",
     downloadStatus:
       "Demo · ücretsiz · Windows ve macOS: hazır kedi Mırmır ve köpek Pati ile masaüstündeki her şey (canlı statlar, besleme, oyuncak ve mama kapları, Market, aksesuarlar, temalar, günlük ödüller, Hayalet Modu, güncellemeler). Tam sürüm · 6.66 $ ve üzeri: ek olarak kendi hayvanının fotoğrafından 96 karelik HD piksel dost, sınırsız karakter, .pichsel.json içe / dışa aktarma ve Market'te özel AI animasyonları.",
     images: [
