@@ -102,6 +102,25 @@ export function IconDraftLab(props: IconProps) {
   );
 }
 
+/** Game Jolt: şimşek. */
+export function IconGameJolt(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <path d="M13.5 3 5.5 13.5h6L10.5 21l8-10.5h-6z" />
+    </Stroke>
+  );
+}
+
+/** Newgrounds: NG monogramı. */
+export function IconNewgrounds(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <path d="M3.5 17V7l6 10V7" />
+      <path d="M20.5 9a3 3 0 0 0-5.5 1.5v3a3 3 0 0 0 5.5 1.5V12.5H18" />
+    </Stroke>
+  );
+}
+
 export function IconMail(props: IconProps) {
   return (
     <Stroke {...props}>

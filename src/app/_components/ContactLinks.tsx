@@ -2,11 +2,13 @@ import type { ReactNode } from "react";
 import {
   IconArrowUpRight,
   IconDraftLab,
+  IconGameJolt,
   IconGithub,
   IconInstagram,
   IconItch,
   IconKaggle,
   IconLinkedIn,
+  IconNewgrounds,
 } from "./icons";
 
 export const contactEmail = "cayankuzu.0@gmail.com";
@@ -35,6 +37,18 @@ export const contactLinks: {
     handle: "@memode",
     href: "https://memode.itch.io/",
     icon: <IconItch size={18} />,
+  },
+  {
+    label: "Game Jolt",
+    handle: "@MeMoDe",
+    href: "https://gamejolt.com/@MeMoDe",
+    icon: <IconGameJolt size={18} />,
+  },
+  {
+    label: "Newgrounds",
+    handle: "memode",
+    href: "https://memode.newgrounds.com/",
+    icon: <IconNewgrounds size={18} />,
   },
   {
     label: "DraftLab",
