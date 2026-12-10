@@ -91,7 +91,7 @@ export const TROPHE_AS_CAT_ITCH_URL = "https://memode.itch.io/trophe-as-cat";
 /** parKING'in itch.io sayfası: ücretsiz tam Windows PC sürümü itch.io'dan indirilir. */
 export const PARKING_ITCH_URL = "https://memode.itch.io/parking";
 
-/** Pixcast'in itch.io sayfası: web demosu sayfada tarayıcıda oynar, tam sürüm (0 $ ve üzeri) aynı sayfadan indirilir. */
+/** Pixcast'in itch.io sayfası: web demosu sayfada tarayıcıda oynar, tam sürüm (6.66 $ ve üzeri) aynı sayfadan indirilir. */
 export const PIXCAST_ITCH_URL = "https://memode.itch.io/pixcast";
 
 /** Pichsel'in itch.io sayfası: sayfada tarayıcıda oynanan web demo ve 0 $ ve üzeri (istediğin kadar öde) tam sürüm (Windows ve macOS). */
@@ -151,9 +151,9 @@ export const projects: Project[] = [
     title: "Pixcast",
     hook: "Masaüstünün köşesinde, cam kubbesinde gerçek ve anlık hava durumunu yaşayan küçük bir piksel ada; sakini de kendi kendine craft yapıp masaüstünü kaplayan yeraltı dünyasını keşfediyor.",
     description:
-      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: ona karışmaz, onu taşıyamazsın; yalnızca zor anlarda yardım istediğinde tek tıkla yardım edersin. itch.io'da web demosu tarayıcıda oynanır; Windows tam sürümü 0 $ ve üzeri (istediğin kadar öde) indirilir ve uygulamanın içinden imzalı güncellemeler alır.",
+      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: ona karışmaz, onu taşıyamazsın; yalnızca zor anlarda yardım istediğinde tek tıkla yardım edersin. itch.io'da web demosu tarayıcıda oynanır; Windows tam sürümü 6.66 $ ve üzeri ve uygulamanın içinden imzalı güncellemeler alır.",
     platform: "Web demo · Windows (itch.io) · Electron, React 19, TypeScript",
-    status: "Canlı · v1.1.0 · Web demosu · Tam sürüm 0 $+",
+    status: "Canlı · v1.1.0 · Web demosu · Tam sürüm 6.66 $+",
     role: "Konsept · Electron şeffaf overlay & OTA · Piksel render motoru · Otonom karakter AI & prosedürel dünya · UI/UX",
     tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "Open-Meteo", "İmzalı OTA"],
     highlights: [
@@ -165,7 +165,7 @@ export const projects: Project[] = [
     href: PIXCAST_ITCH_URL,
     ctaLabel: "itch.io'da aç",
     downloadStatus:
-      "Web demosu · itch.io'da tarayıcıda: canlı havalı ada, 7 günlük tahmin ve güneş, bulut, yağmur senaryolarıyla Stüdyo. Tam sürüm · 0 $ ve üzeri · Windows: masaüstünde yaşayan kubbe, kaşif ve yeraltı dünyası, göktaşına kadar bütün aletler, 24 başarım ve kar ile fırtına dahil 25 hava senaryosunun hepsi.",
+      "Web demosu · itch.io'da tarayıcıda: canlı havalı ada, 7 günlük tahmin ve güneş, bulut, yağmur senaryolarıyla Stüdyo. Tam sürüm · 6.66 $ ve üzeri · Windows: masaüstünde yaşayan kubbe, kaşif ve yeraltı dünyası, göktaşına kadar bütün aletler, 24 başarım ve kar ile fırtına dahil 25 hava senaryosunun hepsi.",
     images: [
       {
         src: "/project-previews/pixcast.png",
