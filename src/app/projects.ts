@@ -745,7 +745,7 @@ export const projects: Project[] = [
     description:
       "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları yakından bakarak (ayrı ayrı kırpan gözler, kıpırdamayan göğüs, yüze konan sinekler, yarada kıpırdayan kurtçuklar, akına dönen gözler; uzun bakarsan gerçek yüz bir anlığına belirir), termal/nabız tarayıcısı, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son; tek oturuşta, yaklaşık 20 dakikada bitirilebilir. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir. Windows için itch.io'da: ilk iki geceyi içeren demo ücretsiz, tam sürüm 6.66 $ ve üzeri.",
     platform: "Windows PC · Tek oyunculu",
-    status: "Yayında · Demo ücretsiz · Tam sürüm 6.66 $+ · v1.3.0",
+    status: "Yayında · Demo ücretsiz · Tam sürüm 6.66 $+ · v1.3.2",
     role: "Bağımsız oyun tasarımı · Dallanmalı anlatı, prosedürel piksel sanat ve shader'lar",
     tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "WebGL 2"],
     highlights: [
