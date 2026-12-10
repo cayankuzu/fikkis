@@ -164,8 +164,7 @@ export const projects: Project[] = [
       "Gerçek takvim: Ramazan ve Kurban Bayramı, 23 Nisan, 29 Ekim, Cadılar Bayramı, Noel/Yılbaşı, Paskalya, Ay Yeni Yılı ve daha fazlasında ada süslenir; eve tıklayınca canlı pencereli ev içi açılır",
     ],
     href: PIXCAST_ITCH_URL,
-    ctaLabel: "Ücretsiz demoyu indir",
-    purchase: { href: PIXCAST_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    ctaLabel: "itch.io'da indir",
     downloadStatus:
       "Demo · ücretsiz · Windows: canlı havalı kubbe, ada, kaşif ve yeraltı dünyası, ses ve güncellemeler; aletler bakıra kadar, Stüdyo'da 5 hava grubundan 3'ü. Tam sürüm · 6.66 $ ve üzeri: demir, altın ve göktaşı aletleri ve onlara bağlı başarımlar, kar ve fırtına dahil 25 hava senaryosunun hepsi.",
     images: [

@@ -51,8 +51,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       "God role: he only asks for help at critical moments (low health, out of ladders or torches, stuck); click the icon beside his head to send it",
       "Real calendar: the island dresses up for Ramadan and Eid, Turkish national days, Halloween, Christmas/New Year, Easter, Lunar New Year and more; click the cottage to open its interior with a live window",
     ],
-    ctaLabel: "Download free demo",
-    purchase: { href: "https://memode.itch.io/pixcast", label: "Get the full version ($6.66+)", store: "itch.io" },
+    ctaLabel: "Get it on itch.io",
     downloadStatus:
       "Demo · free · Windows: the live-weather dome, the island, the explorer and his underground world, sound and updates; tools up to copper, 3 of the 5 weather groups in the Studio. Full version · $6.66 or more: iron, gold and meteorite tools with their achievements, and all 25 weather scenarios including snow and storms.",
     tags: ["Desktop App", "Live Weather", "Electron + OTA", "Autonomous Pixel Game"],
