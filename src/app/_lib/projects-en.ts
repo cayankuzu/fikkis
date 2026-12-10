@@ -656,11 +656,11 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   parking: {
     platform: "Windows (itch.io) · Online 2–16 players",
-    status: "Live · v0.19 · Free demo · Full version $6.66+",
+    status: "Live · v0.20 · Free demo · Full version $6.66+",
     ctaLabel: "Download free demo",
     purchase: { href: "https://memode.itch.io/parking", label: "Get the full version ($6.66+)", store: "itch.io" },
     downloadStatus:
-      "Demo · free · Windows: 1 track, Classic and the WRECK PARTY derby, 2–4 player online/LAN rooms, solo practice and CRASH TEST. Full version · $6.66 or more: every track, 2–16 player rooms, a 5-cup career, SCRAP upgrades and all of KORNA FM.",
+      "Demo · free · Windows: the OVALanche track, PARK OR WRECK and LAST MAN RUSTING, 2–4 player online/LAN rooms, practice and the Long Jump crash test, clean songs. Full version · $6.66 or more: all four venues, KING OF THE DECK, 2–16 player rooms, a 5-cup career, scrap upgrades and all 142 KORNA FM songs. Demo and full players meet in the same rooms.",
   },
   stresst: {
     title: "Haluk Has Had Enough",

@@ -824,7 +824,7 @@ export const projects: Project[] = [
     description:
       "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve 294 şarkılık KORNA FM. Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; Windows için itch.io'da ücretsiz demo ve 6.66 $ ve üzeri tam sürüm var; ikisi de oyunun içinden imzalı (RSA) güncellemeler alır.",
     platform: "Windows (itch.io) · Çevrimiçi 2–16 oyuncu",
-    status: "Canlı · v0.19 · Demo ücretsiz · Tam sürüm 6.66 $+",
+    status: "Canlı · v0.20 · Demo ücretsiz · Tam sürüm 6.66 $+",
     role: "Bağımsız oyun tasarımı · Araç fiziği, hasar ve çevrimiçi ağ",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
@@ -836,7 +836,7 @@ export const projects: Project[] = [
     ctaLabel: "Ücretsiz demoyu indir",
     purchase: { href: PARKING_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
     downloadStatus:
-      "Demo · ücretsiz · Windows: 1 pist, Klasik ve PERT PARTİSİ derbi modları, 2–4 kişilik çevrimiçi/LAN odalar, tek kişilik antrenman ve ÇARPIŞMA TESTİ. Tam sürüm · 6.66 $ ve üzeri: bütün pistler, 2–16 kişilik odalar, 5 kupalı kariyer, HURDA yükseltmeleri ve KORNA FM'in tamamı.",
+      "Demo · ücretsiz · Windows: OVALanche pisti, PARK YA DA PERT ve PERT PARTİSİ modları, 2–4 kişilik çevrimiçi/LAN odalar, antrenman ve Uzun Atlama çarpışma testi, küfürsüz şarkılar. Tam sürüm · 6.66 $ ve üzeri: dört mekânın hepsi, GÜVERTENİN KRALI, 2–16 kişilik odalar, 5 kupalı kariyer, HURDA yükseltmeleri ve KORNA FM'in 142 şarkısı. Demo ve tam sürüm oyuncuları aynı odalarda buluşur.",
     images: [
       {
         src: "/project-previews/parking-race.png",
