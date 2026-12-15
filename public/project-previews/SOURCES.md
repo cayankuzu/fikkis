@@ -12,12 +12,10 @@
   `merbut-menu.png` was re-captured on 2026-10-12 from v3.2.0, the web demo build (DEMO badge,
   "TAM SÜRÜM · itch.io" entry, EN button); the title card, the first fight and the gameplay clip
   were re-checked against v3.2.0 and are unchanged
-- `haluk-meeting.jpg`, `haluk-morning-after.jpg`, `haluk-stresst.jpg`, `haluk-demo-end.jpg`:
-  the owner's own screenshots of his game Haluk'un 7 Günü (Godot 4.7.2), made for its itch.io
-  page (`memode.itch.io/haluk`) and resized from 1920 x 1080 PNG to 1600 x 900 JPG on 2026-11-12
-  (the meeting where the A falls, the morning after at the office, the evening at sTressT, the
-  Turkish end card of the free demo). The card keeps the id `stresst`, which sTressT grew into,
-  so that old `#proje-stresst` links still open it
+- `stresst-1.jpg` to `stresst-4.jpg`: the owner's own in-game screenshots of his game sTressT (Godot 4.7.2,
+  itch.io page `memode.itch.io/haluk`), 1600 x 900 JPG, 2026-12-15 (a bat in the office, people
+  fleeing, a broken monitor, a shattered glass partition). The card keeps the id `stresst`, so old `#proje-stresst`
+  links still open it
 - `whats-in-the-box-heap.jpg`, `whats-in-the-box-blast.jpg`, `whats-in-the-box-pickaxe.jpg`: in-game captures of
   the owner's game What's in the box? (Godot 4.7.2, `memode.itch.io/whats-in-the-box`) taken by its test bot on
   2026-12-01 and 2026-12-02 (`reports/shots/run16`, `run17`, `run22`), converted from 1280 x 720 PNG to 1280 x 720 JPG
