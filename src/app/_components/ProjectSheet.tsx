@@ -20,6 +20,7 @@ import {
   IconArrowRight,
   IconArrowUpRight,
   IconBag,
+  IconItch,
   IconCheck,
   IconClose,
   IconDoc,
@@ -33,7 +34,7 @@ import {
 } from "./icons";
 import { MediaViewer } from "./MediaViewer";
 import { SourceLink } from "./SourceLink";
-import { ComingSoonStore, isStoreAction } from "./StoreSoon";
+import { ComingSoonItch, ComingSoonStore, isStoreAction } from "./StoreSoon";
 
 type ProjectSheetProps = {
   project: Project | null;
@@ -52,6 +53,7 @@ const actionIcons: Record<ProjectAction["icon"], ReactNode> = {
   download: <IconDownload size={16} />,
   video: <IconVideo size={16} />,
   bag: <IconBag size={16} />,
+  itch: <IconItch size={16} />,
 };
 
 function ActionLink({ action }: { action: ProjectAction }) {
@@ -286,6 +288,7 @@ export function ProjectSheet({
                               {gatePurchases.map((action) => (
                                 <ActionLink key={action.href} action={action} />
                               ))}
+                              {localizedShown.itchSoon ? <ComingSoonItch locale={locale} /> : null}
                               <a
                                 className="button button-ghost"
                                 href={primaryHref}
@@ -300,7 +303,10 @@ export function ProjectSheet({
                         </div>
                       </div>
                     </div>
-                  ) : actions.length || localizedShown.sourceUrl || localizedShown.upcomingStores?.length ? (
+                  ) : actions.length ||
+                    localizedShown.sourceUrl ||
+                    localizedShown.upcomingStores?.length ||
+                    localizedShown.itchSoon ? (
                     <div className="actions">
                       {actions.filter(isStoreAction).map((action) => (
                         <ActionLink key={action.href + action.label} action={action} />
@@ -313,6 +319,7 @@ export function ProjectSheet({
                         .map((action) => (
                           <ActionLink key={action.href + action.label} action={action} />
                         ))}
+                      {localizedShown.itchSoon ? <ComingSoonItch locale={locale} /> : null}
                       <SourceLink href={localizedShown.sourceUrl} />
                     </div>
                   ) : null}

@@ -14,7 +14,7 @@ import {
   isFeaturedProject,
 } from "../_lib/project-meta";
 import type { Project } from "../projects";
-import { IconArrowUpRight, IconMonitor, IconPlay, IconSpark } from "./icons";
+import { IconArrowUpRight, IconItch, IconMonitor, IconPlay, IconSpark } from "./icons";
 
 type ProjectCardProps = {
   project: Project;
@@ -235,6 +235,12 @@ export function ProjectCard({
         </Title>
         <p className="cardHook">{project.hook}</p>
         {platform ? <p className="cardPlatform">{platform}</p> : null}
+        {project.itchSoon ? (
+          <p className="cardItchSoon">
+            <IconItch size={13} />
+            {locale === "en" ? "Coming soon to itch.io" : "itch'te yakında"}
+          </p>
+        ) : null}
       </div>
 
       {quickLink ? (

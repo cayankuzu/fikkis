@@ -535,16 +535,17 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "RADDY",
     hook: "Three crews, six players, one paper map. The navigator reads the road; the driver sees it through a muddy windscreen.",
     description:
-      "An online co-op rally game for up to six players across three two-seat crews. The driver sees only the gravel road ahead while the navigator holds the physical paper map, zooms into pace notes, and calls every crest, dip and hairpin over built-in 3D proximity voice chat. Features a 120 Hz Jolt suspension model with 4 selectable driving feel presets (Rally Balanced, Easy Grip, Pro Sim, Classic), eye-level cockpit camera with live mirrors, hold-B front view, and progressive mechanical damage that weakens engine power, top speed, brakes and steering until 100% destruction. Race across six 4–4.8 km Turkish stages from pine forests to red canyons and snowy passes with dynamic roadside physics, stray sheep flocks, 13 selectable team colours in the 3D Service Park lobby, 6-character online room codes via Cloudflare relay, Solo mode with AI co-driver, RADDY FM, and built-in OTA update checks. The free demo is a Windows download on itch.io: Black Pine Pass in every weather and time of day, solo or online as a crew of two.",
+      "An online co-op rally game for up to six players across three two-seat crews. The driver sees only the gravel road ahead while the navigator holds the physical paper map, zooms into pace notes, and calls every crest, dip and hairpin over built-in 3D proximity voice chat. Features a 120 Hz Jolt suspension model with 4 selectable driving feel presets (Rally Balanced, Easy Grip, Pro Sim, Classic), eye-level cockpit camera with live mirrors, hold-B front view, and progressive mechanical damage that weakens engine power, top speed, brakes and steering until 100% destruction. Race across six 4–4.8 km Turkish stages from pine forests to red canyons and snowy passes with dynamic roadside physics, stray sheep flocks, 13 selectable team colours in the 3D Service Park lobby, 6-character online room codes via Cloudflare relay, Solo mode with AI co-driver, RADDY FM, and built-in OTA update checks. On itch.io: the full game at $3.33 or more (all six stages, rooms of up to six players).",
     platform: "Windows PC · Online 1–6 players · Single player",
-    status: "Out now · Free demo on itch.io · v0.5.0",
+    status: "Out now · v0.5.0 · Full version $3.33+",
     role: "Independent game design · Vehicle physics, procedural stages & networking",
     highlights: [
       "Driver + navigator co-op with a physical paper map, 3D proximity voice chat and zero screen clutter",
       "Six 4–4.8 km rally stages, 4 driving feel presets, progressive mechanical damage and dynamic roadside physics",
-      "6-character online room codes for up to 3 crews (13 team colours), Solo mode and a free Windows demo on itch.io",
+      "6-character online room codes for up to 3 crews (13 team colours), Solo mode; the $3.33+ full version on itch.io with in-game updates",
     ],
     ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/raddy", label: "Get the full version ($3.33+)", store: "itch.io" },
     tags: ["Racing", "Co-op", "Physics"],
     images: [
       { caption: "Eye-level cockpit, live rearview mirror and Kara Çam Geçidi start" },
@@ -557,9 +558,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "FLOOR 13",
     hook: "You are the tower's last elevator operator. Some passengers are sick, some are lying, some are no longer human. And Floor 13 is waiting.",
     description:
-      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars by looking closer (eyes that blink out of step, a chest that never rises, flies settling on a face, maggots working in a wound, eyes rolling back to the whites; hold the look and the true face shows, once), a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game. On itch.io for Windows: the demo with the first two nights is free, and the full game is $6.66 or more.",
+      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars by looking closer (eyes that blink out of step, a chest that never rises, flies settling on a face, maggots working in a wound, eyes rolling back to the whites; hold the look and the true face shows, once), a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game. On itch.io for Windows: the full game is $3.33 or more and updates itself.",
     platform: "Windows PC · Single player",
-    status: "Released · Free demo · Full version $6.66+ · v1.3.0",
+    status: "Released · Full version $3.33+ · v1.3.0",
     role: "Independent game design · Branching narrative, procedural pixel art & shaders",
     highlights: [
       "5 nights, 12 interlinked passengers and a building that remembers: infected floors spread, the ones you left behind come back, 6 endings",
@@ -580,21 +581,23 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "What's in the box?",
     hook: "33,333 closed shoe boxes. One holds 128 billion dollars; you won't know what is in the others until you open them.",
     description:
-      "A first-person comedy with a touch of horror, set in one dim warehouse around a heap of 33,333 closed shoe boxes (3,333 in the web demo). Open them slowly by hand, punch them, throw them at the wall, or go at them with a tool found in a box: box cutter, hammer, pickaxe, axe, shovel, bomb and three legendary tools; tools wear out as you use them. Out come absurd real-size 3D objects, from a cucumber to a fire truck, phobia scares (spiders, insects, eyes, dolls…; every category can be turned off), creatures to catch, or nothing at all. One box, the same for everyone who starts within the same 5 hours, holds 128 billion dollars in play money. Realistic destruction, explosions and avalanches in the heap; a damage bill with a combo multiplier and ranks; a flashlight, lantern and candle that burn down. The carryable radio plays with 3D positional sound and is a full music player with playlists, shuffle, repeat and seek: 142 original songs made with Suno, and some boxes hold a gramophone. The free web demo plays in the browser, and the full game is a Windows download on itch.io.",
-    platform: "Web · Windows · Single player",
-    status: "Live · v0.1.0",
+      "A first-person comedy with a touch of horror, set in one dim warehouse around a heap of 33,333 closed shoe boxes. Open them slowly by hand, punch them, throw them at the wall, or go at them with a tool found in a box: box cutter, hammer, pickaxe, axe, shovel, bomb and three legendary tools; tools wear out as you use them. Out come absurd real-size 3D objects, from a cucumber to a fire truck, phobia scares (spiders, insects, eyes, dolls…; every category can be turned off), creatures to catch, or nothing at all. One box, the same for everyone who starts within the same 5 hours, holds 128 billion dollars in play money. Realistic destruction, explosions and avalanches in the heap; a damage bill with a combo multiplier and ranks; a flashlight, lantern and candle that burn down. The carryable radio plays with 3D positional sound and is a full music player with playlists, shuffle, repeat and seek: 142 original songs made with Suno, and some boxes hold a gramophone. On itch.io for Windows: the full version from $3.33, updating itself from inside the game.",
+    platform: "Windows (itch.io) · Single player",
+    status: "Live · v0.2.0 · Full version $3.33+",
     role: "Independent game design · Physics, destruction & surprise systems",
     highlights: [
       "Open by hand, by fist, by throwing at the wall or with tools that wear out; explosions, avalanches in the heap and a damage bill with a combo multiplier",
       "One 128-billion-dollar box in a heap shared by everyone who starts within the same 5 hours; a carryable radio with 3D sound and 142 original songs",
-      "Forward+ on desktop with Low to Ultra graphics presets; the web demo runs on the Compatibility renderer in under 40 MB",
+      "Low to Ultra graphics presets with an OpenGL fallback for older PCs; signed automatic updates from inside the game",
     ],
-    ctaLabel: "Play demo in browser",
+    ctaLabel: "Open on itch.io",
     purchase: {
       href: "https://memode.itch.io/whats-in-the-box",
-      label: "Download full version",
+      label: "Get the full version ($3.33+)",
       store: "itch.io",
     },
+    downloadStatus:
+      "Full version · Windows · $3.33 or more: 33,333 boxes, the 128-billion-dollar box and all 142 songs.",
     tags: ["Comedy", "Physics", "Indie game"],
     images: [
       { caption: "Boxes bursting open in the heap: an apple, a gift, a cushion and an animal on the run" },
@@ -606,18 +609,18 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Trophe As Cat",
     hook: "One cat. One box. Total chaos. Professor Schrödinger has sealed a whole city in a box, and you are the cat.",
     description:
-      "A 3D chaos sandbox where you play Trophe, an immortal cat loose in Kediköy, a city inside Professor Schrödinger's cardboard box. There is no story to follow and no quest list; there is a Chaos Meter, and the Professor is watching it fill. Buildings come down piece by piece with realistic physics, glass shatters and the debris stays where it lands; people scream, run, fight back and call the police. Rob shops, steal cars, dig real holes and bury things. Police stars climb from the watchman to SWAT, soldiers, helicopters and tanks, while animal-control paws are a separate meter. Prove the Professor's hypotheses through plain chaos to unlock new cats, mutators and toys, and when the simulation glitches, the lab repairs itself. Kediköy Radyo plays hundreds of absurd Turkish songs. On itch.io there is a free Windows demo (the whole city, 13 minutes a session, up to three stars) and the full game for $6.66 or more; both get their updates inside the game.",
+      "A 3D chaos sandbox where you play Trophe, an immortal cat loose in Kediköy, a city inside Professor Schrödinger's cardboard box. There is no story to follow and no quest list; there is a Chaos Meter, and the Professor is watching it fill. Buildings come down piece by piece with realistic physics, glass shatters and the debris stays where it lands; people scream, run, fight back and call the police. Rob shops, steal cars, dig real holes and bury things. Police stars climb from the watchman to SWAT, soldiers, helicopters and tanks, while animal-control paws are a separate meter. Prove the Professor's hypotheses through plain chaos to unlock new cats, mutators and toys, and when the simulation glitches, the lab repairs itself. Kediköy Radyo plays hundreds of absurd Turkish songs. On itch.io the full game for Windows is $3.33 or more and gets its updates inside the game.",
     platform: "Windows (itch.io) · Single player",
-    status: "Live · v0.14.0 · Free demo · Full version $6.66+",
+    status: "Live · v0.14.0 · Full version $3.33+",
     role: "Independent game design · Destruction, physics & chaos systems",
     highlights: [
       "Buildings that collapse with realistic physics, ragdolls and dismemberment; police pursuit that escalates to tanks",
       "Schrödinger experiments, unlockable cats and mutators, self-repairing comic glitches and an in-game radio",
     ],
-    ctaLabel: "Download free demo",
-    purchase: { href: "https://memode.itch.io/trophe-as-cat", label: "Get the full version ($6.66+)", store: "itch.io" },
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/trophe-as-cat", label: "Get the full version ($3.33+)", store: "itch.io" },
     downloadStatus:
-      "Demo · free · Windows: the whole city, 13 minutes a session, up to three stars, up to the crack in the lid; clean radio songs only. Full version · $6.66 or more: five stars and the tank, the open box and the Professor's hand, the finale, every cat and the whole radio.",
+      "Full version · Windows · $3.33 or more: the whole city, five stars and the tank, the open box and the Professor's hand, the finale, every cat and the whole radio.",
     tags: ["Sandbox", "Destruction", "Indie game"],
     images: [
       { caption: "Chaos in Kediköy: whatever breaks stays where it lands" },
@@ -629,18 +632,18 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Merbut",
     hook: "Two heroes, ten realms, and a singular destiny leading to Aku.",
     description:
-      "Local two-player 2.5D action game where Hazrat Ali and Samurai Jack are controlled on the same keyboard or with two gamepads. Ten realms each with its own mechanic, Aku's Shadow, and a three-phase Aku boss; original album-cover-style artwork and dynamic combat music. On itch.io for Windows: a free demo with the first two realms and the full game for $6.66 or more; both update themselves from inside the game. An unofficial, independent fan game.",
+      "Local two-player 2.5D action game where Hazrat Ali and Samurai Jack are controlled on the same keyboard or with two gamepads. Ten realms each with its own mechanic, Aku's Shadow, and a three-phase Aku boss; original album-cover-style artwork and dynamic combat music. On itch.io for Windows: the full game for $3.33 or more, updating itself from inside the game. An unofficial, independent fan game.",
     platform: "Windows (itch.io) · Local two-player",
-    status: "Released · v3.3.0 · Free demo · Full version $6.66+",
+    status: "Released · v3.3.0 · Full version $3.33+",
     role: "Independent game design · Combat, progression & boss systems",
     highlights: [
       "Ten realms, ten mechanics; four difficulty tiers, 19 achievements, and save-state continuation",
       "Three-hit combo chains, Twin Strike, projectile deflection, and a time-portal finale",
     ],
-    ctaLabel: "Download free demo",
-    purchase: { href: "https://memode.itch.io/merbut", label: "Get the full version ($6.66+)", store: "itch.io" },
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/merbut", label: "Get the full version ($3.33+)", store: "itch.io" },
     downloadStatus:
-      "Demo · free · Windows: the first two realms (Aku Metropolis and Sunset Harbor), 3 min 33 s of play in total. Full version · $6.66 or more: all ten realms, the Aku's Shadow and Aku boss fights, four difficulties, 19 achievements and chapter select.",
+      "Full version · Windows · $3.33 or more: all ten realms, the Aku's Shadow and Aku boss fights, four difficulties, 19 achievements and chapter select.",
     tags: ["Action", "Co-op", "Indie game"],
     images: [
       { caption: "Main menu: hero and Aku's legion face to face" },
@@ -650,11 +653,11 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   parking: {
     platform: "Windows (itch.io) · Online 2–16 players",
-    status: "Live · v0.19 · Free demo · Full version $6.66+",
-    ctaLabel: "Download free demo",
-    purchase: { href: "https://memode.itch.io/parking", label: "Get the full version ($6.66+)", store: "itch.io" },
+    status: "Live · v0.20 · Full version $3.33+",
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/parking", label: "Get the full version ($3.33+)", store: "itch.io" },
     downloadStatus:
-      "Demo · free · Windows: 1 track, Classic and the WRECK PARTY derby, 2–4 player online/LAN rooms, solo practice and CRASH TEST. Full version · $6.66 or more: every track, 2–16 player rooms, a 5-cup career, SCRAP upgrades and all of KORNA FM.",
+      "Full version · Windows · $3.33 or more: all four venues, KING OF THE DECK, 2–16 player rooms, a 5-cup career, scrap upgrades and all 142 KORNA FM songs.",
   },
   stresst: {
     title: "sTressT",
@@ -777,13 +780,13 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "AudioRoom",
     hook: "Don't just listen to an album; walk inside its world.",
     description:
-      "A library of music experiences transforming albums and singles into walkable, playable 3D worlds. On itch.io for Windows: the Mükemmel Boşluk demo is free, and the full version with every world and a music video for every song is $6.66 or more. An independent fan project with no official affiliation to the artists.",
+      "A library of music experiences transforming albums and singles into walkable, playable 3D worlds. On itch.io for Windows: the full version with every world and a music video for every song is $3.33 or more. An independent fan project with no official affiliation to the artists.",
     platform: "Windows (itch.io) · 3D album worlds",
-    status: "Completed · Free demo · Full version $6.66+",
+    status: "Completed · Full version $3.33+",
     role: "Concept & experience design · Product/UI-UX · Creative frontend engineering",
     highlights: [
       "Four playable 3D music worlds for Hayko Cepkin, Henry the Lee, and Redd",
-      "Free demo and full version on itch.io, with signed automatic updates",
+      "Full version on itch.io, with signed automatic updates",
     ],
     ctaLabel: "Open on itch.io",
     tags: ["3D", "Audio", "WebGL"],

@@ -100,8 +100,8 @@ export const categoryTaxonomy: Record<ProjectCategory, CategoryDef> = {
         label: { tr: "PC & Windows", en: "PC & Windows" },
         shortLabel: { tr: "PC · Windows", en: "PC · Windows" },
         description: {
-          tr: "Windows indirilebilir tam sürümü ve web demosu bulunan kapsamlı masaüstü oyunları (itch.io / Godot).",
-          en: "Full desktop games for Windows (itch.io / Godot) with playable browser demos.",
+          tr: "Windows için indirilebilir, kendini güncelleyen tam sürüm masaüstü oyunları (itch.io / Godot).",
+          en: "Full desktop games for Windows (itch.io / Godot) that update themselves.",
         },
       },
       {
@@ -518,7 +518,8 @@ export type ProjectAction = {
     | "doc"
     | "download"
     | "video"
-    | "bag";
+    | "bag"
+    | "itch";
   external: boolean;
   download?: string;
   /** Satın alma bağlantısı; masaüstü uyarısında da gösterilir. */
@@ -527,6 +528,10 @@ export type ProjectAction = {
 
 function isExternal(href: string) {
   return /^https?:\/\//.test(href);
+}
+
+function isItchPage(href: string) {
+  return /^https:\/\/[^/]+\.itch\.io\//.test(href);
 }
 
 function defaultCtaLabel(project: Project, locale: "tr" | "en" = "tr") {
@@ -654,7 +659,7 @@ function getLinkActions(
       label: project.ctaLabel ?? defaultCtaLabel(project, locale),
       href: project.href,
       variant: "primary",
-      icon: isDocument ? "doc" : "arrow",
+      icon: isDocument ? "doc" : isItchPage(project.href) ? "itch" : "arrow",
       external: isExternal(project.href),
     });
 

@@ -70,6 +70,8 @@ export type Project = {
   sourceUrl?: string;
   /** Henüz yayımlanmamış mağaza sürümleri; detay panelinde "Çok yakında" olarak görünür. */
   upcomingStores?: ("App Store" | "Google Play")[];
+  /** itch.io sayfası henüz açılmadı; kartta ve detay panelinde "itch'te yakında" yazar. */
+  itchSoon?: boolean;
   /** İlk görsel kart kapağıdır. */
   images: ProjectImage[];
   /** Kartta üzerine gelince oynayan sessiz önizleme videosu. */
@@ -82,22 +84,22 @@ export type Project = {
   tone: ProjectTone;
 };
 
-/** Merbut'un itch.io sayfası: ücretsiz Windows demosu ve 6.66 $ ve üzeri tam sürüm aynı sayfada. */
+/** Merbut'un itch.io sayfası: 3.33 $ ve üzeri tam sürüm, oyunun içinden güncellenir. */
 export const MERBUT_ITCH_URL = "https://memode.itch.io/merbut";
 
-/** Trophe As Cat'in itch.io sayfası: ücretsiz Windows demosu ve 6.66 $ ve üzeri tam sürüm aynı sayfada. */
+/** Trophe As Cat'in itch.io sayfası: 3.33 $ ve üzeri tam sürüm, oyunun içinden güncellenir. */
 export const TROPHE_AS_CAT_ITCH_URL = "https://memode.itch.io/trophe-as-cat";
 
-/** parKING'in itch.io sayfası: ücretsiz tam Windows PC sürümü itch.io'dan indirilir. */
+/** parKING'in itch.io sayfası: 3.33 $ ve üzeri tam Windows PC sürümü. */
 export const PARKING_ITCH_URL = "https://memode.itch.io/parking";
 
-/** What's in the box?'ın itch.io sayfası: ücretsiz web demosu sayfada oynar, tam oyun aynı sayfadan Windows için indirilir. */
+/** What's in the box?'ın itch.io sayfası: 3.33 $ ve üzeri tam sürüm, oyunun içinden güncellenir. */
 export const WHATS_IN_THE_BOX_ITCH_URL = "https://memode.itch.io/whats-in-the-box";
 
-/** RADDY'nin itch.io sayfası: ücretsiz tam Windows x64 PC sürümü itch.io'dan indirilir. */
+/** RADDY'nin itch.io sayfası: tam Windows x64 PC sürümü, 3.33 $ ve üzeri. */
 export const RADDY_ITCH_URL = "https://memode.itch.io/raddy";
 
-/** AudioRoom'un itch.io sayfası: ücretsiz Windows demosu ve 6.66 $ ve üzeri tam sürüm aynı sayfada. */
+/** AudioRoom'un itch.io sayfası: 3.33 $ ve üzeri tam sürüm, kendini günceller. */
 export const AUDIOROOM_ITCH_URL = "https://memode.itch.io/audioroom";
 
 export const projects: Project[] = [
@@ -700,18 +702,19 @@ export const projects: Project[] = [
     title: "RADDY",
     hook: "Üç ekip, altı oyuncu, tek kâğıt harita. Navigatör yolu okur, sürücü çamurlu ön camdan bakar.",
     description:
-      "Altı oyuncuya kadar (üç iki kişilik ekip) çevrimiçi oynanan co-op ralli oyunu. Sürücü yalnızca önündeki çakıl yola odaklanırken navigatör fiziksel kâğıt haritayı açıp yakınlaştırır, virajları ve engelleri dahili 3D yakınlık sesli sohbetiyle aktarır. 120 Hz Jolt fizik motorunda 4 seçilebilir sürüş hissi (Ralli Dengeli, Kolay Kavrama, Pro Simülasyon, Klasik), göz hizası kokpit kamerası, canlı aynalar, B tuşuyla önden görünüm ve kademeli olarak motor gücünü, son hızı, freni ve direksiyonu bozan gerçekçi hasar sistemi. Kara Çam Geçidi'nden Kızıl Kanyon ve Buzul Sırtı'na 4–4.8 km uzunluğunda 6 etap; yol kenarında fırlayan tabelalar, parçalanan saman balyaları, koyun sürüleri, uçup giden harita ve 3D Servis Parkı lobisinde 13 seçilebilir takım rengi. Modem ayarı gerektirmeyen 6 haneli oda kodu (Cloudflare relay), tek kişilik mod, RADDY FM ve dahili OTA güncelleme kontrolüyle ücretsiz Windows PC oyunu. Ücretsiz demo itch.io'dan indirilir: Kara Çam Geçidi etabı, her hava ve günün her saati, tek kişilik ya da iki kişilik ekip olarak çevrimiçi.",
+      "Altı oyuncuya kadar (üç iki kişilik ekip) çevrimiçi oynanan co-op ralli oyunu. Sürücü yalnızca önündeki çakıl yola odaklanırken navigatör fiziksel kâğıt haritayı açıp yakınlaştırır, virajları ve engelleri dahili 3D yakınlık sesli sohbetiyle aktarır. 120 Hz Jolt fizik motorunda 4 seçilebilir sürüş hissi (Ralli Dengeli, Kolay Kavrama, Pro Simülasyon, Klasik), göz hizası kokpit kamerası, canlı aynalar, B tuşuyla önden görünüm ve kademeli olarak motor gücünü, son hızı, freni ve direksiyonu bozan gerçekçi hasar sistemi. Kara Çam Geçidi'nden Kızıl Kanyon ve Buzul Sırtı'na 4–4.8 km uzunluğunda 6 etap; yol kenarında fırlayan tabelalar, parçalanan saman balyaları, koyun sürüleri, uçup giden harita ve 3D Servis Parkı lobisinde 13 seçilebilir takım rengi. Modem ayarı gerektirmeyen 6 haneli oda kodu (Cloudflare relay), tek kişilik mod, RADDY FM ve dahili OTA güncelleme kontrolüyle Windows PC oyunu. itch.io'da 3.33 $ ve üzeri tam sürüm: altı etap, altı oyuncuya kadar odalar.",
     platform: "Windows PC · Çevrimiçi 1–6 oyuncu · Tek kişilik",
-    status: "Yayında · Ücretsiz demo itch.io'da · v0.5.0",
+    status: "Yayında · v0.5.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Araç fiziği, prosedürel etaplar ve çevrimiçi ağ",
     tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
       "Sürücü + navigatör iş birliği: fiziksel kâğıt harita, 3D yakınlık sesli sohbet ve sıfır ekran kalabalığı",
       "4–4.8 km uzunluğunda 6 ralli etabı, 4 sürüş hissi profili, kademeli mekanik hasar ve dinamik yol kenarı fiziği",
-      "6 haneli oda koduyla 3 ekip (13 seçilebilir takım rengi), tek kişilik mod ve itch.io'da ücretsiz Windows demosu",
+      "6 haneli oda koduyla 3 ekip (13 seçilebilir takım rengi), tek kişilik mod; itch.io'da 3.33 $+ tam sürüm, oyun içinden güncelleme",
     ],
     href: RADDY_ITCH_URL,
     ctaLabel: "itch.io'da aç",
+    purchase: { href: RADDY_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     images: [
       {
         src: "/project-previews/raddy-cockpit.jpg",
@@ -741,9 +744,9 @@ export const projects: Project[] = [
     title: "FLOOR 13 (13. Kat)",
     hook: "Kulenin tek asansörcüsü sensin. Bazı yolcular hasta, bazıları yalan söylüyor, bazıları artık insan değil. Ve 13. kat bekliyor.",
     description:
-      "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları yakından bakarak (ayrı ayrı kırpan gözler, kıpırdamayan göğüs, yüze konan sinekler, yarada kıpırdayan kurtçuklar, akına dönen gözler; uzun bakarsan gerçek yüz bir anlığına belirir), termal/nabız tarayıcısı, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son; tek oturuşta, yaklaşık 20 dakikada bitirilebilir. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir. Windows için itch.io'da: ilk iki geceyi içeren demo ücretsiz, tam sürüm 6.66 $ ve üzeri.",
+      "Dışarısı çürümüş bir dünyada, sızdırmaz kapıların ardında yaşayan on dört katlı bir kulenin tek asansör operatörü olduğun psikolojik ve biyolojik vücut korkusu oyunu. Her gece lobideki parmaklıkların ardında bekleyen yolcuları yakından bakarak (ayrı ayrı kırpan gözler, kıpırdamayan göğüs, yüze konan sinekler, yarada kıpırdayan kurtçuklar, akına dönen gözler; uzun bakarsan gerçek yüz bir anlığına belirir), termal/nabız tarayıcısı, buğulu ayna ve kendi gözlerinle incelersin; kimin kabine bineceğine, kimin geride kalacağına ve kimin hangi kata — ya da mühürlü 13. kata — gideceğine sen karar verirsin. Pirinç kabinde tuşlara basıp kolu çekersin; ağırlık ibresi sallanır, ışığı kapattığında yalnızca karanlıkta konuşan yolcular fısıldar. Biri yolda dönüşmeye başladığında kapı sürgüsünü tutar, gözlerine fener çakar ya da mührü kırıp kolu 13'e çekersin. Kabin iki katın arasında öldüğünde el fenerinle karanlık koridorda sigortayı ararsın; bir şey seni dinliyor. 12 birbirine bağlı karakter, kararların gece gece yayıldığı canlı bina hafızası ve 6 farklı son; tek oturuşta, yaklaşık 20 dakikada bitirilebilir. Tüm piksel sanat ve sesler çalışma anında üretilir; Türkçe ve İngilizce oyun içinde anında değişir. Windows için itch.io'da tam sürüm 3.33 $ ve üzeri; oyunun içinden güncellenir.",
     platform: "Windows PC · Tek oyunculu",
-    status: "Yayında · Demo ücretsiz · Tam sürüm 6.66 $+ · v1.3.0",
+    status: "Yayında · Tam sürüm 3.33 $+ · v1.3.0",
     role: "Bağımsız oyun tasarımı · Dallanmalı anlatı, prosedürel piksel sanat ve shader'lar",
     tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "WebGL 2"],
     highlights: [
@@ -785,19 +788,21 @@ export const projects: Project[] = [
     title: "What's in the box?",
     hook: "33.333 kapalı ayakkabı kutusu. Birinde 128 milyar dolar var; ötekilerde ne olduğunu açmadan bilemezsin.",
     description:
-      "Loş bir depoda geçen birinci şahıs bir komedi ve hafif korku oyunu: ortada 33.333 kapalı ayakkabı kutusundan bir yığın var (web demosunda 3.333). Kutuları elle yavaş yavaş açarsın, yumruklarsın, duvara fırlatırsın ya da bir kutudan çıkan aletle girişirsin: maket bıçağı, çekiç, kazma, balta, kürek, bomba ve üç efsanevi alet; aletler kullandıkça aşınır. İçinden salatalıktan itfaiye aracına kadar gerçek boyutlu absürt 3D nesneler, fobi korkutmaları (örümcekler, böcekler, gözler, oyuncak bebekler…; her kategori kapatılabilir), yakalanacak yaratıklar ya da hiçbir şey çıkar. Aynı 5 saat içinde başlayan herkes için aynı olan tek bir kutuda 128 milyar dolar oyun parası saklı. Gerçekçi yıkım, patlamalar ve yığında çığlar; kombo çarpanı ve rütbeleriyle işleyen bir hasar faturası; zamanla tükenen el feneri, gaz lambası ve mum. Taşınabilir radyo 3D konumsal sesle çalar ve çalma listeleri, karıştırma, tekrar ve ileri sarmayla tam bir müzik çalardır: Suno ile yapılmış 142 özgün şarkı; bazı kutulardan gramofon çıkar. Ücretsiz web demosu tarayıcıda oynanır, tam oyun itch.io'dan Windows için indirilir.",
-    platform: "Web · Windows · Tek oyunculu",
-    status: "Canlı · v0.1.0",
+      "Loş bir depoda geçen birinci şahıs bir komedi ve hafif korku oyunu: ortada 33.333 kapalı ayakkabı kutusundan bir yığın var. Kutuları elle yavaş yavaş açarsın, yumruklarsın, duvara fırlatırsın ya da bir kutudan çıkan aletle girişirsin: maket bıçağı, çekiç, kazma, balta, kürek, bomba ve üç efsanevi alet; aletler kullandıkça aşınır. İçinden salatalıktan itfaiye aracına kadar gerçek boyutlu absürt 3D nesneler, fobi korkutmaları (örümcekler, böcekler, gözler, oyuncak bebekler…; her kategori kapatılabilir), yakalanacak yaratıklar ya da hiçbir şey çıkar. Aynı 5 saat içinde başlayan herkes için aynı olan tek bir kutuda 128 milyar dolar oyun parası saklı. Gerçekçi yıkım, patlamalar ve yığında çığlar; kombo çarpanı ve rütbeleriyle işleyen bir hasar faturası; zamanla tükenen el feneri, gaz lambası ve mum. Taşınabilir radyo 3D konumsal sesle çalar ve çalma listeleri, karıştırma, tekrar ve ileri sarmayla tam bir müzik çalardır: Suno ile yapılmış 142 özgün şarkı; bazı kutulardan gramofon çıkar. Windows için itch.io'da tam sürüm 3.33 $ ve üzeri; oyunun içinden güncellenir.",
+    platform: "Windows (itch.io) · Tek oyunculu",
+    status: "Canlı · v0.2.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Fizik, yıkım ve sürpriz sistemleri",
-    tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "WebGL 2"],
+    tools: ["Godot 4.7.2", "GDScript", "Jolt Physics"],
     highlights: [
       "Elle, yumrukla, duvara fırlatarak ya da aşınan aletlerle aç; patlamalar, yığında çığlar ve kombo çarpanlı hasar faturası",
       "Aynı 5 saatte başlayan herkes için aynı yığında 128 milyar dolarlık tek kutu; 3D sesli taşınabilir radyo ve 142 özgün şarkı",
-      "Masaüstünde Forward+ ve Low'dan Ultra'ya grafik ayarları; web demosu Compatibility renderer ile 40 MB'ın altında",
+      "Low'dan Ultra'ya grafik ayarları, eski bilgisayarlar için OpenGL; oyunun içinden imzalı otomatik güncelleme",
     ],
     href: WHATS_IN_THE_BOX_ITCH_URL,
-    ctaLabel: "Demoyu web'de oyna",
-    purchase: { href: WHATS_IN_THE_BOX_ITCH_URL, label: "Tam sürümü indir", store: "itch.io" },
+    ctaLabel: "itch.io'da aç",
+    purchase: { href: WHATS_IN_THE_BOX_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
+    downloadStatus:
+      "Tam sürüm · Windows · 3.33 $ ve üzeri: 33.333 kutu, 128 milyar dolarlık kutu ve 142 şarkının hepsi.",
     images: [
       {
         src: "/project-previews/whats-in-the-box-heap.jpg",
@@ -822,9 +827,9 @@ export const projects: Project[] = [
     title: "parKING",
     hook: "Biri römorku çeker, herkes hareket eden römorka park etmeye çalışır. Gerisi kaos.",
     description:
-      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve 294 şarkılık KORNA FM. Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; Windows için itch.io'da ücretsiz demo ve 6.66 $ ve üzeri tam sürüm var; ikisi de oyunun içinden imzalı (RSA) güncellemeler alır.",
+      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve 294 şarkılık KORNA FM. Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; Windows için itch.io'da 3.33 $ ve üzeri tam sürüm, oyunun içinden imzalı (RSA) güncellemeler alır.",
     platform: "Windows (itch.io) · Çevrimiçi 2–16 oyuncu",
-    status: "Canlı · v0.19 · Demo ücretsiz · Tam sürüm 6.66 $+",
+    status: "Canlı · v0.20 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Araç fiziği, hasar ve çevrimiçi ağ",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
@@ -833,10 +838,10 @@ export const projects: Project[] = [
       "0.19 KIRIM güncellemesi: vurulduğu yerden ezilen kaporta, kopan kapı ve çamurluklar, PERT PARTİSİ derbi modu, tek kişilik HURDALIK ve ÇARPIŞMA TESTİ etkinlikleri, dünya sıralamaları, HURDA parası, yükseltmeler ve 5 kupalı kariyer",
     ],
     href: PARKING_ITCH_URL,
-    ctaLabel: "Ücretsiz demoyu indir",
-    purchase: { href: PARKING_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    ctaLabel: "itch.io'da aç",
+    purchase: { href: PARKING_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     downloadStatus:
-      "Demo · ücretsiz · Windows: 1 pist, Klasik ve PERT PARTİSİ derbi modları, 2–4 kişilik çevrimiçi/LAN odalar, tek kişilik antrenman ve ÇARPIŞMA TESTİ. Tam sürüm · 6.66 $ ve üzeri: bütün pistler, 2–16 kişilik odalar, 5 kupalı kariyer, HURDA yükseltmeleri ve KORNA FM'in tamamı.",
+      "Tam sürüm · Windows · 3.33 $ ve üzeri: dört mekânın hepsi, GÜVERTENİN KRALI, 2–16 kişilik odalar, 5 kupalı kariyer, HURDA yükseltmeleri ve KORNA FM'in 142 şarkısı.",
     images: [
       {
         src: "/project-previews/parking-race.png",
@@ -865,9 +870,9 @@ export const projects: Project[] = [
     title: "Trophe As Cat",
     hook: "Bir kedi. Bir kutu. Tam kaos. Profesör Schrödinger koca bir şehri kutuya kapattı; kedi sensin.",
     description:
-      "Profesör Schrödinger'in karton kutusunun içindeki Kediköy'de ölümsüz kedi Trophe olarak kaos çıkardığın 3D sandbox oyunu. Hikâye ya da görev listesi yok; bir Kaos Ölçeri var ve Profesör dolmasını izliyor. Binalar gerçekçi fizikle parça parça çöker, cam tuzla buz olur, moloz düştüğü yerde kalır; insanlar bağırır, kaçar, karşılık verir, polisi arar. Dükkân soyarsın, araba çalarsın, gerçek çukurlar kazıp bir şeyleri gömersin. Polis yıldızları bekçiden SWAT'a, oradan askerlere, helikopterlere ve tanklara kadar çıkar; barınak patileri ayrı bir göstergedir. Profesörün hipotezlerini kaosla kanıtlayıp yeni kediler, mutasyonlar ve oyuncaklar açarsın; simülasyon arıza verdiğinde laboratuvar kendini onarır. Oyun içi Kediköy Radyo'da yüzlerce absürt Türkçe şarkı çalar. Windows için itch.io'da ücretsiz demo (bütün şehir, oturum başına 13 dakika, 3 yıldıza kadar) ve 6.66 $ ve üzeri tam sürüm var; ikisi de güncellemeleri oyunun içinden alır.",
+      "Profesör Schrödinger'in karton kutusunun içindeki Kediköy'de ölümsüz kedi Trophe olarak kaos çıkardığın 3D sandbox oyunu. Hikâye ya da görev listesi yok; bir Kaos Ölçeri var ve Profesör dolmasını izliyor. Binalar gerçekçi fizikle parça parça çöker, cam tuzla buz olur, moloz düştüğü yerde kalır; insanlar bağırır, kaçar, karşılık verir, polisi arar. Dükkân soyarsın, araba çalarsın, gerçek çukurlar kazıp bir şeyleri gömersin. Polis yıldızları bekçiden SWAT'a, oradan askerlere, helikopterlere ve tanklara kadar çıkar; barınak patileri ayrı bir göstergedir. Profesörün hipotezlerini kaosla kanıtlayıp yeni kediler, mutasyonlar ve oyuncaklar açarsın; simülasyon arıza verdiğinde laboratuvar kendini onarır. Oyun içi Kediköy Radyo'da yüzlerce absürt Türkçe şarkı çalar. Windows için itch.io'da 3.33 $ ve üzeri tam sürüm; güncellemeleri oyunun içinden alır.",
     platform: "Windows (itch.io) · Tek oyunculu",
-    status: "Canlı · v0.14.0 · Demo ücretsiz · Tam sürüm 6.66 $+",
+    status: "Canlı · v0.14.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Yıkım, fizik ve kaos sistemleri",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Voxel Tools"],
     highlights: [
@@ -875,10 +880,10 @@ export const projects: Project[] = [
       "Schrödinger deneyleri, açılan kediler ve mutasyonlar, kendini onaran komik arızalar ve oyun içi radyo",
     ],
     href: TROPHE_AS_CAT_ITCH_URL,
-    ctaLabel: "Ücretsiz demoyu indir",
-    purchase: { href: TROPHE_AS_CAT_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    ctaLabel: "itch.io'da aç",
+    purchase: { href: TROPHE_AS_CAT_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     downloadStatus:
-      "Demo · ücretsiz · Windows: bütün şehir, oturum başına 13 dakika, 3 yıldıza kadar, kapak çatlayana kadar; yalnızca temiz radyo şarkıları. Tam sürüm · 6.66 $ ve üzeri: beş yıldız ve tank, açılan kutu ve Profesör'ün eli, final, bütün kediler ve radyonun tamamı.",
+      "Tam sürüm · Windows · 3.33 $ ve üzeri: bütün şehir, beş yıldız ve tank, açılan kutu ve Profesör'ün eli, final, bütün kediler ve radyonun tamamı.",
     images: [
       {
         src: "/project-previews/trophe-as-cat-chaos.jpg",
@@ -903,9 +908,9 @@ export const projects: Project[] = [
     title: "Merbut",
     hook: "İki kahraman, on diyar ve Aku’ya uzanan tek bir kader.",
     description:
-      "Hz. Ali ve Samuray Jack'in aynı klavyede ya da iki gamepad ile yönetildiği yerel iki oyunculu 2.5D aksiyon oyunu. Her biri kendi mekaniğine sahip on diyar, Aku'nun Gölgesi ve üç evreli Aku; albüm kapağı estetiğinde özgün tablolar ve dövüşe göre değişen özgün müzikle. Windows için itch.io'da: ilk iki diyarı içeren ücretsiz demo ve 6.66 $ ve üzeri tam sürüm; ikisi de oyunun içinden imzalı güncellemeler alır. Resmi olmayan, bağımsız bir hayran oyunudur.",
+      "Hz. Ali ve Samuray Jack'in aynı klavyede ya da iki gamepad ile yönetildiği yerel iki oyunculu 2.5D aksiyon oyunu. Her biri kendi mekaniğine sahip on diyar, Aku'nun Gölgesi ve üç evreli Aku; albüm kapağı estetiğinde özgün tablolar ve dövüşe göre değişen özgün müzikle. Windows için itch.io'da 3.33 $ ve üzeri tam sürüm; oyunun içinden imzalı güncellemeler alır. Resmi olmayan, bağımsız bir hayran oyunudur.",
     platform: "Windows (itch.io) · Yerel iki oyunculu",
-    status: "Yayında · v3.3.0 · Demo ücretsiz · Tam sürüm 6.66 $+",
+    status: "Yayında · v3.3.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Savaş, ilerleme ve boss sistemleri",
     tools: ["React", "TypeScript", "React Three Fiber", "Three.js"],
     highlights: [
@@ -913,10 +918,10 @@ export const projects: Project[] = [
       "Üçlü saldırı zinciri, Çifte Hamle ve mermi savuşturma; zaman portalıyla biten final",
     ],
     href: MERBUT_ITCH_URL,
-    ctaLabel: "Ücretsiz demoyu indir",
-    purchase: { href: MERBUT_ITCH_URL, label: "Tam sürümü al (6.66 $+)", store: "itch.io" },
+    ctaLabel: "itch.io'da aç",
+    purchase: { href: MERBUT_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     downloadStatus:
-      "Demo · ücretsiz · Windows: ilk iki diyar (Aku Metropolü ve Günbatımı Limanı), toplam 3 dk 33 sn oynama süresi. Tam sürüm · 6.66 $ ve üzeri: on diyarın tamamı, Aku'nun Gölgesi ve Aku boss dövüşleri, dört zorluk, 19 başarım ve bölüm seçimi.",
+      "Tam sürüm · Windows · 3.33 $ ve üzeri: on diyarın tamamı, Aku'nun Gölgesi ve Aku boss dövüşleri, dört zorluk, 19 başarım ve bölüm seçimi.",
     images: [
       {
         src: "/project-previews/merbut-menu.png",
@@ -1165,14 +1170,14 @@ export const projects: Project[] = [
     title: "AudioRoom",
     hook: "Bir albümü yalnızca dinleme; onun dünyasının içinde dolaş.",
     description:
-      "Albüm ve single'ları gezilebilir, oynanabilir 3B dünyalara dönüştüren müzik deneyimleri kütüphanesi. Windows için itch.io'da: Mükemmel Boşluk demosu ücretsiz, bütün evrenleri ve her şarkının klibini içeren tam sürüm 6.66 $ ve üzeri. Sanatçılarla resmi bir bağı olmayan bağımsız bir hayran çalışmasıdır.",
+      "Albüm ve single'ları gezilebilir, oynanabilir 3B dünyalara dönüştüren müzik deneyimleri kütüphanesi. Windows için itch.io'da: bütün evrenleri ve her şarkının klibini içeren tam sürüm 3.33 $ ve üzeri. Sanatçılarla resmi bir bağı olmayan bağımsız bir hayran çalışmasıdır.",
     platform: "Windows (itch.io) · 3B albüm evrenleri",
-    status: "Tamamlandı · Demo ücretsiz · Tam sürüm 6.66 $+",
+    status: "Tamamlandı · Tam sürüm 3.33 $+",
     role: "Konsept ve deneyim tasarımı · Ürün/UI-UX · Yaratıcı frontend geliştirme",
     tools: ["TypeScript", "Three.js/WebGL", "Electron"],
     highlights: [
       "Hayko Cepkin, Henry the Lee ve Redd için dört oynanabilir müzik dünyası",
-      "Ücretsiz demo ve tam sürüm itch.io'da; imzalı otomatik güncelleme",
+      "Tam sürüm itch.io'da; imzalı otomatik güncelleme",
     ],
     href: AUDIOROOM_ITCH_URL,
     ctaLabel: "itch.io'da aç",

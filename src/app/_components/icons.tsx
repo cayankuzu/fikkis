@@ -91,6 +91,17 @@ export function IconItch(props: IconProps) {
   );
 }
 
+/** DraftLab: taslak kâğıdı ve kalem. */
+export function IconDraftLab(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <path d="M13 4H6.5A1.5 1.5 0 0 0 5 5.5v13A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V12" />
+      <path d="M8.5 15.5h4" />
+      <path d="m17.5 3.5 2.5 2.5-7 7-3.25.75.75-3.25z" />
+    </Stroke>
+  );
+}
+
 export function IconMail(props: IconProps) {
   return (
     <Stroke {...props}>
