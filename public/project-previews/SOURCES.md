@@ -9,9 +9,10 @@
 - `merbut-menu.png`, `merbut-titlecard.png`, `merbut-combat.png`: live captures of v3.1.0 at
   `merbut.vercel.app` (main menu duel, the Aku Metropolü album title card, and the first fight
   with Jack's shield up), taken on 2026-09-26 with real keyboard input from a fresh save.
-  `merbut-menu.png` was re-captured on 2026-10-12 from v3.2.0, the web demo build (DEMO badge,
-  "TAM SÜRÜM · itch.io" entry, EN button); the title card, the first fight and the gameplay clip
-  were re-checked against v3.2.0 and are unchanged
+  `merbut-menu.png` was re-captured on 2026-12-16 from the full version v3.3.1 (the files inside the
+  released Windows build's app.asar, served locally, 1600 x 960, fresh save, Turkish menu: no DEMO
+  badge, Samurai Jack against Vhalgor in the menu duel); the title card, the first fight and the
+  gameplay clip were re-checked against v3.2.0 and are unchanged
 - `stresst-1.jpg` to `stresst-4.jpg`: the owner's own in-game screenshots of his game sTressT (Godot 4.7.2,
   itch.io page `memode.itch.io/haluk`), 1600 x 900 JPG, 2026-12-15 (a bat in the office, people
   fleeing, a broken monitor, a shattered glass partition). The card keeps the id `stresst`, so old `#proje-stresst`
