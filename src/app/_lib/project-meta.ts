@@ -100,8 +100,8 @@ export const categoryTaxonomy: Record<ProjectCategory, CategoryDef> = {
         label: { tr: "PC & Windows", en: "PC & Windows" },
         shortLabel: { tr: "PC · Windows", en: "PC · Windows" },
         description: {
-          tr: "Windows indirilebilir tam sürümü ve web demosu bulunan kapsamlı masaüstü oyunları (itch.io / Godot).",
-          en: "Full desktop games for Windows (itch.io / Godot) with playable browser demos.",
+          tr: "Windows için indirilebilir, kendini güncelleyen tam sürüm masaüstü oyunları (itch.io / Godot).",
+          en: "Full desktop games for Windows (itch.io / Godot) that update themselves.",
         },
       },
       {

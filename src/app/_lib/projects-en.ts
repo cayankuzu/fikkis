@@ -11,19 +11,19 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Pichsel",
     hook: "Turn your own cat or dog photo into a realistic 32-bit pixel art companion that lives right on your Windows & macOS desktop.",
     description:
-      "A lightweight, zero-API, zero-signup 32-bit pixel desktop pet for Windows & macOS, engineered for minimal CPU/RAM usage (dpr=1 transparent overlay + adaptive 30/10 FPS). How to use: pick the starter Cat (Mochi) or Dog (Milo) and drop them onto your desktop; hover for 5 live stat bars, click for the floating pixel toy dock, place bowls & toys anywhere (right-click or × to remove), press Ctrl+Shift+P for Ghost Mode. In the full version, open the Create tab to turn your own pet photo into a 96-frame 4-pack HD Atlas via Gemini/ChatGPT. On itch.io: a web demo you play in the browser and the full version for Windows and macOS for $6.66 or more; both get signed updates from inside the app.",
+      "A lightweight, zero-API, zero-signup 32-bit pixel desktop pet for Windows & macOS, engineered for minimal CPU/RAM usage (dpr=1 transparent overlay + adaptive 30/10 FPS). How to use: pick the starter Cat (Mochi) or Dog (Milo) and drop them onto your desktop; hover for 5 live stat bars, click for the floating pixel toy dock, place bowls & toys anywhere (right-click or × to remove), press Ctrl+Shift+P for Ghost Mode. In the full version, open the Create tab to turn your own pet photo into a 96-frame 4-pack HD Atlas via Gemini/ChatGPT. On itch.io: a free web version you play in the browser and the full version for Windows and macOS for $3.33 or more; the full version gets signed updates from inside the app.",
     platform: "Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Live · v1.3.0 · Web demo · Full version $6.66+",
+    status: "Live · v1.3.0 · Free web version · Full version $3.33+",
     role: "Concept · Electron transparent overlay & OTA · 2D sprite slicer · Behavior/physics engine · UI/UX",
     highlights: [
-      "On itch.io: a web demo in the browser (Mochi and Milo) and the full version for $6.66 or more (including creating your own pet); Windows installer and portable, universal macOS .dmg, signed automatic updates",
+      "On itch.io: a free web version in the browser (Mochi and Milo) and the full version for $3.33 or more (including creating your own pet); Windows installer and portable, universal macOS .dmg, signed automatic updates",
       "Living interconnected gameplay: True 2D roaming, 5 interconnected stat bars, realistic digestion/poop & hydration/pee cycles, 18 real pet & toy SFX, Ghost Mode (Ctrl+Shift+P), and Vacation Mode",
       "Full version · create your own pet (3 steps · 96-frame HD Atlas): + New Character → copy HD prompt → generate with your pet photo in Gemini/ChatGPT → drop sheet; 3-pass white-halo defringer, Pack 1–4 tabs, and .pichsel.json export/import",
       "Viral sharing: One-click 9:16 Instagram Story PNG card generator and dynamic Open Graph rich preview links for WhatsApp & Instagram DM",
     ],
     ctaLabel: "Get it on itch.io",
     downloadStatus:
-      "Web demo · on the itch.io page, in your browser: the starter cat Mochi and dog Milo (live stats, feeding, toys and bowls, Market, accessories, themes, daily rewards). Full version · $6.66 or more · Windows and macOS: life on your real desktop, Ghost Mode, updates, and also turns a photo of your own pet into a 96-frame HD pixel pet, unlimited characters, .pichsel.json import / export and custom AI animations in the Market.",
+      "Free web version · on the itch.io page, in your browser: the starter cat Mochi and dog Milo (live stats, feeding, toys and bowls, Market, accessories, themes, daily rewards). Full version · $3.33 or more · Windows and macOS: life on your real desktop, Ghost Mode, updates, and also turns a photo of your own pet into a 96-frame HD pixel pet, unlimited characters, .pichsel.json import / export and custom AI animations in the Market.",
     tags: ["Desktop App", "32-Bit Pixel Art", "Electron + OTA", "Interactive Pet"],
     images: [
       {
@@ -40,9 +40,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Pixcast",
     hook: "A tiny pixel island living your real, live weather inside its own glass dome in the corner of your desktop, while its little explorer crafts and digs a whole underground world across your screen on his own.",
     description:
-      "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him; you only step in with one click when he asks for help. On itch.io the web demo plays in the browser; the Windows and macOS full version is $6.66 or more and gets signed updates from inside the app.",
-    platform: "Web demo · Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Live · v1.2.0 · Web demo · Full version $6.66+",
+      "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him; you only step in with one click when he asks for help. On itch.io the free web version plays in the browser; the Windows and macOS full version is $3.33 or more and gets signed updates from inside the app.",
+    platform: "Web · Windows · macOS (itch.io) · Electron, React 19, TypeScript",
+    status: "Live · v1.2.0 · Free web version · Full version $3.33+",
     role: "Concept · Electron transparent overlay & OTA · Pixel rendering engine · Autonomous character AI & procedural world · UI/UX",
     highlights: [
       "Live weather dome: your location's real weather lives in the island's own sky; rain fills the pond, snow covers the ground, lamps light up at night, and nothing spills outside the dome",
@@ -52,7 +52,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     ],
     ctaLabel: "Open on itch.io",
     downloadStatus:
-      "Web demo · in the browser on itch.io: the live-weather island, the hour-by-hour 7-day forecast and the Studio with the sun, cloud and rain scenarios. Full version · $6.66 or more · Windows and macOS: the dome living on your desktop, the explorer and his underground world, every tool up to meteorite, 24 achievements and all 25 weather scenarios including snow and storms.",
+      "Free web version · in the browser on itch.io: the live-weather island, the hour-by-hour 7-day forecast and the Studio with the sun, cloud and rain scenarios. Full version · $3.33 or more · Windows and macOS: the dome living on your desktop, the explorer and his underground world, every tool up to meteorite, 24 achievements and all 25 weather scenarios including snow and storms.",
     tags: ["Desktop App", "Live Weather", "Electron + OTA", "Autonomous Pixel Game"],
     images: [
       {
@@ -539,17 +539,17 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "RADDY",
     hook: "Three crews, six players, one paper map. The navigator reads the road; the driver sees it through a muddy windscreen.",
     description:
-      "An online co-op rally game for up to six players across three two-seat crews. The driver sees only the gravel road ahead while the navigator holds the physical paper map, zooms into pace notes, and calls every crest, dip and hairpin over built-in 3D proximity voice chat. Features a 120 Hz Jolt suspension model with 4 selectable driving feel presets (Rally Balanced, Easy Grip, Pro Sim, Classic), eye-level cockpit camera with live mirrors, hold-B front view, and progressive mechanical damage that weakens engine power, top speed, brakes and steering until 100% destruction. Race across six 4–4.8 km Turkish stages from pine forests to red canyons and snowy passes with dynamic roadside physics, stray sheep flocks, 13 selectable team colours in the 3D Service Park lobby, 6-character online room codes via Cloudflare relay, Solo mode with AI co-driver, RADDY FM, and built-in OTA update checks. Two pages on itch.io: the free demo (Black Pine Pass in every weather and time of day, solo or online as a crew of two) and the full game at $6.66 or more (all six stages, rooms of up to six players).",
+      "An online co-op rally game for up to six players across three two-seat crews. The driver sees only the gravel road ahead while the navigator holds the physical paper map, zooms into pace notes, and calls every crest, dip and hairpin over built-in 3D proximity voice chat. Features a 120 Hz Jolt suspension model with 4 selectable driving feel presets (Rally Balanced, Easy Grip, Pro Sim, Classic), eye-level cockpit camera with live mirrors, hold-B front view, and progressive mechanical damage that weakens engine power, top speed, brakes and steering until 100% destruction. Race across six 4–4.8 km Turkish stages from pine forests to red canyons and snowy passes with dynamic roadside physics, stray sheep flocks, 13 selectable team colours in the 3D Service Park lobby, 6-character online room codes via Cloudflare relay, Solo mode with AI co-driver, RADDY FM, and built-in OTA update checks. On itch.io: the full game at $3.33 or more (all six stages, rooms of up to six players).",
     platform: "Windows PC · Online 1–6 players · Single player",
-    status: "Out now · v0.5.0 · Free demo · Full version $6.66+",
+    status: "Out now · v0.5.0 · Full version $3.33+",
     role: "Independent game design · Vehicle physics, procedural stages & networking",
     highlights: [
       "Driver + navigator co-op with a physical paper map, 3D proximity voice chat and zero screen clutter",
       "Six 4–4.8 km rally stages, 4 driving feel presets, progressive mechanical damage and dynamic roadside physics",
-      "6-character online room codes for up to 3 crews (13 team colours), Solo mode; a free demo and the $6.66+ full version on itch.io",
+      "6-character online room codes for up to 3 crews (13 team colours), Solo mode; the $3.33+ full version on itch.io with in-game updates",
     ],
-    ctaLabel: "Download free demo",
-    purchase: { href: "https://memode.itch.io/raddy", label: "Get the full version ($6.66+)", store: "itch.io" },
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/raddy", label: "Get the full version ($3.33+)", store: "itch.io" },
     tags: ["Racing", "Co-op", "Physics"],
     images: [
       { caption: "Eye-level cockpit, live rearview mirror and Kara Çam Geçidi start" },
@@ -562,9 +562,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "FLOOR 13",
     hook: "You are the tower's last elevator operator. Some passengers are sick, some are lying, some are no longer human. And Floor 13 is waiting.",
     description:
-      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars by looking closer (eyes that blink out of step, a chest that never rises, flies settling on a face, maggots working in a wound, eyes rolling back to the whites; hold the look and the true face shows, once), a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game. On itch.io for Windows: the demo with the first two nights is free, and the full game is $6.66 or more.",
+      "A psychological and biological body-horror game in which you are the only elevator operator of a fourteen-floor tower sealed off from a rotting world. Every night you inspect the passengers waiting behind the lobby bars by looking closer (eyes that blink out of step, a chest that never rises, flies settling on a face, maggots working in a wound, eyes rolling back to the whites; hold the look and the true face shows, once), a thermal/pulse scanner, a fogged mirror and your own eyes, then decide who rides, who is left behind, and which floor each of them goes to — or the sealed Floor 13. In the brass cabin you press the buttons and pull the lever while the weight needle sways; kill the lights and the passengers who only speak in the dark start to whisper. When someone turns mid-ride you hold the door bolt, flash its eyes or break the seal and haul the lever to 13. When the cabin dies between floors you search a dark corridor for the fuse by flashlight while something listens. 12 interlinked characters, a living building memory that spreads your choices night after night, and 6 endings, finishable in one ~20-minute sitting. All pixel art and audio are generated at runtime; Turkish and English switch live in-game. On itch.io for Windows: the full game is $3.33 or more and updates itself.",
     platform: "Windows PC · Single player",
-    status: "Released · Free demo · Full version $6.66+ · v1.3.2",
+    status: "Released · Full version $3.33+ · v1.3.2",
     role: "Independent game design · Branching narrative, procedural pixel art & shaders",
     highlights: [
       "5 nights, 12 interlinked passengers and a building that remembers: infected floors spread, the ones you left behind come back, 6 endings",
@@ -585,23 +585,23 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "What's in the box?",
     hook: "33,333 closed shoe boxes. One holds 128 billion dollars; you won't know what is in the others until you open them.",
     description:
-      "A first-person comedy with a touch of horror, set in one dim warehouse around a heap of 33,333 closed shoe boxes. Open them slowly by hand, punch them, throw them at the wall, or go at them with a tool found in a box: box cutter, hammer, pickaxe, axe, shovel, bomb and three legendary tools; tools wear out as you use them. Out come absurd real-size 3D objects, from a cucumber to a fire truck, phobia scares (spiders, insects, eyes, dolls…; every category can be turned off), creatures to catch, or nothing at all. One box, the same for everyone who starts within the same 5 hours, holds 128 billion dollars in play money. Realistic destruction, explosions and avalanches in the heap; a damage bill with a combo multiplier and ranks; a flashlight, lantern and candle that burn down. The carryable radio plays with 3D positional sound and is a full music player with playlists, shuffle, repeat and seek: 142 original songs made with Suno, and some boxes hold a gramophone. On itch.io for Windows: a free 333-box demo and the full version from $6.66; both update themselves from inside the game.",
+      "A first-person comedy with a touch of horror, set in one dim warehouse around a heap of 33,333 closed shoe boxes. Open them slowly by hand, punch them, throw them at the wall, or go at them with a tool found in a box: box cutter, hammer, pickaxe, axe, shovel, bomb and three legendary tools; tools wear out as you use them. Out come absurd real-size 3D objects, from a cucumber to a fire truck, phobia scares (spiders, insects, eyes, dolls…; every category can be turned off), creatures to catch, or nothing at all. One box, the same for everyone who starts within the same 5 hours, holds 128 billion dollars in play money. Realistic destruction, explosions and avalanches in the heap; a damage bill with a combo multiplier and ranks; a flashlight, lantern and candle that burn down. The carryable radio plays with 3D positional sound and is a full music player with playlists, shuffle, repeat and seek: 142 original songs made with Suno, and some boxes hold a gramophone. On itch.io for Windows: the full version from $3.33, updating itself from inside the game.",
     platform: "Windows (itch.io) · Single player",
-    status: "Live · v0.2.1 · Free demo · Full version $6.66+",
+    status: "Live · v0.2.1 · Full version $3.33+",
     role: "Independent game design · Physics, destruction & surprise systems",
     highlights: [
       "Open by hand, by fist, by throwing at the wall or with tools that wear out; explosions, avalanches in the heap and a damage bill with a combo multiplier",
       "One 128-billion-dollar box in a heap shared by everyone who starts within the same 5 hours; a carryable radio with 3D sound and 142 original songs",
       "Low to Ultra graphics presets with an OpenGL fallback for older PCs; signed automatic updates from inside the game",
     ],
-    ctaLabel: "Download free demo",
+    ctaLabel: "Open on itch.io",
     purchase: {
       href: "https://memode.itch.io/whats-in-the-box",
-      label: "Get the full version ($6.66+)",
+      label: "Get the full version ($3.33+)",
       store: "itch.io",
     },
     downloadStatus:
-      "Demo · free · Windows: 333 boxes; 57 of the 173 finds, 4 of the 9 tools, 3 of the 12 kinds of scare (spiders, dolls, the dark), a radio with 2 songs. Full version · $6.66 or more: 33,333 boxes, every find, tool and scare, the 128-billion-dollar box and all 142 songs.",
+      "Full version · Windows · $3.33 or more: 33,333 boxes, every find, tool and scare, the 128-billion-dollar box and all 142 songs.",
     tags: ["Comedy", "Physics", "Indie game"],
     images: [
       { caption: "Boxes bursting open in the heap: an apple, a gift, a cushion and an animal on the run" },
@@ -613,18 +613,18 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Trophe As Cat",
     hook: "One cat. One box. Total chaos. Professor Schrödinger has sealed a whole city in a box, and you are the cat.",
     description:
-      "A 3D chaos sandbox where you play Trophe, an immortal cat loose in Kediköy, a city inside Professor Schrödinger's cardboard box. There is no story to follow and no quest list; there is a Chaos Meter, and the Professor is watching it fill. Buildings come down piece by piece with realistic physics, glass shatters and the debris stays where it lands; people scream, run, fight back and call the police. Rob shops, steal cars, dig real holes and bury things. Police stars climb from the watchman to SWAT, soldiers, helicopters and tanks, while animal-control paws are a separate meter. Prove the Professor's hypotheses through plain chaos to unlock new cats, mutators and toys, and when the simulation glitches, the lab repairs itself. Kediköy Radyo plays hundreds of absurd Turkish songs. On itch.io there is a free Windows demo (the whole city, 13 minutes a session, up to three stars) and the full game for $6.66 or more; both get their updates inside the game.",
+      "A 3D chaos sandbox where you play Trophe, an immortal cat loose in Kediköy, a city inside Professor Schrödinger's cardboard box. There is no story to follow and no quest list; there is a Chaos Meter, and the Professor is watching it fill. Buildings come down piece by piece with realistic physics, glass shatters and the debris stays where it lands; people scream, run, fight back and call the police. Rob shops, steal cars, dig real holes and bury things. Police stars climb from the watchman to SWAT, soldiers, helicopters and tanks, while animal-control paws are a separate meter. Prove the Professor's hypotheses through plain chaos to unlock new cats, mutators and toys, and when the simulation glitches, the lab repairs itself. Kediköy Radyo plays hundreds of absurd Turkish songs. On itch.io the full game for Windows is $3.33 or more and gets its updates inside the game.",
     platform: "Windows (itch.io) · Single player",
-    status: "Live · v0.14.0 · Free demo · Full version $6.66+",
+    status: "Live · v0.14.0 · Full version $3.33+",
     role: "Independent game design · Destruction, physics & chaos systems",
     highlights: [
       "Buildings that collapse with realistic physics, ragdolls and dismemberment; police pursuit that escalates to tanks",
       "Schrödinger experiments, unlockable cats and mutators, self-repairing comic glitches and an in-game radio",
     ],
-    ctaLabel: "Download free demo",
-    purchase: { href: "https://memode.itch.io/trophe-as-cat", label: "Get the full version ($6.66+)", store: "itch.io" },
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/trophe-as-cat", label: "Get the full version ($3.33+)", store: "itch.io" },
     downloadStatus:
-      "Demo · free · Windows: the whole city, 13 minutes a session, up to three stars, up to the crack in the lid; clean radio songs only. Full version · $6.66 or more: five stars and the tank, the open box and the Professor's hand, the finale, every cat and the whole radio.",
+      "Full version · Windows · $3.33 or more: the whole city, five stars and the tank, the open box and the Professor's hand, the finale, every cat and the whole radio.",
     tags: ["Sandbox", "Destruction", "Indie game"],
     images: [
       { caption: "Chaos in Kediköy: whatever breaks stays where it lands" },
@@ -636,18 +636,18 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Merbut",
     hook: "Two heroes, ten realms, and a singular destiny leading to Aku.",
     description:
-      "Local two-player 2.5D action game where Hazrat Ali and Samurai Jack are controlled on the same keyboard or with two gamepads. Ten realms each with its own mechanic, Aku's Shadow, and a three-phase Aku boss; original album-cover-style artwork and dynamic combat music. On itch.io for Windows: a free demo with the first two realms and the full game for $6.66 or more; both update themselves from inside the game. An unofficial, independent fan game.",
+      "Local two-player 2.5D action game where Hazrat Ali and Samurai Jack are controlled on the same keyboard or with two gamepads. Ten realms each with its own mechanic, Aku's Shadow, and a three-phase Aku boss; original album-cover-style artwork and dynamic combat music. On itch.io for Windows: the full game for $3.33 or more, updating itself from inside the game. An unofficial, independent fan game.",
     platform: "Windows (itch.io) · Local two-player",
-    status: "Released · v3.3.0 · Free demo · Full version $6.66+",
+    status: "Released · v3.3.0 · Full version $3.33+",
     role: "Independent game design · Combat, progression & boss systems",
     highlights: [
       "Ten realms, ten mechanics; four difficulty tiers, 19 achievements, and save-state continuation",
       "Three-hit combo chains, Twin Strike, projectile deflection, and a time-portal finale",
     ],
-    ctaLabel: "Download free demo",
-    purchase: { href: "https://memode.itch.io/merbut", label: "Get the full version ($6.66+)", store: "itch.io" },
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/merbut", label: "Get the full version ($3.33+)", store: "itch.io" },
     downloadStatus:
-      "Demo · free · Windows: the first two realms (Aku Metropolis and Sunset Harbor), 6 minutes of play each time you start it. Full version · $6.66 or more: all ten realms, the Aku's Shadow and Aku boss fights, four difficulties, 19 achievements and chapter select.",
+      "Full version · Windows · $3.33 or more: all ten realms, the Aku's Shadow and Aku boss fights, four difficulties, 19 achievements and chapter select.",
     tags: ["Action", "Co-op", "Indie game"],
     images: [
       { caption: "Main menu: hero and Aku's legion face to face" },
@@ -657,11 +657,11 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   parking: {
     platform: "Windows (itch.io) · Online 2–16 players",
-    status: "Live · v0.20 · Free demo · Full version $6.66+",
-    ctaLabel: "Download free demo",
-    purchase: { href: "https://memode.itch.io/parking", label: "Get the full version ($6.66+)", store: "itch.io" },
+    status: "Live · v0.20 · Full version $3.33+",
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/parking", label: "Get the full version ($3.33+)", store: "itch.io" },
     downloadStatus:
-      "Demo · free · Windows: the OVALanche track, PARK OR WRECK and LAST MAN RUSTING, 2–4 player online/LAN rooms, practice and the Long Jump crash test, clean songs. Full version · $6.66 or more: all four venues, KING OF THE DECK, 2–16 player rooms, a 5-cup career, scrap upgrades and all 142 KORNA FM songs. Demo and full players meet in the same rooms.",
+      "Full version · Windows · $3.33 or more: all four venues, KING OF THE DECK, 2–16 player rooms, a 5-cup career, scrap upgrades and all 142 KORNA FM songs.",
   },
   stresst: {
     title: "sTressT",
@@ -784,13 +784,13 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "AudioRoom",
     hook: "Don't just listen to an album; walk inside its world.",
     description:
-      "A library of music experiences transforming albums and singles into walkable, playable 3D worlds. On itch.io for Windows: the Mükemmel Boşluk demo is free, and the full version with every world and a music video for every song is $6.66 or more. An independent fan project with no official affiliation to the artists.",
+      "A library of music experiences transforming albums and singles into walkable, playable 3D worlds. On itch.io for Windows: the full version with every world and a music video for every song is $3.33 or more. An independent fan project with no official affiliation to the artists.",
     platform: "Windows (itch.io) · 3D album worlds",
-    status: "Completed · Free demo · Full version $6.66+",
+    status: "Completed · Full version $3.33+",
     role: "Concept & experience design · Product/UI-UX · Creative frontend engineering",
     highlights: [
       "Four playable 3D music worlds for Hayko Cepkin, Henry the Lee, and Redd",
-      "Free demo and full version on itch.io, with signed automatic updates",
+      "Full version on itch.io, with signed automatic updates",
     ],
     ctaLabel: "Open on itch.io",
     tags: ["3D", "Audio", "WebGL"],
