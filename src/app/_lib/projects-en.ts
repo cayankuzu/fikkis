@@ -587,7 +587,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A first-person comedy with a touch of horror, set in one dim warehouse around a heap of 33,333 closed shoe boxes. Open them slowly by hand, punch them, throw them at the wall, or go at them with a tool found in a box: box cutter, hammer, pickaxe, axe, shovel, bomb and three legendary tools; tools wear out as you use them. Out come absurd real-size 3D objects, from a cucumber to a fire truck, phobia scares (spiders, insects, eyes, dolls…; every category can be turned off), creatures to catch, or nothing at all. One box, the same for everyone who starts within the same 5 hours, holds 128 billion dollars in play money. Realistic destruction, explosions and avalanches in the heap; a damage bill with a combo multiplier and ranks; a flashlight, lantern and candle that burn down. The carryable radio plays with 3D positional sound and is a full music player with playlists, shuffle, repeat and seek: 142 original songs made with Suno, and some boxes hold a gramophone. On itch.io for Windows: the full version from $3.33, updating itself from inside the game.",
     platform: "Windows (itch.io) · Single player",
-    status: "Live · v0.2.1 · Full version $3.33+",
+    status: "Live · v0.2.2 · Full version $3.33+",
     role: "Independent game design · Physics, destruction & surprise systems",
     highlights: [
       "Open by hand, by fist, by throwing at the wall or with tools that wear out; explosions, avalanches in the heap and a damage bill with a combo multiplier",
