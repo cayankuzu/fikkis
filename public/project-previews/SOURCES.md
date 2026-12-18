@@ -1,9 +1,9 @@
 # Project preview sources
 
-- `raddy-cockpit.jpg`, `raddy-menu.jpg`, `raddy-start.jpg`, `raddy-canyon.jpg`, `raddy-stages-mosaic.jpg`, `raddy-banner.png`:
-  in-game 1280×720 captures of RADDY v0.2.0 (Godot 4.7.2, `memode.itch.io/raddy`), taken on 2026-12-04
-  (eye-level cockpit & live mirror at Kara Çam Geçidi start, 3D Service Park main menu with live 2D stage preview,
-  golden-hour Black Pine start gantry, Red Canyon sunset gravel, 2×2 stage showcase mosaic, and editorial banner)
+- `raddy-traffic.jpg`, `raddy-map.jpg`, `raddy-gravel.jpg`, `raddy-canyon-road.jpg`: in-game 1920×1080 captures of RADDY v0.7.0
+  (Godot 4.7.2, `memode.itch.io/raddy`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-18 (Pine Road at golden hour
+  among traffic, the navigator's paper map and road book, a gravel slide with traffic, Canyon Road at sunset)
+- `raddy-stages-mosaic.jpg`, `raddy-banner.png`: RADDY v0.2.0 captures of 2026-12-04 (2×2 stage mosaic, editorial banner)
 - `trai.png`: live capture from `trai-theta.vercel.app`
 - `mrap.png`: local verified demo capture from `mrap.vercel.app`
 - `merbut-menu.png`, `merbut-titlecard.png`, `merbut-combat.png`: live captures of v3.1.0 at
