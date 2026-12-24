@@ -109,6 +109,9 @@ export const RADDY_ITCH_URL = "https://memode.itch.io/raddy";
 /** FUTBOX'un itch.io sayfası: tam Windows PC sürümü, 3.33 $ ve üzeri. */
 export const FUTBOX_ITCH_URL = "https://memode.itch.io/futbox";
 
+/** Wheatever'ın itch.io sayfası: tam Windows PC sürümü, 3.33 $ ve üzeri. */
+export const WHEATEVER_ITCH_URL = "https://memode.itch.io/wheatever";
+
 /** AudioRoom'un itch.io sayfası: 3.33 $ ve üzeri tam sürüm, kendini günceller. */
 export const AUDIOROOM_ITCH_URL = "https://memode.itch.io/audioroom";
 
@@ -904,6 +907,48 @@ export const projects: Project[] = [
       },
     ],
     tone: "ink",
+  },
+  {
+    id: "wheatever",
+    featured: true,
+    category: "game",
+    tags: ["Co-op", "Soygun", "Komedi"],
+    desktopOnly: true,
+    title: "Wheatever",
+    hook: "Kâğıt üzerinde dolu bir buğday ambarı. Siz kazarsınız, çukuru strafor kapatır, bekçi \"Hayırdır hemşerim?\" der.",
+    description:
+      "Bir ile üç kişi arasında oynanan, kısa ve sade bir co-op soygun komedisi. Tek iş var: ambardaki buğdayı kendi deponuza taşımak. Boş çuvalları ve straforu kamyona yükler, kısa ve tümsekli bir yoldan ambara gider, kürekle kazar, bekçi görmesin diye çukuru straforla kapatırsınız. Dolu çuvalları kamyona taşır, yolda kasadan düşeni geri koyar, döner, tek tek indirir ve yeniden gidersiniz. Para, dükkân ya da gece sayacı yok; gündüz ve gece kendi akar, soygun her saatte yapılır. Bekçi yakalarsa kelepçeler, arkadaşın gelip çözer; herkes aynı anda kelepçelenirse oyun son teslimattan sürer. Ambar boşalınca skandal gazeteye düşer: kim kaç çuval taşımış, kim kaç kez yakalanmış. Oda koduyla çevrimiçi ve sesli sohbetle ya da tek başına oynanır; bir iş yaklaşık yarım saat ile bir saat sürer. Türkçe ve İngilizce. Oyundaki kişi, kurum ve olaylar hayal ürünüdür. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri. Geliştirmesi Aralık 2026'da sona erdi; 0.4.0 son sürüm.",
+    platform: "Windows PC · Çevrimiçi 1–3 oyuncu · Tek kişilik",
+    status: "Geliştirme sona erdi · v0.4.0 · Tam sürüm 3.33 $+",
+    role: "Bağımsız oyun tasarımı · Fizikli taşıma, bekçi yapay zekâsı ve çevrimiçi ağ",
+    tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "Blender", "Cloudflare Workers", "WebRTC"],
+    highlights: [
+      "Tek döngü, öğretmeye gerek yok: yükle, git, kaz, straforla kapat, dön, indir",
+      "Fizikli çuvallar ve kamyon: arkadaşların kasada gider, düşen her şey yerden alınıp geri konur",
+      "Açık çukuru arayan, gece fenerle gezen, yığına tırmanan bekçiler; kelepçeyi arkadaşın çözer, sonunda herkesin karnesi gazetede",
+    ],
+    href: WHEATEVER_ITCH_URL,
+    ctaLabel: "itch.io'da aç",
+    purchase: { href: WHEATEVER_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
+    images: [
+      {
+        src: "/project-previews/wheatever-caught.jpg",
+        caption: "Üçü birden kazarken bekçi geliyor: \"Hayırdır hemşerim?\"",
+      },
+      {
+        src: "/project-previews/wheatever-truck.jpg",
+        caption: "Akşamüstü ambara varış: kasada iki arkadaş, boş çuvallar ve strafor",
+      },
+      {
+        src: "/project-previews/wheatever-cuffs.jpg",
+        caption: "Biri kelepçeleniyor, biri yardıma koşuyor, biri çuvalı kaçırıyor",
+      },
+      {
+        src: "/project-previews/wheatever-paper.jpg",
+        caption: "Ambar boşalınca: Bereket Postası'nın özel baskısı ve ekibin karnesi",
+      },
+    ],
+    tone: "amber",
   },
   {
     id: "parking",

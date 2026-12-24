@@ -701,6 +701,29 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       { caption: "Combat in Aku Metropolis and Jack's shield" },
     ],
   },
+  wheatever: {
+    title: "Wheatever",
+    hook: "A wheat depot that is full on paper. You dig, foam fills the hole, and the guard asks what you think you are doing.",
+    description:
+      "A short, simple co-op heist comedy for one to three players. There is one job: move the wheat in the depot to your own. Load empty sacks and foam onto the truck, take a short, bumpy road to the depot, dig with a shovel and plug the hole with foam before a guard sees it. Carry the full sacks to the truck, put back whatever falls off on the way, drive home, unload them one by one and go again. No money, no shop, no night counter: day and night run on their own and you can rob the place at any hour. A guard who catches you puts you in cuffs and a friend gets you out; if everybody is cuffed at once, the game goes on from the last delivery. When the depot is empty the scandal makes the paper: who carried how many sacks and who got caught how often. Play online with a room code and voice chat, or alone; one job takes roughly half an hour to an hour. In Turkish and English. The people, institutions and events in the game are fictional. On itch.io for Windows: the full game at $3.33 or more. Development ended in December 2026; version 0.4.0 is the last one.",
+    platform: "Windows PC · Online 1–3 players · Single player",
+    status: "Development ended · v0.4.0 · Full version $3.33+",
+    role: "Independent game design · Physical carrying, guard AI & networking",
+    highlights: [
+      "One loop with nothing to explain: load, drive, dig, plug it with foam, drive back, unload",
+      "Physical sacks and a physical truck: friends ride in the bed, and anything that falls off can be picked up and loaded again",
+      "Guards who search around open holes, carry torches at night and climb the heaps; a friend opens your cuffs, and the paper prints everyone's score",
+    ],
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/wheatever", label: "Get the full version ($3.33+)", store: "itch.io" },
+    tags: ["Co-op", "Heist", "Comedy"],
+    images: [
+      { caption: "All three are digging when the guard turns up: \"Hayırdır hemşerim?\" (\"Can I help you?\")" },
+      { caption: "Late afternoon at the depot: two friends in the bed with the empty sacks and the foam" },
+      { caption: "One gets cuffed, one runs to help, one gets away with a sack" },
+      { caption: "The depot is empty: the special edition of the local paper and the crew's scores" },
+    ],
+  },
   parking: {
     hook: "One player tows the trailer, everyone else tries to park on it while it moves. The rest is chaos.",
     description:
