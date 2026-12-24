@@ -954,22 +954,22 @@ export const projects: Project[] = [
     category: "game",
     desktopOnly: true,
     title: "Trophe As Cat",
-    hook: "Bir kedi. Bir kutu. Tam kaos. Profesör Schrödinger koca bir şehri kutuya kapattı; kedi sensin.",
+    hook: "Bir kedi. Bir şehir. Tam kaos. Her şeyin kırıldığı koca bir şehirde ölmeyen kedi sensin.",
     description:
-      "Profesör Schrödinger'in karton kutusunun içindeki Kediköy'de ölümsüz kedi Trophe olarak kaos çıkardığın 3D sandbox oyunu. Hikâye ya da görev listesi yok; bir Kaos Ölçeri var ve Profesör dolmasını izliyor. Binalar gerçekçi fizikle parça parça çöker, cam tuzla buz olur, moloz düştüğü yerde kalır; insanlar bağırır, kaçar, karşılık verir, polisi arar. Dükkân soyarsın, araba çalarsın, gerçek çukurlar kazıp bir şeyleri gömersin. Polis yıldızları bekçiden SWAT'a, oradan askerlere, helikopterlere ve tanklara kadar çıkar; barınak patileri ayrı bir göstergedir. Profesörün hipotezlerini kaosla kanıtlayıp yeni kediler, mutasyonlar ve oyuncaklar açarsın; simülasyon arıza verdiğinde laboratuvar kendini onarır. Oyun içi Kediköy Radyo'da yüzlerce absürt Türkçe şarkı çalar. Windows için itch.io'da 3.33 $ ve üzeri tam sürüm; geliştirmesi Aralık 2026'da sona erdi.",
+      "Ölümsüz kedi Trophe olarak koca bir şehirde kaos çıkardığın 3D sandbox oyunu. Yaklaşık 4 x 5 km'lik kurgusal Mırmara'da, eski liman semti Kediköy'de başlarsın. Binalar gerçekçi fizikle parça parça çöker, cam tuzla buz olur, moloz düştüğü yerde kalır; insanlar bağırır, kaçar, karşılık verir, polisi arar. Dükkân soyarsın, araba çalarsın, gerçek çukurlar kazıp bir şeyleri gömersin. İsteğe bağlı 8 iş ve 3 soygun var; Kaos Ölçeri dolunca 90 saniyelik Son Direniş başlar. Kediköy Radyo'da 142 özgün Türkçe şarkı çalar. Windows için itch.io'da 3.33 $ ve üzeri; geliştirmesi Aralık 2026'da sona erdi.",
     platform: "Windows (itch.io) · Tek oyunculu",
-    status: "Geliştirme sona erdi · v0.14.0 · Tam sürüm 3.33 $+",
+    status: "Geliştirme sona erdi · v0.16.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Yıkım, fizik ve kaos sistemleri",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Voxel Tools"],
     highlights: [
       "Gerçekçi fizikle çöken binalar, ragdoll ve parçalanma; tanka kadar tırmanan polis takibi",
-      "Schrödinger deneyleri, açılan kediler ve mutasyonlar, kendini onaran komik arızalar ve oyun içi radyo",
+      "İsteğe bağlı işler ve soygunlar, notlu Son Direniş finali, açılan kediler ve taşınabilen radyolar",
     ],
     href: TROPHE_AS_CAT_ITCH_URL,
     ctaLabel: "itch.io'da aç",
     purchase: { href: TROPHE_AS_CAT_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     downloadStatus:
-      "Tam sürüm · Windows · 3.33 $ ve üzeri: bütün şehir, beş yıldız ve tank, açılan kutu ve Profesör'ün eli, final, bütün kediler ve radyonun tamamı.",
+      "Tam sürüm · Windows · 3.33 $ ve üzeri: bütün şehir, beş yıldız ve tank, işler ve soygunlar, Son Direniş, bütün kediler ve radyonun tamamı.",
     images: [
       {
         src: "/project-previews/trophe-as-cat-chaos.jpg",
@@ -977,7 +977,7 @@ export const projects: Project[] = [
       },
       {
         src: "/project-previews/trophe-as-cat-schrodinger.jpg",
-        caption: "Profesör Schrödinger'in deneyi: Deney 47",
+        caption: "Önceki sürümden bir sahne: Deney 47",
       },
       {
         src: "/project-previews/trophe-as-cat-destruction.jpg",
