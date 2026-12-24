@@ -823,21 +823,21 @@ export const projects: Project[] = [
     title: "parKING",
     hook: "Biri römorku çeker, herkes hareket eden römorka park etmeye çalışır. Gerisi kaos.",
     description:
-      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; bot ya da otopilot yok, her araç bir oyuncu. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve garajda ve her pistte duran bir teypten çalan, yaklaştıkça sesi açılan 294 şarkılık KORNA FM; her gün herkes aynı etkinliği aynı arabayla oynar ve o günün ayrı bir dünya sıralaması vardır (Günün Meydan Okuması). Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; Windows için itch.io'da 3.33 $ ve üzeri tam sürüm, oyunun içinden imzalı (RSA) güncellemeler alır.",
+      "Amerikan short-track gösterilerindeki gerçek \"King of the Hill Trailer Race\"tan doğan çevrimiçi bir park derbisi. Her raundu bir oyuncu çekicinin direksiyonunda geçirir, geri kalanlar rampadan çıkıp hareket eden römorkun güvertesinde 3 saniye kalmaya çalışır; ilk park eden raundu bitirmez, herkes 1., 2., 3. olmak için yarışır, süre bitince de uzatmada (-0:01, -0:02…) devam edilir; tek başına oynarken ya da odada boş yer varken bilgisayar rakipler kovalar, çarpar ve park eder. Gerçek 3B araç modelleri, her tekerin ayrı döndüğü lastik fiziği (patinaj, kilitlenme, drift; kapatılabilen ABS, çekiş ve denge kontrolü), hızı ve sürüşü doğrudan etkileyen gerçekçi hasar sistemi (ezilen kaporta, güç kaybeden motor, aksayan süspansiyon, kopan tekerler), canlı iç ve yan dikiz aynalı kokpit, yakınlığa duyarlı sesli sohbet ve garajda ve her pistte duran bir teypten çalan, yaklaştıkça sesi açılan 142 şarkılık KORNA FM; her gün herkes aynı etkinliği aynı arabayla oynar ve o günün ayrı bir dünya sıralaması vardır (Günün Meydan Okuması). Altı haneli oda koduyla 2–16 oyuncu çevrimiçi buluşur; Windows için itch.io'da 3.33 $ ve üzeri tam sürüm, oyunun içinden imzalı (RSA) güncellemeler alır.",
     platform: "Windows (itch.io) · Çevrimiçi 2–16 oyuncu",
-    status: "Canlı · v0.20.14 · Tam sürüm 3.33 $+",
+    status: "Canlı · v0.23 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Araç fiziği, hasar ve çevrimiçi ağ",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Cloudflare Workers"],
     highlights: [
-      "Her tekerin ayrı döndüğü lastik fiziği, sürüşü etkileyen gerçekçi hasar sistemi, canlı aynalı kokpit ve fotoğraf gökyüzü, Blender'da modellenen tribünler ve ışık kuleleriyle 4 mekân (OVALanche, Figure H8, RUST IN PEACE, BOWLDOZER)",
+      "Her tekerin ayrı döndüğü lastik fiziği, sürüşü etkileyen gerçekçi hasar sistemi, canlı aynalı kokpit ve fotoğraf gökyüzü, Blender'da modellenen tribünler ve ışık kuleleriyle 7 mekân (OVALanche, Figure H8, RUST IN PEACE, DOCK AND ROLL limanı, karlı SNOW WAY OUT, ROCK BOTTOM ocağı, BOWLDOZER)",
       "Modem ayarı gerektirmeyen 2–16 oyunculu çevrimiçi odalar, konuşanın arabasından gelen ve 16 kişide bile hafif kalan sesli sohbet, imzalı otomatik yamalar",
-      "Vurulduğu yerden ezilen kaporta ve kopan parçalar, PERT PARTİSİ derbi modu, HURDALIK ve ÇARPIŞMA TESTİ etkinlikleri, 5 kupalı kariyer, dünya sıralamaları ve her gün yenilenen Günün Meydan Okuması; bütün arabalar baştan açık",
+      "Vurulduğu yerden ezilen kaporta ve kopan parçalar, PERT PARTİSİ derbi modu, HURDALIK ve ÇARPIŞMA TESTİ etkinlikleri, bilgisayar rakipler, her birinde patronu olan 6 kupalı kariyer, dünya sıralamaları ve her gün yenilenen Günün Meydan Okuması; bütün arabalar baştan açık",
     ],
     href: PARKING_ITCH_URL,
     ctaLabel: "itch.io'da aç",
     purchase: { href: PARKING_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     downloadStatus:
-      "Tam sürüm · Windows · 3.33 $ ve üzeri: dört mekânın hepsi, GÜVERTENİN KRALI, 2–16 kişilik odalar, 5 kupalı kariyer, Günün Meydan Okuması, bütün arabalar ve KORNA FM'in 142 şarkısı.",
+      "Tam sürüm · Windows · 3.33 $ ve üzeri: yedi mekânın hepsi, üç mod, bilgisayar rakipler, 2–16 kişilik odalar, 6 kupalı kariyer, Günün Meydan Okuması, bütün arabalar ve KORNA FM'in 142 şarkısı.",
     images: [
       {
         src: "/project-previews/parking-race.png",
@@ -853,7 +853,7 @@ export const projects: Project[] = [
       },
       {
         src: "/project-previews/parking-radio.png",
-        caption: "3B Garaj, 11 araç ve 294 şarkılık KORNA FM",
+        caption: "3B Garaj, 11 araç ve 142 şarkılık KORNA FM",
       },
     ],
     tone: "orange",

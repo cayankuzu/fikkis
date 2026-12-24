@@ -658,25 +658,25 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   parking: {
     hook: "One player tows the trailer, everyone else tries to park on it while it moves. The rest is chaos.",
     description:
-      "An online parking derby born from the real \"King of the Hill Trailer Race\" at American short tracks. Each round one player drives the hauler while the rest climb the ramp and try to stay on the moving trailer's deck for 3 seconds; the first park doesn't end the round, everyone races for 1st, 2nd and 3rd, and when time runs out the race goes into overtime (-0:01, -0:02…). No bots, no autopilot: every car is a person. Real 3D car models, tyre physics on every wheel (wheelspin, lock-ups, drifts; switchable ABS, traction and stability control), damage that changes how the car drives (crumpled bodywork, a weakening engine, failing suspension, wheels that come off), a cockpit with live mirrors, proximity voice chat that comes from the talker's car, and KORNA FM with 294 songs, playing from a boombox in the garage and on every track that gets louder as you get close. Every day everyone plays the same event in the same car on its own world board (Today's Challenge). 2–16 players meet online with a six-character room code; the full version on itch.io for Windows ($3.33 or more) gets signed (RSA) updates inside the game.",
+      "An online parking derby born from the real \"King of the Hill Trailer Race\" at American short tracks. Each round one player drives the hauler while the rest climb the ramp and try to stay on the moving trailer's deck for 3 seconds; the first park doesn't end the round, everyone races for 1st, 2nd and 3rd, and when time runs out the race goes into overtime (-0:01, -0:02…). Alone, or when a room has empty places, computer rivals chase, ram and park. Real 3D car models, tyre physics on every wheel (wheelspin, lock-ups, drifts; switchable ABS, traction and stability control), damage that changes how the car drives (crumpled bodywork, a weakening engine, failing suspension, wheels that come off), a cockpit with live mirrors, proximity voice chat that comes from the talker's car, and KORNA FM with 142 songs, playing from a boombox in the garage and on every track that gets louder as you get close. Every day everyone plays the same event in the same car on its own world board (Today's Challenge). 2–16 players meet online with a six-character room code; the full version on itch.io for Windows ($3.33 or more) gets signed (RSA) updates inside the game.",
     role: "Independent game design · Vehicle physics, damage and online networking",
     highlights: [
-      "Tyre physics on every wheel, damage that changes the driving, a cockpit with live mirrors, photographed skies, and Blender-made grandstands and light towers at 4 venues (OVALanche, Figure H8, RUST IN PEACE, BOWLDOZER)",
+      "Tyre physics on every wheel, damage that changes the driving, a cockpit with live mirrors, photographed skies, and Blender-made grandstands and light towers at 7 venues (OVALanche, Figure H8, RUST IN PEACE, DOCK AND ROLL harbour, snowy SNOW WAY OUT, ROCK BOTTOM quarry, BOWLDOZER)",
       "2–16 player online rooms with no port forwarding, voice chat that comes from the talker's car and stays light even with 16 players, signed automatic patches",
-      "Bodywork that crumples where it is hit and parts that tear off, the LAST MAN RUSTING derby mode, SCRAPPY HOUR and CRASH COURSE events, a 5-cup career, world leaderboards and a fresh Today's Challenge every day; every car is open from the start",
+      "Bodywork that crumples where it is hit and parts that tear off, the LAST MAN RUSTING derby mode, SCRAPPY HOUR and CRASH COURSE events, computer rivals, a 6-cup career with a boss in every cup, world leaderboards and a fresh Today's Challenge every day; every car is open from the start",
     ],
     platform: "Windows (itch.io) · Online 2–16 players",
-    status: "Live · v0.20.14 · Full version $3.33+",
+    status: "Live · v0.23 · Full version $3.33+",
     images: [
       { caption: "OVALanche Speedway: the moving ramp trailer and the derby track" },
       { caption: "Figure H8 Fairgrounds: a sunset dirt track and cross-traffic chaos" },
       { caption: "The driver's cockpit with live rear-view and side mirrors" },
-      { caption: "The 3D garage, 11 cars and KORNA FM's 294 songs" },
+      { caption: "The 3D garage, 11 cars and KORNA FM's 142 songs" },
     ],
     ctaLabel: "Open on itch.io",
     purchase: { href: "https://memode.itch.io/parking", label: "Get the full version ($3.33+)", store: "itch.io" },
     downloadStatus:
-      "Full version · Windows · $3.33 or more: all four venues, KING OF THE DECK, 2–16 player rooms, a 5-cup career, Today's Challenge, every car and all 142 KORNA FM songs.",
+      "Full version · Windows · $3.33 or more: all seven venues, three modes, computer rivals, 2–16 player rooms, a 6-cup career, Today's Challenge, every car and all 142 KORNA FM songs.",
   },
   stresst: {
     title: "sTressT",
