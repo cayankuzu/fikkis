@@ -2,9 +2,9 @@
 
 - `mort-road-home.jpg`, `mort-butcher.jpg`, `mort-table.jpg`, `mort-counter.jpg`: in-game captures of MORT v0.13.0 (Godot 4.7.2,
   `memode.itch.io/mort`, the itch.io page's screenshots) at 1280 px, taken on 2026-12-24
-- `raddy-traffic.jpg`, `raddy-map.jpg`, `raddy-gravel.jpg`, `raddy-canyon-road.jpg`: in-game 1920×1080 captures of RADDY v0.7.0
-  (Godot 4.7.2, `memode.itch.io/raddy`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-18 (Pine Road at golden hour
-  among traffic, the navigator's paper map and road book, a gravel slide with traffic, Canyon Road at sunset)
+- `raddy-pine-rain.jpg`, `raddy-eagle-nest.jpg`, `raddy-canyon-road.jpg`: in-game captures of RADDY v0.9.0 (Godot 4.7.2,
+  `memode.itch.io/raddy`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-24
+- `raddy-map.jpg`: the navigator's paper map and road book, RADDY v0.7.0, 2026-12-18
 - `raddy-stages-mosaic.jpg`, `raddy-banner.png`: RADDY v0.2.0 captures of 2026-12-04 (2×2 stage mosaic, editorial banner)
 - `trai.png`: live capture from `trai-theta.vercel.app`
 - `mrap.png`: local verified demo capture from `mrap.vercel.app`
