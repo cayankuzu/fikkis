@@ -21,10 +21,9 @@
   itch.io page `memode.itch.io/haluk`), 1600 x 900 JPG, 2026-12-15 (a bat in the office, people
   fleeing, a broken monitor, a shattered glass partition). The card keeps the id `stresst`, so old `#proje-stresst`
   links still open it
-- `whats-in-the-box-heap.jpg`, `whats-in-the-box-blast.jpg`, `whats-in-the-box-pickaxe.jpg`: in-game captures of
-  the owner's game What's in the box? (Godot 4.7.2, `memode.itch.io/whats-in-the-box`) taken by its test bot on
-  2026-12-01 and 2026-12-02 (`reports/shots/run16`, `run17`, `run22`), converted from 1280 x 720 PNG to 1280 x 720 JPG
-  on 2026-12-02 (boxes bursting open in the heap, the heap caving in after a blast, a pickaxe found in a box)
+- `whats-in-the-box-teacup.jpg`, `whats-in-the-box-bomb.jpg`, `whats-in-the-box-black-hole.jpg`: in-game captures of
+  the owner's game What's in the box? v0.4.0 (Godot 4.7.2, `memode.itch.io/whats-in-the-box`) taken by its test bot on
+  2026-12-24, 1280 px wide JPG (a giant teacup out of a box, a bomb between a tractor and an ambulance, the black hole)
 - `strolly-tekerrur.jpg`, `strolly-ote.jpg`, `strolly-paralel.jpg`, `strolly-durum.jpg`,
   `strolly-yasamak.jpg`, `strolly-tekayak.jpg`, `strolly-takinti.jpg`, `strolly-stories.jpg`:
   in-browser captures of STROLLY 2.0 beta (`strolly-seven.vercel.app`, same build run locally),

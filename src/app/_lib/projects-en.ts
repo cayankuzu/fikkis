@@ -631,13 +631,13 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "What's in the box?",
     hook: "33,333 closed shoe boxes. One holds 128 billion dollars; you won't know what is in the others until you open them.",
     description:
-      "A first-person comedy with a touch of horror, set in one dim warehouse around a heap of 33,333 closed shoe boxes. Open them slowly by hand, punch them, throw them at the wall, or go at them with a tool found in a box: box cutter, hammer, pickaxe, axe, shovel, bomb and three legendary tools; tools wear out as you use them. Out come absurd real-size 3D objects, from a cucumber to a fire truck, phobia scares (spiders, insects, eyes, dolls…; every category can be turned off), creatures to catch, or nothing at all. One box, the same for everyone who starts within the same 5 hours, holds 128 billion dollars in play money. Realistic destruction, explosions and avalanches in the heap; a damage bill with a combo multiplier and ranks; a flashlight, lantern and candle that burn down. The carryable radio plays with 3D positional sound and is a full music player with playlists, shuffle, repeat and seek: 142 original songs made with Suno, and some boxes hold a gramophone. On itch.io for Windows: the full version from $3.33, updating itself from inside the game.",
+      "A short, one-button first-person comedy with a touch of horror. A dim warehouse holds a heap of 33,333 closed shoe boxes, and all you do is hit it. You start with a fist; the more boxes you open, the bigger your power grows by itself: a hammer, an axe, a golden slipper, bombs, a tornado made of boxes and finally a black hole. Boxes fly by the hundred and the heap runs like sand into every hole you make. Out come absurd 3D things from a single slipper to an elephant, animals, giants that burst out of the heap and now and then a short scare (each of the 12 phobia types can be turned off). One of the boxes, a different one every run, holds 128 billion dollars in play money; finding it stops the clock, and your best time is kept. The radio on the desk plays the studio's own 142 songs, made with Suno. On itch.io for Windows: the full version from $3.33. Development ended in December 2026; version 0.4.0 is the last one.",
     platform: "Windows (itch.io) · Single player",
-    status: "Live · v0.3.0 · Full version $3.33+",
+    status: "Development ended · v0.4.0 · Full version $3.33+",
     role: "Independent game design · Physics, destruction & surprise systems",
     highlights: [
-      "Open by hand, by fist, by throwing at the wall or with tools that wear out; explosions, avalanches in the heap and a damage bill with a combo multiplier",
-      "One 128-billion-dollar box in a heap shared by everyone who starts within the same 5 hours; a carryable radio with 3D sound and 142 original songs",
+      "One button, one goal: seven powers that arrive by themselves, from a fist to a black hole; nothing to explain",
+      "Hundreds of boxes in flight at once and a heap of 33,333 that flows like sand; a radio with 3D sound and 142 original songs",
       "Low to Ultra graphics presets with an OpenGL fallback for older PCs; signed automatic updates from inside the game",
     ],
     ctaLabel: "Open on itch.io",
@@ -647,12 +647,12 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       store: "itch.io",
     },
     downloadStatus:
-      "Full version · Windows · $3.33 or more: 33,333 boxes, every find, tool and scare, the 128-billion-dollar box and all 142 songs.",
+      "Full version · Windows · $3.33 or more: 33,333 boxes, seven powers, every find and scare, the 128-billion-dollar box and all 142 songs.",
     tags: ["Comedy", "Physics", "Indie game"],
     images: [
-      { caption: "Boxes bursting open in the heap: an apple, a gift, a cushion and an animal on the run" },
-      { caption: "The heap caving in after a blast: a TV, a boombox and flying boxes" },
-      { caption: "A pickaxe out of a box: toppled boxes and a running damage bill" },
+      { caption: "Out of the boxes in the first few punches: a giant teacup" },
+      { caption: "Bombs have arrived: a tractor, an ambulance and an astronaut around the blast" },
+      { caption: "The last power, a black hole: boxes, a taxi and everything else get pulled in" },
     ],
   },
   "trophe-as-cat": {
