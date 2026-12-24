@@ -703,15 +703,15 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   stresst: {
     title: "sTressT",
-    hook: "Take an office, a supermarket and a hotel apart, sort the pieces for recycling, buy better tools.",
+    hook: "You have 3 minutes: wreck an office, a supermarket and a hotel with real physics, and beat your record.",
     description:
-      "A first-person stress-relief destruction game. You walk into a real place (an office, a supermarket, a hotel) and take it apart: smash, cut, throw, blow up. Things come apart for real: fracture physics, dents, dust, glass and splinters. The adults inside panic, flee and hide; in the later rooms security fights back. Everything you break is worth something: you sort the pieces into recycling bins by material, and that is where the money comes from. Destruction and combos earn points that open the next rooms; the tools you buy wear out with use and recharge by themselves. Adults only; blood setting Full / Low / Off. In development.",
+      "A first-person stress-relief destruction game. You have three minutes, a bat and a place full of things (an office, a supermarket, a hotel): smash, throw, blow up. Things come apart for real: fracture physics, dents, dust, glass and splinters. The adults inside panic, flee and hide; in the later rooms security fights back. The combo grows while you keep breaking; your points open new rooms, and every room gives a new tool. Adults only; blood setting Full / Low / Off. Development ended in December 2026.",
     platform: "Windows (itch.io) · Keyboard and mouse",
-    status: "In development · 3.0",
+    status: "Development ended · 2026",
     role: "Independent game design · Jolt physics & fracture systems · Godot 4.7.2 Forward+ programming",
     highlights: [
-      "Three areas (Office, Supermarket, Hotel); each area's rooms open with the points you earn by breaking",
-      "Break → points → new room; sort → money → new tool: a short loop that pays off within a minute",
+      "Three places (Office, Supermarket, Hotel), eighteen rooms; rooms open with the points you earn by breaking",
+      "A three-minute shift, one score, one record: no quests, no shop, just open it and break things",
       "Real fracture: pre-computed breaking, dents, dust, glass and splinters, on Jolt physics",
     ],
     ctaLabel: "itch.io page",
@@ -719,7 +719,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     images: [
       { caption: "A baseball bat in the office: desk, lamp and monitor in the air" },
       { caption: "People panic and run; the screen turns red" },
-      { caption: "A broken monitor and a scattered desk: every piece is worth something" },
+      { caption: "A broken monitor and a scattered desk: everything you break is points" },
       { caption: "A glass partition shattered" },
     ],
   },
