@@ -984,13 +984,14 @@ export const projects: Project[] = [
     id: "stresst",
     featured: true,
     category: "game",
+    tags: ["Yıkım", "Birinci Şahıs", "Fizik"],
     desktopOnly: true,
     title: "sTressT",
     hook: "3 dakikan var: ofisi, marketi ve oteli gerçek fizikle dağıt, rekorunu kır.",
     description:
-      "Birinci şahıs stres atma ve yıkım oyunu. Üç dakikan, bir sopan ve eşya dolu bir yerin var (ofis, süpermarket, otel): kır, fırlat, patlat. Eşyalar gerçekten parçalanır: kırılma fiziği, ezikler, toz, cam ve kıymıklar. İçerideki yetişkinler panikler, kaçar, saklanır; ileriki odalarda güvenlik karşılık verir. Art arda kırdıkça kombo büyür; puanların yeni odaları açar, her oda yeni bir alet verir. Yetişkinlere yöneliktir; kan ayarı Tam / Az / Kapalı. Geliştirmesi Aralık 2026'da sona erdi.",
+      "Birinci şahıs stres atma ve yıkım oyunu. Üç dakikan, bir sopan ve eşya dolu bir yerin var (ofis, süpermarket, otel): kır, fırlat, patlat. Eşyalar gerçekten parçalanır: kırılma fiziği, ezikler, toz, cam ve kıymıklar. İçerideki yetişkinler panikler, kaçar, saklanır; ileriki odalarda güvenlik karşılık verir. Art arda kırdıkça kombo büyür; puanların yeni odaları açar, her oda yeni bir alet verir. Yetişkinlere yöneliktir; kan ayarı Tam / Az / Kapalı. NVIDIA ya da AMD ekran kartı gerekir; Intel ekran kartında denenmedi. Windows için itch.io'da 3.33 $ ve üzeri; geliştirmesi Aralık 2026'da sona erdi, 3.0.0 son sürüm.",
     platform: "Windows (itch.io) · Klavye ve fare",
-    status: "Geliştirme sona erdi · 2026",
+    status: "Geliştirme sona erdi · v3.0.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Jolt fizik & kırılma sistemleri · Godot 4.7.2 Forward+ programlama",
     tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "Forward+"],
     highlights: [
@@ -999,7 +1000,8 @@ export const projects: Project[] = [
       "Gerçek kırılma: önceden hesaplanmış parçalanma, ezikler, toz, cam ve kıymık; Jolt fiziğiyle",
     ],
     href: "https://memode.itch.io/haluk",
-    ctaLabel: "itch.io sayfası",
+    ctaLabel: "itch.io'da aç",
+    purchase: { href: "https://memode.itch.io/haluk", label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     images: [
       { src: "/project-previews/stresst-1.jpg", caption: "Ofiste beyzbol sopası: masa, lamba ve monitör havada" },
       { src: "/project-previews/stresst-2.jpg", caption: "İnsanlar panikleyip kaçar; ekran kırmızıya döner" },

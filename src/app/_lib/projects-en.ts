@@ -705,16 +705,17 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "sTressT",
     hook: "You have 3 minutes: wreck an office, a supermarket and a hotel with real physics, and beat your record.",
     description:
-      "A first-person stress-relief destruction game. You have three minutes, a bat and a place full of things (an office, a supermarket, a hotel): smash, throw, blow up. Things come apart for real: fracture physics, dents, dust, glass and splinters. The adults inside panic, flee and hide; in the later rooms security fights back. The combo grows while you keep breaking; your points open new rooms, and every room gives a new tool. Adults only; blood setting Full / Low / Off. Development ended in December 2026.",
+      "A first-person stress-relief destruction game. You have three minutes, a bat and a place full of things (an office, a supermarket, a hotel): smash, throw, blow up. Things come apart for real: fracture physics, dents, dust, glass and splinters. The adults inside panic, flee and hide; in the later rooms security fights back. The combo grows while you keep breaking; your points open new rooms, and every room gives a new tool. Adults only; blood setting Full / Low / Off. It needs an NVIDIA or AMD graphics card; it was not tested on Intel graphics. For Windows on itch.io, $3.33 or more; development ended in December 2026, and 3.0.0 is the last version.",
     platform: "Windows (itch.io) · Keyboard and mouse",
-    status: "Development ended · 2026",
+    status: "Development ended · v3.0.0 · Full version $3.33+",
     role: "Independent game design · Jolt physics & fracture systems · Godot 4.7.2 Forward+ programming",
     highlights: [
       "Three places (Office, Supermarket, Hotel), eighteen rooms; rooms open with the points you earn by breaking",
       "A three-minute shift, one score, one record: no quests, no shop, just open it and break things",
       "Real fracture: pre-computed breaking, dents, dust, glass and splinters, on Jolt physics",
     ],
-    ctaLabel: "itch.io page",
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/haluk", label: "Get the full version ($3.33+)", store: "itch.io" },
     tags: ["Destruction", "First-person", "Physics"],
     images: [
       { caption: "A baseball bat in the office: desk, lamp and monitor in the air" },
