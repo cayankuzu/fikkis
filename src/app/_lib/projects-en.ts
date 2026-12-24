@@ -585,9 +585,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "FUTBOX",
     hook: "Football where you can punch: drop your rival, fill the fire bar, score with a flaming shot.",
     description:
-      "First-person football, but everyone wears boxing gloves. 3v3, 90 seconds, no fouls. Every punch that lands fills the fire bar, and when it is full your next shot burns. Three punches in a row send a rival flying. On a draw the keepers leave and the first goal ends the match; every win makes the next rivals stronger. Press PLAY and you are on the pitch: nothing to unlock, nothing to study. To play with friends, create a room and send the 6-letter code: up to 8 players, bots fill the empty places, voice chat included. Six pitches, and a radio by the pitch with 290+ absurd Turkish songs that changes the song when you punch it. Keyboard and mouse or gamepad, in English and Turkish. On itch.io for Windows: the full game at $3.33 or more.",
+      "First-person football, but everyone wears boxing gloves. 3v3, 90 seconds, no fouls. Every punch that lands fills the fire bar, and when it is full your next shot burns. Three punches in a row send a rival flying. On a draw the keepers leave and the first goal ends the match; every win makes the next rivals stronger. Press PLAY and you are on the pitch: nothing to unlock, nothing to study. To play with friends, create a room and send the 6-letter code: up to 8 players, bots fill the empty places, voice chat included. Six pitches, and a radio by the pitch with 290+ absurd Turkish songs that changes the song when you punch it. Keyboard and mouse or gamepad, in English and Turkish. On itch.io for Windows: the full game at $3.33 or more. Development ended in December 2026; version 0.17.0 is the last one.",
     platform: "Windows PC · Single player and online (up to 8 players)",
-    status: "Out now · v0.17.0 · Full version $3.33+",
+    status: "Development ended · v0.17.0 · Full version $3.33+",
     role: "Independent game design · First-person football and boxing, bot AI, online rooms",
     highlights: [
       "One loop: punch, fire bar, flaming shot, goal; a match lasts 90 seconds",

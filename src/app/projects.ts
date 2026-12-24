@@ -788,9 +788,9 @@ export const projects: Project[] = [
     title: "FUTBOX",
     hook: "Yumruk atılabilen futbol: rakibi devir, alev barını doldur, alevli şutla golü at.",
     description:
-      "Birinci şahıs futbol, ama herkesin elinde boks eldiveni var. 3v3, 90 saniye, faul yok. İsabet eden her yumruk alev barını doldurur; bar dolunca sıradaki şutun alev alır. Üst üste üç yumruk rakibi uçurur. Beraberlikte kaleciler çıkar ve ilk gol maçı bitirir; her galibiyette rakipler güçlenir. OYNA'ya basınca doğrudan sahadasın: açılacak kilit, ezberlenecek kural yok. Arkadaşlarla oynamak için oda kurup 6 harfli kodu göndermek yeter; 8 kişiye kadar, boş yerleri botlar doldurur, sesli sohbet içindedir. Altı saha ve saha kenarında yumruklayınca şarkı değiştiren, 290'dan fazla absürt Türkçe şarkılı bir radyo. Klavye ve fare ya da oyun kolu, Türkçe ve İngilizce. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri.",
+      "Birinci şahıs futbol, ama herkesin elinde boks eldiveni var. 3v3, 90 saniye, faul yok. İsabet eden her yumruk alev barını doldurur; bar dolunca sıradaki şutun alev alır. Üst üste üç yumruk rakibi uçurur. Beraberlikte kaleciler çıkar ve ilk gol maçı bitirir; her galibiyette rakipler güçlenir. OYNA'ya basınca doğrudan sahadasın: açılacak kilit, ezberlenecek kural yok. Arkadaşlarla oynamak için oda kurup 6 harfli kodu göndermek yeter; 8 kişiye kadar, boş yerleri botlar doldurur, sesli sohbet içindedir. Altı saha ve saha kenarında yumruklayınca şarkı değiştiren, 290'dan fazla absürt Türkçe şarkılı bir radyo. Klavye ve fare ya da oyun kolu, Türkçe ve İngilizce. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri. Geliştirmesi Aralık 2026'da sona erdi; 0.17.0 son sürüm.",
     platform: "Windows PC · Tek oyunculu ve çevrimiçi (8 kişiye kadar)",
-    status: "Yayında · v0.17.0 · Tam sürüm 3.33 $+",
+    status: "Geliştirme sona erdi · v0.17.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Birinci şahıs futbol ve boks, bot yapay zekâsı, çevrimiçi odalar",
     tools: ["Godot 4.7.2", "GDScript", "WebRTC", "Cloudflare Workers", "Blender"],
     highlights: [
