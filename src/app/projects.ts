@@ -911,9 +911,9 @@ export const projects: Project[] = [
     title: "Trophe As Cat",
     hook: "Bir kedi. Bir kutu. Tam kaos. Profesör Schrödinger koca bir şehri kutuya kapattı; kedi sensin.",
     description:
-      "Profesör Schrödinger'in karton kutusunun içindeki Kediköy'de ölümsüz kedi Trophe olarak kaos çıkardığın 3D sandbox oyunu. Hikâye ya da görev listesi yok; bir Kaos Ölçeri var ve Profesör dolmasını izliyor. Binalar gerçekçi fizikle parça parça çöker, cam tuzla buz olur, moloz düştüğü yerde kalır; insanlar bağırır, kaçar, karşılık verir, polisi arar. Dükkân soyarsın, araba çalarsın, gerçek çukurlar kazıp bir şeyleri gömersin. Polis yıldızları bekçiden SWAT'a, oradan askerlere, helikopterlere ve tanklara kadar çıkar; barınak patileri ayrı bir göstergedir. Profesörün hipotezlerini kaosla kanıtlayıp yeni kediler, mutasyonlar ve oyuncaklar açarsın; simülasyon arıza verdiğinde laboratuvar kendini onarır. Oyun içi Kediköy Radyo'da yüzlerce absürt Türkçe şarkı çalar. Windows için itch.io'da 3.33 $ ve üzeri tam sürüm; güncellemeleri oyunun içinden alır.",
+      "Profesör Schrödinger'in karton kutusunun içindeki Kediköy'de ölümsüz kedi Trophe olarak kaos çıkardığın 3D sandbox oyunu. Hikâye ya da görev listesi yok; bir Kaos Ölçeri var ve Profesör dolmasını izliyor. Binalar gerçekçi fizikle parça parça çöker, cam tuzla buz olur, moloz düştüğü yerde kalır; insanlar bağırır, kaçar, karşılık verir, polisi arar. Dükkân soyarsın, araba çalarsın, gerçek çukurlar kazıp bir şeyleri gömersin. Polis yıldızları bekçiden SWAT'a, oradan askerlere, helikopterlere ve tanklara kadar çıkar; barınak patileri ayrı bir göstergedir. Profesörün hipotezlerini kaosla kanıtlayıp yeni kediler, mutasyonlar ve oyuncaklar açarsın; simülasyon arıza verdiğinde laboratuvar kendini onarır. Oyun içi Kediköy Radyo'da yüzlerce absürt Türkçe şarkı çalar. Windows için itch.io'da 3.33 $ ve üzeri tam sürüm; geliştirmesi Aralık 2026'da sona erdi.",
     platform: "Windows (itch.io) · Tek oyunculu",
-    status: "Canlı · v0.14.0 · Tam sürüm 3.33 $+",
+    status: "Geliştirme sona erdi · v0.14.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Yıkım, fizik ve kaos sistemleri",
     tools: ["Godot 4.7", "GDScript", "Jolt Physics", "Voxel Tools"],
     highlights: [
