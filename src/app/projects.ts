@@ -758,19 +758,19 @@ export const projects: Project[] = [
     purchase: { href: MORT_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     images: [
       {
-        src: "/project-previews/mort-road.jpg",
+        src: "/project-previews/mort-road-home.jpg",
         caption: "Eve dönüş yolu: kamyonun kabini ve yolun sonundaki yüz",
       },
       {
-        src: "/project-previews/mort-hunt.jpg",
+        src: "/project-previews/mort-butcher.jpg",
         caption: "İlk gece: arkanı döndüğünde gelen kasap",
       },
       {
-        src: "/project-previews/mort-morgue.jpg",
+        src: "/project-previews/mort-table.jpg",
         caption: "Morg masası: iş listesi, eski fotoğraf ve alnındaki göz",
       },
       {
-        src: "/project-previews/mort-market.jpg",
+        src: "/project-previews/mort-counter.jpg",
         caption: "Et pazarı: duvardaki göz nerede olduğunu bilir",
       },
     ],

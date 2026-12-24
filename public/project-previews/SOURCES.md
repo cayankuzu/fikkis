@@ -1,6 +1,6 @@
 # Project preview sources
 
-- `mort-road.jpg`, `mort-hunt.jpg`, `mort-morgue.jpg`, `mort-market.jpg`: in-game captures of MORT v0.13.0 (Godot 4.7.2,
+- `mort-road-home.jpg`, `mort-butcher.jpg`, `mort-table.jpg`, `mort-counter.jpg`: in-game captures of MORT v0.13.0 (Godot 4.7.2,
   `memode.itch.io/mort`, the itch.io page's screenshots) at 1280 px, taken on 2026-12-24
 - `raddy-traffic.jpg`, `raddy-map.jpg`, `raddy-gravel.jpg`, `raddy-canyon-road.jpg`: in-game 1920×1080 captures of RADDY v0.7.0
   (Godot 4.7.2, `memode.itch.io/raddy`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-18 (Pine Road at golden hour
