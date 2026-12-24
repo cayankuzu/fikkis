@@ -100,6 +100,9 @@ export const PICHSEL_ITCH_URL = "https://memode.itch.io/pichsel";
 /** What's in the box?'ın itch.io sayfası: 3.33 $ ve üzeri tam sürüm, oyunun içinden güncellenir. */
 export const WHATS_IN_THE_BOX_ITCH_URL = "https://memode.itch.io/whats-in-the-box";
 
+/** MORT'un itch.io sayfası: tam Windows PC sürümü, 3.33 $ ve üzeri. */
+export const MORT_ITCH_URL = "https://memode.itch.io/mort";
+
 /** RADDY'nin itch.io sayfası: tam Windows x64 PC sürümü, 3.33 $ ve üzeri. */
 export const RADDY_ITCH_URL = "https://memode.itch.io/raddy";
 
@@ -727,6 +730,48 @@ export const projects: Project[] = [
       {
         src: "/project-previews/raddy-canyon-road.jpg",
         caption: "Kanyon Yolu: gün batımında çöl yolu ve dolmuş",
+      },
+    ],
+    tone: "red",
+  },
+  {
+    id: "mort",
+    featured: true,
+    category: "game",
+    tags: ["Korku", "Sürreal", "Birinci Şahıs"],
+    desktopOnly: true,
+    title: "MORT",
+    hook: "Gece 03:13'te bir faks gelir. Bir zamanlar insan olan birinin adı yazar. Onu avla, eve götür, yüzünü geri dik.",
+    description:
+      "Bir bedenin ihtiyaç duyduğu son iş üzerine sürreal bir birinci şahıs korku oyunu. Faksla gelen fotoğraftaki kişi artık insan değildir: onu avlar, torbalar, tam da yol sayılmayan bir yoldan kamyonla eve getirir, sonra morgda ailesi açık tabutta tanıyana kadar keser, diker ve boyarsın. İlk gecenin tek kuralı var: bakarsan durur, üstüne yürürsen yok olur; arkanı dön, nefesi dinle, dön ve ateş et. Duvarlardaki gözler nerede olduğunu hep bilir. Morgda işler sırayla gelir: fazlalıkları kes, açtığın yaraları dik, kafatasını düzelt, alnındaki gözü kapat, eski fotoğrafını yüzüne bastır; beden tam olarak senin verdiğin hasarı taşır. 13 gece, 13 tanık, her gece kendi kuralı olan başka bir yer ve 1971'de kimsenin konuşmak istemediği bir gece. Gerçek kabinli bir kamyon, camda kan ve 142 şarkılık absürt bir radyo. Türkçe ve İngilizce. 18 yaş ve üzeri içindir: kan, cesetler, vücut korkusu, yanıp sönen ışıklar ve ani sesler. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri.",
+    platform: "Windows PC · Tek oyunculu · 18+",
+    status: "Yayında · v0.13.0 · Tam sürüm 3.33 $+",
+    role: "Bağımsız oyun tasarımı · Birinci şahıs korku, araç sürüşü, morg sistemi ve shader'lar",
+    tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "Blender"],
+    highlights: [
+      "Av, yol, morg, açık tabut: her gece aynı bedenin peşinden dört ayrı iş; aile tabutta ne gördüğünü söyler",
+      "13 gece ve 13 tanık: her yerin kendi kuralı var, ilk gecede tek kural arkanı dönmek",
+      "Verdiğin her hasar bedende kalır: açtığın yaraları kendin diker, yüzü eski fotoğrafına benzetirsin",
+    ],
+    href: MORT_ITCH_URL,
+    ctaLabel: "itch.io'da aç",
+    purchase: { href: MORT_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
+    images: [
+      {
+        src: "/project-previews/mort-road.jpg",
+        caption: "Eve dönüş yolu: kamyonun kabini ve yolun sonundaki yüz",
+      },
+      {
+        src: "/project-previews/mort-hunt.jpg",
+        caption: "İlk gece: arkanı döndüğünde gelen kasap",
+      },
+      {
+        src: "/project-previews/mort-morgue.jpg",
+        caption: "Morg masası: iş listesi, eski fotoğraf ve alnındaki göz",
+      },
+      {
+        src: "/project-previews/mort-market.jpg",
+        caption: "Et pazarı: duvardaki göz nerede olduğunu bilir",
       },
     ],
     tone: "red",
