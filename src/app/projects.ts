@@ -106,6 +106,9 @@ export const MORT_ITCH_URL = "https://memode.itch.io/mort";
 /** RADDY'nin itch.io sayfası: tam Windows x64 PC sürümü, 3.33 $ ve üzeri. */
 export const RADDY_ITCH_URL = "https://memode.itch.io/raddy";
 
+/** FUTBOX'un itch.io sayfası: tam Windows PC sürümü, 3.33 $ ve üzeri. */
+export const FUTBOX_ITCH_URL = "https://memode.itch.io/futbox";
+
 /** AudioRoom'un itch.io sayfası: 3.33 $ ve üzeri tam sürüm, kendini günceller. */
 export const AUDIOROOM_ITCH_URL = "https://memode.itch.io/audioroom";
 
@@ -772,6 +775,48 @@ export const projects: Project[] = [
       {
         src: "/project-previews/mort-counter.jpg",
         caption: "Et pazarı: duvardaki göz nerede olduğunu bilir",
+      },
+    ],
+    tone: "red",
+  },
+  {
+    id: "futbox",
+    featured: true,
+    category: "game",
+    tags: ["Futbol", "Boks", "Çok Oyunculu"],
+    desktopOnly: true,
+    title: "FUTBOX",
+    hook: "Yumruk atılabilen futbol: rakibi devir, alev barını doldur, alevli şutla golü at.",
+    description:
+      "Birinci şahıs futbol, ama herkesin elinde boks eldiveni var. 3v3, 90 saniye, faul yok. İsabet eden her yumruk alev barını doldurur; bar dolunca sıradaki şutun alev alır. Üst üste üç yumruk rakibi uçurur. Beraberlikte kaleciler çıkar ve ilk gol maçı bitirir; her galibiyette rakipler güçlenir. OYNA'ya basınca doğrudan sahadasın: açılacak kilit, ezberlenecek kural yok. Arkadaşlarla oynamak için oda kurup 6 harfli kodu göndermek yeter; 8 kişiye kadar, boş yerleri botlar doldurur, sesli sohbet içindedir. Altı saha ve saha kenarında yumruklayınca şarkı değiştiren, 290'dan fazla absürt Türkçe şarkılı bir radyo. Klavye ve fare ya da oyun kolu, Türkçe ve İngilizce. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri.",
+    platform: "Windows PC · Tek oyunculu ve çevrimiçi (8 kişiye kadar)",
+    status: "Yayında · v0.17.0 · Tam sürüm 3.33 $+",
+    role: "Bağımsız oyun tasarımı · Birinci şahıs futbol ve boks, bot yapay zekâsı, çevrimiçi odalar",
+    tools: ["Godot 4.7.2", "GDScript", "WebRTC", "Cloudflare Workers", "Blender"],
+    highlights: [
+      "Tek döngü: yumruk, alev barı, alevli şut, gol; bir maç 90 saniye",
+      "6 harfli kodla çevrimiçi oda: 8 kişiye kadar, boş yerler botlarla dolar, odayı kuran çıkarsa maç sürer",
+      "Galibiyet serisi: her galibiyette rakipler güçlenir",
+    ],
+    href: FUTBOX_ITCH_URL,
+    ctaLabel: "itch.io'da aç",
+    purchase: { href: FUTBOX_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
+    images: [
+      {
+        src: "/project-previews/futbox-knockout.jpg",
+        caption: "Nakavt: rakip havada, alev barı dolu",
+      },
+      {
+        src: "/project-previews/futbox-fire-shot.jpg",
+        caption: "Alevli şut kaleye gidiyor",
+      },
+      {
+        src: "/project-previews/futbox-snow.jpg",
+        caption: "Karlı meydan: altı sahadan biri",
+      },
+      {
+        src: "/project-previews/futbox-win.jpg",
+        caption: "Maç sonu: skor, nakavtlar ve galibiyet serisi",
       },
     ],
     tone: "red",

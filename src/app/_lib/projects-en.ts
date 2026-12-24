@@ -581,6 +581,29 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       { caption: "The meat market: the eye in the wall knows where he is" },
     ],
   },
+  futbox: {
+    title: "FUTBOX",
+    hook: "Football where you can punch: drop your rival, fill the fire bar, score with a flaming shot.",
+    description:
+      "First-person football, but everyone wears boxing gloves. 3v3, 90 seconds, no fouls. Every punch that lands fills the fire bar, and when it is full your next shot burns. Three punches in a row send a rival flying. On a draw the keepers leave and the first goal ends the match; every win makes the next rivals stronger. Press PLAY and you are on the pitch: nothing to unlock, nothing to study. To play with friends, create a room and send the 6-letter code: up to 8 players, bots fill the empty places, voice chat included. Six pitches, and a radio by the pitch with 290+ absurd Turkish songs that changes the song when you punch it. Keyboard and mouse or gamepad, in English and Turkish. On itch.io for Windows: the full game at $3.33 or more.",
+    platform: "Windows PC · Single player and online (up to 8 players)",
+    status: "Out now · v0.17.0 · Full version $3.33+",
+    role: "Independent game design · First-person football and boxing, bot AI, online rooms",
+    highlights: [
+      "One loop: punch, fire bar, flaming shot, goal; a match lasts 90 seconds",
+      "Online rooms with a 6-letter code: up to 8 players, bots fill the empty places, and the match goes on if the host leaves",
+      "Win streak: every win makes the next rivals stronger",
+    ],
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/futbox", label: "Get the full version ($3.33+)", store: "itch.io" },
+    tags: ["Football", "Boxing", "Multiplayer"],
+    images: [
+      { caption: "Knockout: a rival in the air and a full fire bar" },
+      { caption: "A flaming shot on its way to the goal" },
+      { caption: "The snowy square, one of six pitches" },
+      { caption: "Full time: score, knockouts and win streak" },
+    ],
+  },
   "floor-13": {
     title: "FLOOR 13",
     hook: "The lift goes up. At every floor somebody comes to the gate. Are they human?",
