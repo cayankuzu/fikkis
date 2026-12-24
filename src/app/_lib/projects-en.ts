@@ -629,15 +629,15 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   "whats-in-the-box": {
     title: "What's in the box?",
-    hook: "33,333 closed shoe boxes. One holds 128 billion dollars; you won't know what is in the others until you open them.",
+    hook: "333,333 closed shoe boxes. One holds 128 billion dollars; you won't know what is in the others until you open them.",
     description:
-      "A short, one-button first-person comedy with a touch of horror. A dim warehouse holds a heap of 33,333 closed shoe boxes, and all you do is hit it. You start with a fist; the more boxes you open, the bigger your power grows by itself: a hammer, an axe, a golden slipper, bombs, a tornado made of boxes and finally a black hole. Boxes fly by the hundred and the heap runs like sand into every hole you make. Out come absurd 3D things from a single slipper to an elephant, animals, giants that burst out of the heap and now and then a short scare (each of the 12 phobia types can be turned off). One of the boxes, a different one every run, holds 128 billion dollars in play money; finding it stops the clock, and your best time is kept. The radio on the desk plays the studio's own 142 songs, made with Suno. On itch.io for Windows: the full version from $3.33. Development ended in December 2026; version 0.4.0 is the last one.",
+      "A short, one-button first-person comedy with a touch of horror. A dim warehouse holds a heap of 333,333 closed shoe boxes, and all you do is hit it. You start with a fist; the more boxes you open, the bigger your power grows by itself: a hammer, an axe, a golden slipper, bombs, a tornado made of boxes and finally a black hole. Boxes fly by the thousand and the heap runs like sand into every hole you make. Out come absurd 3D things from a single slipper to an elephant, animals, giants that burst out of the heap and now and then a short scare (each of the 12 phobia types can be turned off). One of the boxes, a different one every run, holds 128 billion dollars in play money; finding it stops the clock, and your best time is kept. The radio on the desk plays the studio's own 142 songs, made with Suno. On itch.io for Windows: the full version from $3.33. Development ended in December 2026; version 0.5.0 is the last one.",
     platform: "Windows (itch.io) · Single player",
-    status: "Development ended · v0.4.0 · Full version $3.33+",
+    status: "Development ended · v0.5.0 · Full version $3.33+",
     role: "Independent game design · Physics, destruction & surprise systems",
     highlights: [
       "One button, one goal: seven powers that arrive by themselves, from a fist to a black hole; nothing to explain",
-      "Hundreds of boxes in flight at once and a heap of 33,333 that flows like sand; a radio with 3D sound and 142 original songs",
+      "Hundreds of boxes in flight at once and a heap of 333,333 that flows like sand; a radio with 3D sound and 142 original songs",
       "Low to Ultra graphics presets with an OpenGL fallback for older PCs; signed automatic updates from inside the game",
     ],
     ctaLabel: "Open on itch.io",
@@ -647,12 +647,12 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       store: "itch.io",
     },
     downloadStatus:
-      "Full version · Windows · $3.33 or more: 33,333 boxes, seven powers, every find and scare, the 128-billion-dollar box and all 142 songs.",
+      "Full version · Windows · $3.33 or more: 333,333 boxes, seven powers, every find and scare, the 128-billion-dollar box and all 142 songs.",
     tags: ["Comedy", "Physics", "Indie game"],
     images: [
-      { caption: "Out of the boxes in the first few punches: a giant teacup" },
-      { caption: "Bombs have arrived: a tractor, an ambulance and an astronaut around the blast" },
-      { caption: "The last power, a black hole: boxes, a taxi and everything else get pulled in" },
+      { caption: "The first second of a run: a mountain of 333,333 boxes, you and your fist" },
+      { caption: "Bombs have arrived: a claw machine in the middle of the blast" },
+      { caption: "The last power, black holes: two at once eat the mountain while a parrot watches" },
     ],
   },
   "trophe-as-cat": {
