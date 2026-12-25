@@ -210,10 +210,10 @@ export const categoryTaxonomy: Record<ProjectCategory, CategoryDef> = {
         id: "web-apps",
         category: "web",
         label: { tr: "Yapay Zekâ, Harita & Ürün", en: "AI, Maps & Apps" },
-        shortLabel: { tr: "AI & Harita", en: "AI & Maps" },
+        shortLabel: { tr: "Web Ürünü", en: "Web Product" },
         description: {
-          tr: "Üretken AI sanal prova, 3B iç mekân editörü ve harita tabanlı web ürünleri.",
-          en: "Generative AI virtual try-on, 3D interior editor, and map-driven social web products.",
+          tr: "Yöresel yemek siparişi, üretken AI sanal prova, 3B iç mekân editörü ve harita tabanlı web ürünleri.",
+          en: "Regional food ordering, generative AI virtual try-on, 3D interior editor, and map-driven social web products.",
         },
       },
       {
@@ -355,6 +355,7 @@ export const projectSubcategoryMap: Record<string, ProjectSubcategory> = {
   "how-to-spend-128b": "web-tools",
   "cayan-kuzu-cv": "web-tools",
   // Web & Araçlar — Yapay Zekâ, Harita & Ürün
+  "asi-hatay": "web-apps",
   trai: "web-apps",
   desain: "web-apps",
   mrap: "web-apps",
@@ -423,6 +424,7 @@ const priorityOrder: string[] = [
   "cayan-kuzu-cv",
   "pichsel",
   "pixcast",
+  "asi-hatay",
   "ay-sonu",
   "mizan",
   "how-to-spend-128b",

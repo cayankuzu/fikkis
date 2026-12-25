@@ -190,6 +190,48 @@ export const projects: Project[] = [
     tone: "blue",
   },
   {
+    id: "asi-hatay",
+    category: "web",
+    tags: ["E-ticaret", "Hatay Mutfağı", "Sipariş & Panel", "Next.js"],
+    title: "Asi — Hatay'ın Asi Lezzetleri",
+    hook: "Annemin evde yaptığı içli köfte, kısır ve sarma; Hatay'dan gelen zeytinyağı, nar ekşisi ve salça. İstanbul için küçük bir sipariş sitesi, şu an denemeye açık.",
+    description:
+      "Asi, bir aile mutfağının sipariş sitesi. Evde yapılanlar akşam 20.00'ye kadar sipariş edilir ve ertesi gün gelir; Hatay'dan gelenler haftada bir toplanır ve cumartesi dağıtılır. Müşteri üye olmadan sipariş verir, siparişini izler, teslimden sonra yıldız verip yorum yazar. Aile ise aynı siparişleri telefondan yönetir: ne pişecek, hangi pakete ne konacak, kim yola çıktı. Görünümü Antakya mozaiklerinden gelir. Site şu an deneme sürecinde: herkes sipariş verebilir, ama ödeme göstermeliktir, kart istenmez ve ürün gönderilmez.",
+    platform: "Responsive web · Telefon, tablet ve bilgisayar",
+    status: "Canlı · Deneme sürümü",
+    role: "Marka ve arayüz tasarımı · Ürün kurgusu · Tam yığın geliştirme",
+    tools: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Supabase", "Vercel"],
+    highlights: [
+      "Teslim gününü kendisi hesaplayan sepet: evde yapılanlar ertesi gün, Hatay'dan gelenler cumartesi; karışık sepet tek seferde gelir",
+      "Bağlantı koparsa ya da düğmeye iki kez basılırsa bile tek sipariş; yazılanlar kaybolmaz",
+      "Büyük yazılı, az düğmeli yönetim paneli: sıradaki iş kırmızı görünür, her adım geri alınabilir",
+      "Yıldız ve yorumlar yalnızca teslim edilmiş siparişten yazılır; kötü yorum da yayınlanır, dükkân altına cevap yazar",
+      "Adını taşla yaz: tarayıcıda kendi mozaiğini yapıp paylaşma",
+    ],
+    href: "https://asihatay.vercel.app/",
+    ctaLabel: "Siteyi dene",
+    websiteUrl: "https://asihatay.vercel.app/",
+    images: [
+      {
+        src: "/project-previews/asi-hatay.jpg",
+        caption: "Ana sayfa: Antakya'nın \"Neşeli ol, hayatını yaşa\" mozaiğinden esinle çizilen kapak",
+      },
+      {
+        src: "/project-previews/asi-hatay-urunler.jpg",
+        caption: "Evde yapılanlar: birim fiyat, en yakın teslim günü ve son sipariş saati",
+      },
+      {
+        src: "/project-previews/asi-hatay-mozaik.jpg",
+        caption: "Adını taşla yaz: yazdığın kelime taş taş mozaiğe dönüşür",
+      },
+      {
+        src: "/project-previews/asi-hatay-panel.jpg",
+        caption: "Yönetim paneli, örnek siparişlerle: bugün yapılacaklar sırayla görünür",
+      },
+    ],
+    tone: "red",
+  },
+  {
     id: "ay-sonu",
     category: "web",
     tags: ["Canlı Market Verisi", "Yaşam Maliyeti", "Otomatik Cron", "React"],

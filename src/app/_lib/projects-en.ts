@@ -65,6 +65,30 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       },
     ],
   },
+  "asi-hatay": {
+    title: "Asi — Rebel Flavours of Hatay",
+    hook: "Stuffed köfte, kısır and vine leaves made at home by my mother; olive oil, pomegranate syrup and pepper paste brought from Hatay. A small ordering site for Istanbul, now open for a trial.",
+    description:
+      "Asi is the ordering site of a family kitchen. Home-made dishes can be ordered until 8 pm and arrive the next day; goods from Hatay are collected once a week and delivered on Saturday. Customers order without an account, follow their order, and leave stars and a review after delivery. The family runs the same orders from a phone: what to cook, what goes into which parcel, who is on the way. The look comes from the mosaics of ancient Antioch. The site is in its trial period: anybody can place an order, but the payment is only pretended, no card is asked for and nothing is sent. The site itself is in Turkish.",
+    platform: "Responsive web · Phone, tablet and desktop",
+    status: "Live · Trial version",
+    role: "Brand and interface design · Product design · Full-stack development",
+    highlights: [
+      "A basket that works out the delivery day: home-made food the next day, goods from Hatay on Saturday, a mixed basket all at once",
+      "One order only, even when the connection drops or the button is pressed twice; nothing typed is lost",
+      "An admin panel with large text and few buttons: the next job is shown in red and every step can be undone",
+      "Stars and reviews only from delivered orders; bad reviews are published too, and the shop answers underneath",
+      "Write your name in stone: make your own mosaic in the browser and share it",
+    ],
+    ctaLabel: "Try the site",
+    tags: ["E-commerce", "Hatay Cuisine", "Orders & Admin", "Next.js"],
+    images: [
+      { caption: "Home page: a cover drawn after Antioch's \"Be cheerful, enjoy your life\" mosaic" },
+      { caption: "Home-made dishes: unit price, the nearest delivery day and the last hour to order" },
+      { caption: "Write your name in stone: the word you type turns into a mosaic" },
+      { caption: "Admin panel with sample orders: today's jobs in order" },
+    ],
+  },
   "ay-sonu": {
     title: "Ay Sonu — Stretch the Wage",
     hook: "Can one minimum-wage worker make it to the end of the month in Turkey? Test the 2026 net minimum wage against auto-updating real Turkish supermarket prices, rent, and monthly bills.",

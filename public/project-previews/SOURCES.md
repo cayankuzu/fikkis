@@ -210,3 +210,8 @@ was left alone. This needs the actual deployment fixed before any new screenshot
 - `damped-oscillator-*.jpg`: rendered from the owner-supplied COMP2083 poster
   (`public/documents/sonumlu-harmonik-osilator.pdf`); teammates' student numbers and e-mail
   addresses were redacted before publishing, names are kept as credit
+
+## Asi (asihatay.vercel.app)
+
+- `asi-hatay.jpg`, `asi-hatay-urunler.jpg`, `asi-hatay-mozaik.jpg`: real captures of the live trial site, 25 December 2026
+- `asi-hatay-panel.jpg`: the admin panel on the local copy with made-up sample orders; no real customer appears
