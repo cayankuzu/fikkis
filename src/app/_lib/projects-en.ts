@@ -590,7 +590,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A surreal first-person horror game about the last job a body needs. The man in the faxed photograph is not a man any more: you hunt him, bag him, drive him home by truck through a road that is not quite a road, then cut, sew and paint in the morgue until his family can recognise him in the open casket. Each of the thirteen remembers a single children's game: statues in a church, hide and seek in a cinema, musical chairs in a classroom, the floor is lava on a metro platform. One rule a night, three rounds; lose one and he comes running. The morgue gives you one job at a time: cut off the growths, sew the wounds you made, straighten the skull, close the eye in his forehead and press his old photograph back onto his face; the body carries exactly the damage you gave it. 13 nights, 13 witnesses, a different place with its own rule every night, and one night in 1971 that nobody wants to talk about. A truck with a real cab, blood on the glass and an absurd radio with 142 songs. English and Turkish. For players of 18 and over: gore, corpses, body horror, flashing lights and sudden sounds. On itch.io for Windows: the full game at $3.33 or more.",
     platform: "Windows PC · Single player · 18+",
-    status: "Out now · v0.15.1 · Full version $3.33+",
+    status: "Out now · v0.15.2 · Full version $3.33+",
     role: "Independent game design · First-person horror, driving, morgue systems & shaders",
     highlights: [
       "Hunt, road, morgue, open casket: four different jobs for the same body every night, and the family tells you what they see",

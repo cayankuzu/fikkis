@@ -797,7 +797,7 @@ export const projects: Project[] = [
     description:
       "Bir bedenin ihtiyaç duyduğu son iş üzerine sürreal bir birinci şahıs korku oyunu. Faksla gelen fotoğraftaki kişi artık insan değildir: onu avlar, torbalar, tam da yol sayılmayan bir yoldan kamyonla eve getirir, sonra morgda ailesi açık tabutta tanıyana kadar keser, diker ve boyarsın. On üçünün de aklında tek bir çocuk oyunu kalmış: kilisede heykel, sinemada saklambaç, sınıfta sandalye kapmaca, metroda yerden yüksek. Her gece tek kural, üç tur; kaybedersen üstüne koşar. Morgda işler sırayla gelir: fazlalıkları kes, açtığın yaraları dik, kafatasını düzelt, alnındaki gözü kapat, eski fotoğrafını yüzüne bastır; beden tam olarak senin verdiğin hasarı taşır. 13 gece, 13 tanık, her gece kendi kuralı olan başka bir yer ve 1971'de kimsenin konuşmak istemediği bir gece. Gerçek kabinli bir kamyon, camda kan ve 142 şarkılık absürt bir radyo. Türkçe ve İngilizce. 18 yaş ve üzeri içindir: kan, cesetler, vücut korkusu, yanıp sönen ışıklar ve ani sesler. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri.",
     platform: "Windows PC · Tek oyunculu · 18+",
-    status: "Yayında · v0.15.1 · Tam sürüm 3.33 $+",
+    status: "Yayında · v0.15.2 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Birinci şahıs korku, araç sürüşü, morg sistemi ve shader'lar",
     tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "Blender"],
     highlights: [
