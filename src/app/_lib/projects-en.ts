@@ -43,7 +43,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him, but your faith fills up over time and pays for miracles: light a star to guide him, heal him, strike monsters with lightning, drop a gift or call down a meteor. Some hats only turn up while it is really snowing or storming where you are, and you can share your island as a postcard or a GIF. On itch.io the free web version plays in the browser; the Windows and macOS full version is $3.33 or more and gets signed updates from inside the app.",
     platform: "Web · Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Live · v1.3.0 · Free web version · Full version $3.33+",
+    status: "Live · v1.3.1 · Free web version · Full version $3.33+",
     role: "Concept · Electron transparent overlay & OTA · Pixel rendering engine · Autonomous character AI & procedural world · UI/UX",
     highlights: [
       "Live weather dome: your location's real weather lives in the island's own sky; rain fills the pond, snow covers the ground, lamps light up at night, and nothing spills outside the dome",
