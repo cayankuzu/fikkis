@@ -585,15 +585,15 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   mort: {
     title: "MORT",
-    hook: "A fax arrives at 03:13. It names someone who used to be human. Hunt him, drive him home, sew his face back on.",
+    hook: "A fax arrives at 03:13. It names someone who used to be human. All he remembers is one children's game: beat him at it, drive him home, sew his face back on.",
     description:
-      "A surreal first-person horror game about the last job a body needs. The man in the faxed photograph is not a man any more: you hunt him, bag him, drive him home by truck through a road that is not quite a road, then cut, sew and paint in the morgue until his family can recognise him in the open casket. The first night has one rule: look at him and he stands still, walk at him and he is gone; turn your back, listen for the breath, turn round, shoot. The eyes in the walls always know where he is. The morgue gives you one job at a time: cut off the growths, sew the wounds you made, straighten the skull, close the eye in his forehead and press his old photograph back onto his face; the body carries exactly the damage you gave it. 13 nights, 13 witnesses, a different place with its own rule every night, and one night in 1971 that nobody wants to talk about. A truck with a real cab, blood on the glass and an absurd radio with 142 songs. English and Turkish. For players of 18 and over: gore, corpses, body horror, flashing lights and sudden sounds. On itch.io for Windows: the full game at $3.33 or more.",
+      "A surreal first-person horror game about the last job a body needs. The man in the faxed photograph is not a man any more: you hunt him, bag him, drive him home by truck through a road that is not quite a road, then cut, sew and paint in the morgue until his family can recognise him in the open casket. Each of the thirteen remembers a single children's game: statues in a church, hide and seek in a cinema, musical chairs in a classroom, the floor is lava on a metro platform. One rule a night, three rounds; lose one and he comes running. The morgue gives you one job at a time: cut off the growths, sew the wounds you made, straighten the skull, close the eye in his forehead and press his old photograph back onto his face; the body carries exactly the damage you gave it. 13 nights, 13 witnesses, a different place with its own rule every night, and one night in 1971 that nobody wants to talk about. A truck with a real cab, blood on the glass and an absurd radio with 142 songs. English and Turkish. For players of 18 and over: gore, corpses, body horror, flashing lights and sudden sounds. On itch.io for Windows: the full game at $3.33 or more.",
     platform: "Windows PC · Single player · 18+",
-    status: "Out now · v0.13.0 · Full version $3.33+",
+    status: "Out now · v0.15.1 · Full version $3.33+",
     role: "Independent game design · First-person horror, driving, morgue systems & shaders",
     highlights: [
       "Hunt, road, morgue, open casket: four different jobs for the same body every night, and the family tells you what they see",
-      "13 nights and 13 witnesses: every place has its own rule, and the first one is to turn your back",
+      "13 nights, 13 places, 13 children's games: you already know the rules, the hard part is who you are playing with",
       "The damage you do stays on the body: you sew the wounds you made and work the face back towards his old photograph",
     ],
     ctaLabel: "Open on itch.io",
@@ -601,9 +601,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     tags: ["Horror", "Surreal", "First-Person"],
     images: [
       { caption: "The road home: the truck's cab and the face at the end of the road" },
-      { caption: "Night one: the butcher who comes when you turn your back" },
+      { caption: "Night one: the butcher coming at you out of the dark" },
       { caption: "The morgue table: the job list, his old photograph and the eye in his forehead" },
-      { caption: "The meat market: the eye in the wall knows where he is" },
+      { caption: "The meat market: the eye that watches from the wall above the counter" },
     ],
   },
   futbox: {
