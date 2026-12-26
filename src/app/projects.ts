@@ -160,21 +160,21 @@ export const projects: Project[] = [
     title: "Pixcast",
     hook: "Masaüstünün köşesinde, cam kubbesinde gerçek ve anlık hava durumunu yaşayan küçük bir piksel ada; sakini de kendi kendine craft yapıp masaüstünü kaplayan yeraltı dünyasını keşfediyor.",
     description:
-      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: ona karışmaz, onu taşıyamazsın; yalnızca zor anlarda yardım istediğinde tek tıkla yardım edersin. itch.io'da ücretsiz web sürümü tarayıcıda oynanır; Windows ve macOS tam sürümü 3.33 $ ve üzeri ve uygulamanın içinden imzalı güncellemeler alır.",
+      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: onu yönetmez, taşıyamazsın; ama zamanla dolan inancınla mucize yaparsın: yıldız yakıp yol gösterir, canını doldurur, canavara yıldırım düşürür, hediye indirir, göktaşı çağırırsın. Bazı şapkalar yalnızca bulunduğun yerde gerçekten kar yağarken ya da fırtına varken çıkar. Adanı kartpostal ya da GIF olarak paylaşabilirsin. itch.io'da ücretsiz web sürümü tarayıcıda oynanır; Windows ve macOS tam sürümü 3.33 $ ve üzeri ve uygulamanın içinden imzalı güncellemeler alır.",
     platform: "Web · Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Canlı · v1.2.0 · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
+    status: "Canlı · v1.3.0 · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
     role: "Konsept · Electron şeffaf overlay & OTA · Piksel render motoru · Otonom karakter AI & prosedürel dünya · UI/UX",
     tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "Open-Meteo", "İmzalı OTA"],
     highlights: [
       "Canlı hava kubbesi: konumunun gerçek hava durumu adanın kendi gökyüzünde yaşar; yağmur gölete düşer, kar zemini kaplar, gece lambalar yanar ve hiçbir hava olayı kubbenin dışına taşmaz",
       "Bir yayıncıyı izler gibi: A* yol bulma ile kazan, merdiven koyan, tezgâh/fırın kurup 7 kademe alet geliştiren otonom kaşif; biyoma ve saate göre düşmanlar, canlılar ve derinlerde bir golem boss",
-      "Tanrı rolü: kaşif yalnızca kritik anlarda (canı azalınca, merdiveni/meşalesi bitince, sıkışınca) yardım ister; başının yanındaki ikona tıklayarak yardım gönderirsin",
+      "Tanrı rolü: altı mucize (Kutup Yıldızı, Şifa, Yıldırım, Bereket, Hediye, Göktaşı) ve dışarıdaki hava sertleşince daha hızlı dolan inanç; 27 şapka, bazıları yalnızca gerçek kar ya da fırtınada; odak süresi, kartpostal ve GIF",
       "Gerçek takvim: Ramazan ve Kurban Bayramı, 23 Nisan, 29 Ekim, Cadılar Bayramı, Noel/Yılbaşı, Paskalya, Ay Yeni Yılı ve daha fazlasında ada süslenir; eve tıklayınca canlı pencereli ev içi açılır",
     ],
     href: PIXCAST_ITCH_URL,
     ctaLabel: "itch.io'da aç",
     downloadStatus:
-      "Ücretsiz web sürümü · itch.io'da tarayıcıda: canlı havalı ada, saat saat 7 günlük tahmin ve güneş, bulut, yağmur senaryolarıyla Stüdyo. Tam sürüm · 3.33 $ ve üzeri · Windows ve macOS: masaüstünde yaşayan kubbe, kaşif ve yeraltı dünyası, göktaşına kadar bütün aletler, 24 başarım ve kar ile fırtına dahil 25 hava senaryosunun hepsi.",
+      "Ücretsiz web sürümü · itch.io'da tarayıcıda: canlı havalı ada, kaşif ve dünyası, mucizeler, kartpostal ve saat saat 7 günlük tahmin. Tam sürüm · 3.33 $ ve üzeri · Windows ve macOS: masaüstünde yaşayan kubbe, kaşif ve yeraltı dünyası, göktaşına kadar bütün aletler, 27 şapka, 24 başarım ve kar ile fırtına dahil 25 hava senaryosunun hepsi.",
     images: [
       {
         src: "/project-previews/pixcast.png",

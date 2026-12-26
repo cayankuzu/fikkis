@@ -40,19 +40,19 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Pixcast",
     hook: "A tiny pixel island living your real, live weather inside its own glass dome in the corner of your desktop, while its little explorer crafts and digs a whole underground world across your screen on his own.",
     description:
-      "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him; you only step in with one click when he asks for help. On itch.io the free web version plays in the browser; the Windows and macOS full version is $3.33 or more and gets signed updates from inside the app.",
+      "A 2D pixel desktop world that brings the real, live weather where you are (Open-Meteo) into the sky of its own glass dome: rain, snow, fog, lightning, wind, sunrise/sunset and night. Weather never spills outside the dome. The island's inhabitant lives on his own: he fishes, waters the garden, chops wood, then climbs down the ladder to explore a Terraria-like underground world spread across your desktop. Starting bare-handed, he builds a workbench and a furnace, upgrades his pickaxe and sword from wood through stone, copper, iron and gold up to meteorite, and places ladders rung by rung. You play god: you can't steer or carry him, but your faith fills up over time and pays for miracles: light a star to guide him, heal him, strike monsters with lightning, drop a gift or call down a meteor. Some hats only turn up while it is really snowing or storming where you are, and you can share your island as a postcard or a GIF. On itch.io the free web version plays in the browser; the Windows and macOS full version is $3.33 or more and gets signed updates from inside the app.",
     platform: "Web · Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Live · v1.2.0 · Free web version · Full version $3.33+",
+    status: "Live · v1.3.0 · Free web version · Full version $3.33+",
     role: "Concept · Electron transparent overlay & OTA · Pixel rendering engine · Autonomous character AI & procedural world · UI/UX",
     highlights: [
       "Live weather dome: your location's real weather lives in the island's own sky; rain fills the pond, snow covers the ground, lamps light up at night, and nothing spills outside the dome",
       "Like watching a streamer: an autonomous explorer with A* pathfinding who digs, places ladders, builds a bench and furnace and upgrades through 7 tool tiers; biome- and time-based monsters, critters and a golem boss deep below",
-      "God role: he only asks for help at critical moments (low health, out of ladders or torches, stuck); click the icon beside his head to send it",
+      "God role: six miracles (Guiding Star, Healing, Lightning, Bloom, Gift, Meteor) and faith that fills faster when the real weather is wild; 27 hats, some only in real snow or storms; a focus timer, postcards and GIFs",
       "Real calendar: the island dresses up for Ramadan and Eid, Turkish national days, Halloween, Christmas/New Year, Easter, Lunar New Year and more; click the cottage to open its interior with a live window",
     ],
     ctaLabel: "Open on itch.io",
     downloadStatus:
-      "Free web version · in the browser on itch.io: the live-weather island, the hour-by-hour 7-day forecast and the Studio with the sun, cloud and rain scenarios. Full version · $3.33 or more · Windows and macOS: the dome living on your desktop, the explorer and his underground world, every tool up to meteorite, 24 achievements and all 25 weather scenarios including snow and storms.",
+      "Free web version · in the browser on itch.io: the live-weather island, the explorer and his world, miracles, postcards and the hour-by-hour 7-day forecast. Full version · $3.33 or more · Windows and macOS: the dome living on your desktop, the explorer and his underground world, every tool up to meteorite, 27 hats, 24 achievements and all 25 weather scenarios including snow and storms.",
     tags: ["Desktop App", "Live Weather", "Electron + OTA", "Autonomous Pixel Game"],
     images: [
       {
