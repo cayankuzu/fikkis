@@ -875,14 +875,14 @@ export const projects: Project[] = [
     title: "FLOOR 13 (13. Kat)",
     hook: "Asansör yukarı çıkıyor. Her katta kapıya biri geliyor. İnsan mı?",
     description:
-      "Birinci şahıs, üç dakikalık bir asansör korkusu. Her katta parmaklığın ardına biri gelir; yüzüne bakarsın ve iki tuştan birine basarsın: içeri al ya da bırak git. İnsanı bırakırsan onu neyin aldığını görürsün. İnsan olmayanı alırsan yanındakilerden birini yer; yanında kimse kalmadıysa seni. Çok beklersen ışıklar söner ve kararı karanlık verir. Kapıdakiler her turda değişir, 13. kat her zaman birini alır. Türkçe ve İngilizce; fare, klavye ve oyun koluyla oynanır. Önceki 2D piksel sürümün yerini aldı. Windows için itch.io'da 3.33 $ ve üzeri; geliştirmesi Aralık 2026'da sona erdi.",
+      "Birinci şahıs, birkaç dakikalık bir asansör korkusu. Her katta parmaklığın ardına biri gelir; el fenerini yüzüne, ellerine, ayaklarına tutarsın ve iki tuştan birine basarsın: içeri al ya da bırak git. İnsanı bırakırsan onu neyin aldığını görürsün. İnsan olmayanı bırakırsan gerçek yüzünü gösterip kapıya saldırır; alırsan yanındakilerden birini yer, yanında kimse kalmadıysa seni. Çok beklersen ışıklar söner ve kararı karanlık verir. 13. katta içeride biri fazladır: onu bulup atarsan kurtulursun. Sonunda bir fotoğraf neyi kaçırdığını kırmızı halkayla gösterir. Türkçe ve İngilizce; fare, klavye ve oyun koluyla oynanır. Windows için itch.io'da 3.33 $ ve üzeri.",
     platform: "Windows PC · Tek oyunculu",
-    status: "Geliştirme sona erdi · v2.0.0 · Tam sürüm 3.33 $+",
+    status: "Yayında · v3.0.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Birinci şahıs korku, yüz ve hareket sistemleri, shader'lar",
     tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "Blender"],
     highlights: [
       "Tek soru, iki tuş: kapıdaki insan mı? Bir tur üç dört dakika, ölünce birkaç saniyede yeniden",
-      "Her katı başka bir yer olan 13 katlı bina; kapıya gelenler ve onlardaki tuhaflık her turda değişir",
+      "Yirmi ayrı kusur, her birinin kendi gerçek yüzü ve kendi saldırısı; yalnızca hasta, yaralı ya da korkmuş insanlar da var",
       "Bilgisayarın hızına kendini ayarlayan grafikler ve eski bilgisayarlar için OpenGL modu",
     ],
     href: "https://memode.itch.io/floor-13",
@@ -894,15 +894,15 @@ export const projects: Project[] = [
       },
       {
         src: "/project-previews/floor-13-closer.jpg",
-        caption: "Yakından bak: yüzünde kurtçuklar kıpırdıyor. İçeri alır mısın?",
+        caption: "Feneri aşağı tut: ayakları içe dönük. İçeri alır mısın?",
       },
       {
         src: "/project-previews/floor-13-no.jpg",
-        caption: "İnsan değilmiş: yüzü açılıyor, sen parmaklığın öbür tarafındasın",
+        caption: "İnsan değilmiş: yüzünde gözler açılıyor, hepsi sana bakıyor",
       },
       {
         src: "/project-previews/floor-13-aboard.jpg",
-        caption: "Aldıkların yanında bekliyor, kat ibresi 13'e yaklaşıyor",
+        caption: "13. kat: içeride biri fazla. Hangisi?",
       },
       {
         src: "/project-previews/floor-13-wrong.jpg",
