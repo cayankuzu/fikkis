@@ -165,9 +165,9 @@ export const projects: Project[] = [
     title: "Pixcast",
     hook: "Masaüstünün köşesinde, cam kubbesinde gerçek ve anlık hava durumunu yaşayan küçük bir piksel ada; sakini de kendi kendine craft yapıp masaüstünü kaplayan yeraltı dünyasını keşfediyor.",
     description:
-      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: onu yönetmez, taşıyamazsın; ama zamanla dolan inancınla mucize yaparsın: yıldız yakıp yol gösterir, canını doldurur, canavara yıldırım düşürür, hediye indirir, göktaşı çağırırsın. Arada dışarıdaki havaya göre kar tanesi, yaprak ya da ateş böceği gibi süzülen ışıkları toplayıp inancını çabuk doldurursun. Bazı şapkalar yalnızca bulunduğun yerde gerçekten kar yağarken ya da fırtına varken çıkar. Adanı kartpostal ya da GIF olarak paylaşabilirsin. itch.io'da ücretsiz web sürümü tarayıcıda oynanır; Windows ve macOS tam sürümü 3.33 $ ve üzeri ve uygulamanın içinden imzalı güncellemeler alır.",
+      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: onu yönetmez, taşıyamazsın; ama zamanla dolan inancınla mucize yaparsın: yıldız yakıp yol gösterir, canını doldurur, canavara yıldırım düşürür, hediye indirir, göktaşı çağırırsın. Arada dışarıdaki havaya göre kar tanesi, yaprak ya da ateş böceği gibi süzülen ışıkları toplayıp inancını çabuk doldurursun. Bir diyarın çoğu keşfedilince ada altı yeni diyardan birine yelken açar; her birinde bekçisi olan bir kalıntı saklıdır. Bazı şapkalar yalnızca bulunduğun yerde gerçekten kar yağarken ya da fırtına varken çıkar. Adanı kartpostal ya da GIF olarak paylaşabilirsin. itch.io'da ücretsiz web sürümü tarayıcıda oynanır; Windows ve macOS tam sürümü 3.33 $ ve üzeri ve uygulamanın içinden imzalı güncellemeler alır.",
     platform: "Web · Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Canlı · v1.4.0 · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
+    status: "Canlı · v1.5.0 · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
     role: "Konsept · Electron şeffaf overlay & OTA · Piksel render motoru · Otonom karakter AI & prosedürel dünya · UI/UX",
     tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "Open-Meteo", "İmzalı OTA"],
     highlights: [
@@ -179,7 +179,7 @@ export const projects: Project[] = [
     href: PIXCAST_ITCH_URL,
     ctaLabel: "itch.io'da aç",
     downloadStatus:
-      "Ücretsiz web sürümü · itch.io'da tarayıcıda: canlı havalı ada, kaşif ve dünyası, mucizeler, kartpostal ve saat saat 7 günlük tahmin. Tam sürüm · 3.33 $ ve üzeri · Windows ve macOS: masaüstünde yaşayan kubbe, kaşif ve yeraltı dünyası, göktaşına kadar bütün aletler, 27 şapka, 24 başarım ve kar ile fırtına dahil 25 hava senaryosunun hepsi.",
+      "Ücretsiz web sürümü · itch.io'da tarayıcıda: canlı havalı ada, kaşif ve dünyası, mucizeler, kartpostal ve saat saat 7 günlük tahmin. Tam sürüm · 3.33 $ ve üzeri · Windows ve macOS: masaüstünde yaşayan kubbe, kaşif ve yeraltı dünyası, göktaşına kadar bütün aletler, 27 şapka, 26 başarım ve kar ile fırtına dahil 25 hava senaryosunun hepsi.",
     images: [
       {
         src: "/project-previews/pixcast.png",
