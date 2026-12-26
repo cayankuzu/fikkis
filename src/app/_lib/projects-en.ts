@@ -13,7 +13,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A 32-bit pixel cat or dog that lives on top of your windows or only on the desktop. Start with the ready-made Cat (Mochi) or Dog (Milo) and drop them onto your desktop: they roam, sleep, play, get hungry, get up to mischief and bring you gift boxes. Hover to see what they need, click to place food, water, a ball, a laser, yarn or a bed; pick them up and throw them. In the full version you make your own pet: copy the prompt from the Create tab, give it to Gemini or ChatGPT with your photo and drop the drawing back in. Pichsel removes the background, cuts the frames and plays every animation before you keep it. No signup, no API fees. On itch.io: a free web version you play in the browser and the full version for Windows and macOS for $3.33 or more; the full version gets signed updates from inside the app.",
     platform: "Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Live · v1.5.0 · Free web version · Full version $3.33+",
+    status: "Live · v1.5.1 · Free web version · Full version $3.33+",
     role: "Concept · Electron transparent overlay & OTA · 2D sprite slicer · Behavior/physics engine · UI/UX",
     highlights: [
       "Your own pet: drop, paste or choose the drawing and watch every animation before you keep it. If something is off you see why and get a fix prompt to paste to the AI",
