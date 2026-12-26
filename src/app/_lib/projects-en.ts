@@ -13,11 +13,12 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A 32-bit pixel cat or dog that lives on top of your windows or only on the desktop. Start with the ready-made Cat (Mochi) or Dog (Milo) and drop them onto your desktop: they roam, sleep, play, get hungry, get up to mischief and bring you gift boxes. Hover to see what they need, click to place food, water, a ball, a laser, yarn or a bed; pick them up and throw them. In the full version you make your own pet: copy the prompt from the Create tab, give it to Gemini or ChatGPT with your photo and drop the drawing back in. Pichsel removes the background, cuts the frames and plays every animation before you keep it. No signup, no API fees. On itch.io: a free web version you play in the browser and the full version for Windows and macOS for $3.33 or more; the full version gets signed updates from inside the app.",
     platform: "Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Live · v1.4.0 · Free web version · Full version $3.33+",
+    status: "Live · v1.5.0 · Free web version · Full version $3.33+",
     role: "Concept · Electron transparent overlay & OTA · 2D sprite slicer · Behavior/physics engine · UI/UX",
     highlights: [
       "Your own pet: drop, paste or choose the drawing and watch every animation before you keep it. If something is off you see why and get a fix prompt to paste to the AI",
       "24 animations in 6 packs and 8 tricks in the Market, each described pose by pose for cats and dogs. Sharp pixels without blur, and a rhythm of its own for every animation",
+      "A mind of its own: cuddly, sleepy, playful, greedy, curious or cheeky. It naps in its favourite spot, dreams, watches your cursor and catches the ball you throw in mid-air",
       "Gifts and a 20-piece Album, the 30-second Treat Rush mini game, and a focus timer you share with your pet",
       "Living gameplay: free roaming, connected needs, speech and mischief, Ghost Mode (Ctrl+Shift+P) and Vacation Mode",
       "Sharing: moving GIFs, stickers without background and 9:16 story cards",
