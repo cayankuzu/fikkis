@@ -115,6 +115,9 @@ export const WHEATEVER_ITCH_URL = "https://memode.itch.io/wheatever";
 /** AudioRoom'un itch.io sayfası: 3.33 $ ve üzeri tam sürüm, kendini günceller. */
 export const AUDIOROOM_ITCH_URL = "https://memode.itch.io/audioroom";
 
+/** STACK DRIFT'in itch.io sayfası: tarayıcıda oynanır, ücretsiz, isteyen bağış yapar. */
+export const STACK_DRIFT_ITCH_URL = "https://memode.itch.io/stack-drift";
+
 export const projects: Project[] = [
   {
     id: "pichsel",
@@ -541,15 +544,17 @@ export const projects: Project[] = [
     ],
     href: "https://cayankuzu.github.io/stack-drift/",
     ctaLabel: "Tarayıcıda oyna",
+    secondaryHref: STACK_DRIFT_ITCH_URL,
+    secondaryLabel: "itch.io'da oyna, destekle",
     sourceUrl: "https://github.com/cayankuzu/stack-drift",
     images: [
       {
         src: "/project-previews/stack-drift-neon.jpg",
-        caption: "Neon gecede öfke modu: parçalanan araçlar, beş yıldız ve kombo",
+        caption: "Neon gecede kalabalığa dalış: dört yıldız ve tepede polis helikopteri",
       },
       {
         src: "/project-previews/stack-drift-drift.jpg",
-        caption: "Gün batımında 44 derecelik drift, lastik izleri ve canlı puan",
+        caption: "Gün batımında 43 derecelik drift, lastik izleri ve canlı puan",
       },
       {
         src: "/project-previews/stack-drift-rain.jpg",

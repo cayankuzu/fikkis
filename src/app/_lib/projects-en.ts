@@ -353,10 +353,11 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       "An automatic 12-second vertical clip of every run, a score card and a challenge link; 18 cars, missions and a Daily Hunt that changes every day",
     ],
     ctaLabel: "Play in browser",
+    secondaryLabel: "Play and support on itch.io",
     tags: ["Drift", "Open City", "Destruction"],
     images: [
-      { caption: "Rage mode on a neon night: cars breaking apart, five stars and a combo" },
-      { caption: "A 44-degree drift at sunset, with tyre marks and live points" },
+      { caption: "Into the crowd on a neon night: four stars and a police helicopter overhead" },
+      { caption: "A 43-degree drift at sunset, with tyre marks and live points" },
       { caption: "A police helicopter in the rain: racing its spotlight to the checkpoint" },
       { caption: "The garage: driver, car, upgrades, missions and the Daily Hunt" },
     ],
