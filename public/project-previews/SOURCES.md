@@ -9,9 +9,9 @@
   `memode.itch.io/raddy`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-24
 - `raddy-map.jpg`: the navigator's paper map and road book, RADDY v0.7.0, 2026-12-18
 - `raddy-stages-mosaic.jpg`, `raddy-banner.png`: RADDY v0.2.0 captures of 2026-12-04 (2×2 stage mosaic, editorial banner)
-- `wheatever-caught.jpg`, `wheatever-truck.jpg`, `wheatever-cuffs.jpg`, `wheatever-paper.jpg`: in-game captures of Wheatever
-  v0.4.0 (Godot 4.7.2, `memode.itch.io/wheatever`) scaled to 1280 px, taken on 2026-12-24: a three-player test game played by
-  bots, and the winning newspaper with example names and numbers
+- `wheatever-bonk.jpg`, `wheatever-moped.jpg`, `wheatever-sack.jpg`, `wheatever-news.jpg`: in-game pictures of Wheatever
+  v0.6.2 (Godot 4.7.2, `memode.itch.io/wheatever`) scaled to 1280 px, posed with the game's own picture tool on 2026-12-26;
+  the names and numbers in the newspaper are examples
 - `trai.png`: live capture from `trai-theta.vercel.app`
 - `mrap.png`: local verified demo capture from `mrap.vercel.app`
 - `merbut-menu.png`, `merbut-titlecard.png`, `merbut-combat.png`: live captures of v3.1.0 at
