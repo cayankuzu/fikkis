@@ -809,16 +809,16 @@ export const projects: Project[] = [
         caption: "Eve dönüş yolu: kamyonun kabini ve yolun sonundaki yüz",
       },
       {
-        src: "/project-previews/mort-butcher.jpg",
-        caption: "İlk gece: karanlıkta üstüne gelen kasap",
+        src: "/project-previews/mort-lamp.jpg",
+        caption: "İlk gece: tek lambanın altında, sırtı dönük bekleyen kasap",
       },
       {
         src: "/project-previews/mort-table.jpg",
         caption: "Morg masası: iş listesi, eski fotoğraf ve alnındaki göz",
       },
       {
-        src: "/project-previews/mort-counter.jpg",
-        caption: "Et pazarı: tezgâhın üstündeki duvardan bakan göz",
+        src: "/project-previews/mort-church.jpg",
+        caption: "Üçüncü gece: koro susunca kıpırdama, kapıdaki rahip sana bakıyor",
       },
     ],
     tone: "red",

@@ -601,9 +601,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     tags: ["Horror", "Surreal", "First-Person"],
     images: [
       { caption: "The road home: the truck's cab and the face at the end of the road" },
-      { caption: "Night one: the butcher coming at you out of the dark" },
+      { caption: "Night one: the butcher with his back to you, under the only lamp" },
       { caption: "The morgue table: the job list, his old photograph and the eye in his forehead" },
-      { caption: "The meat market: the eye that watches from the wall above the counter" },
+      { caption: "Night three: when the choir stops, don't move, the priest in the doorway is watching" },
     ],
   },
   futbox: {
