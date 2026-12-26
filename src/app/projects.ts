@@ -487,7 +487,7 @@ export const projects: Project[] = [
     description:
       "25×25 cm × 1,5 mm serbest kenarlı düz elastik plaka üzerinde 4. mertebe Kirchhoff–Love plaka denklemini (ρh ∂²w/∂t² + D∇⁴w + c ∂w/∂t = F) 266+ Euler–Bernoulli özmoduyla çözen gerçek zamanlı dijital ikiz. Plaka üzerinde hiçbir oluk, 7-segment çubuk veya referans çizgi yoktur: 16 doğal özmod bandından hedefe göre uyarlanan en iyi 8 (veya 10) frekans seçilir ve Minimax-Barrier Adam ters dalga optimizasyonuyla kenar piezolarının karmaşık genlik/faz matrisi hesaplanır. Rakamın içinde yıkıcı girişimle sessiz düğüm vadileri (I ≈ 0) kurulurken, dış alanda I ≥ 0,48 engeli korunarak başıboş kum lekeleri yok edilir. 45.000–85.000 3B balistik kum taneciği yalnızca yerel plaka ivmesini (Γ = a/g > 1) ve şiddet gradyanını (−∇I) hissederek şekli kendiliğinden oluşturur. Arka planı kapatmadan yan yana genişleyen Fizik Laboratuvarı'nda her frekans kanalının şiddeti (%0–%200) ve gerçek Hz değeri ayrı ayrı değiştirilip sıfırlanabilir; 8 seviyeli Akustik Şifre Kırıcı oyunu, 35 adet (?) bilgi balonu, ilkokul düzeyinden 8 hakemli makaleye uzanan iki dilli (TR/EN) rehber ve gerçek 6/8/16 kanallı USB ses kartı + amfi prototipi için Kanal CSV çıktısı içerir.",
     platform: "Web (ES Modülleri, Web Worker, Web Audio API & Canvas 2D)",
-    status: "Canlı Web Sürümü · v1.0",
+    status: "v1.0 · Kaynak kodu açık",
     role: "Akustik plaka fiziği & ters dalga çözücüsü · 3B granüler kum simülasyonu · Web Audio · UI/UX",
     tools: [
       "JavaScript (ES Modules)",
@@ -503,9 +503,6 @@ export const projects: Project[] = [
       "Arka planı karartmadan yan yana genişleyen Fizik Lab: her kanal için bağımsız şiddet (%0–%200) ve Web Worker'da gerçek Kirchhoff–Love Green alanını anında yeniden hesaplayan Hz ince ayarı, tekil (↺) ve toplu sıfırlama",
       "45.000–85.000 3B balistik kum taneciği, canlı çok kanallı Web Audio ses sentezleyici, 8 seviyeli Lorentzian rezonans şifre oyunu, 35 adet (?) açıklama balonu, 8 hakemli kaynaklı iki dilli (TR/EN) basit + bilimsel rehber ve gerçek donanım Kanal CSV/JSON çıktısı",
     ],
-    href: "https://pulse-plus-mu.vercel.app/",
-    ctaLabel: "Simülasyonu Başlat",
-    websiteUrl: "https://pulse-plus-mu.vercel.app/",
     sourceUrl: "https://github.com/cayankuzu/pulse-plus",
     images: [
       {
@@ -1384,34 +1381,25 @@ export const projects: Project[] = [
     category: "web",
     tags: ["Kişisel sistem"],
     title: "Çayan Kuzu CV",
-    hook: "Ekranda ve baskıda aynı kusursuzlukta çalışan, iki dilli canlı özgeçmiş sistemi.",
+    hook: "Ekranda ve kâğıtta aynı içeriği gösteren, iki dilli özgeçmiş sitesi.",
     description:
-      "Tek veri kaynağından beslenen iki sütunlu A4 belge düzeni. Web sayfası, yazdırma çıktısı ve tıklanabilir bağlantıları olan PDF'ler otomatik senkronize edilir; güncellenen projeler ve yeni deneyimler anında hem web'e hem de indirilebilir PDF'lere yansır.",
+      "Web sayfası ve indirilen PDF aynı içerikten üretilir. İlk sayfada profil, deneyim, eğitim, akademik çalışmalar ve yetkinlikler; ikinci sayfada kategorilere ayrılmış projeler yer alır. Her proje buradaki sayfasına bağlanır, kâğıtta bunun yerini karekod tutar.",
     platform: "Responsive web · Print/PDF",
     status: "Canlı · Güncel tutuluyor",
     role: "Bilgi mimarisi · İçerik · UI/UX · Frontend geliştirme",
     tools: ["Next.js", "React", "TypeScript"],
     highlights: [
-      "Koyu kenar çubuğu ve iki sütunlu A4 düzeni; mobilde tek sütuna yeniden kurulan responsive mimari",
-      "Playwright ile doğrulanmış, içerik değiştikçe otomatik derlenen 2 sayfalık TR/EN PDF'ler",
-      "SimuLab, Life of a Photon, UniVerse, beaTTer, Zlip, SoRita ve akademik araştırmaları kapsayan güncel portföy özeti",
+      "Türkçe ve İngilizce, ikişer sayfalık A4 PDF",
+      "İçerik değiştiğinde PDF de yenilenmeden yeni sürüm yayına çıkmaz",
+      "Telefonda tek sütuna, geniş ekranda iki sütuna yerleşen düzen",
     ],
     href: "https://cayankuzucv.vercel.app/",
     ctaLabel: "CV'yi görüntüle",
     sourceUrl: "https://github.com/cayankuzu/cayankuzucv",
     images: [
-      {
-        src: "/project-previews/cayankuzu-cv-v4.png",
-        caption: "Canlı web arayüzü: kenar çubuğu, profil ve güncel deneyim mimarisi",
-      },
-      {
-        src: "/project-previews/cayankuzu-cv-spread-v4.png",
-        caption: "2 sayfalık A4 baskı ve PDF mimarisi: seçili ürünler ve akademik çalışmalar",
-      },
-      {
-        src: "/project-previews/cayankuzu-cv-mobile-v4.png",
-        caption: "Responsive mobil deneyim: tek sütuna yeniden kurulan akış",
-      },
+      { src: "/project-previews/cayankuzu-cv-v5.png", caption: "Masaüstünde ilk ekran" },
+      { src: "/project-previews/cayankuzu-cv-pdf-v5.png", caption: "İki sayfalık A4 PDF" },
+      { src: "/project-previews/cayankuzu-cv-mobile-v5.png", caption: "Telefonda profil ve seçili projeler" },
     ],
     coverPosition: "center top",
     tone: "ink",

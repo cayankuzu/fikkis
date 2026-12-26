@@ -1,22 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, DM_Mono } from "next/font/google";
+import { Bricolage_Grotesque } from "next/font/google";
 import { projects } from "./projects";
 import "./globals.css";
 
-const display = Bricolage_Grotesque({
+const sans = Bricolage_Grotesque({
   variable: "--font-sans",
   subsets: ["latin", "latin-ext"],
+  // Optik boyut ekseni: küçük metin sakin ve okunaklı, büyük başlık karakterli çizilir.
+  axes: ["opsz"],
   display: "swap",
 });
 
-const mono = DM_Mono({
-  variable: "--font-mono",
-  subsets: ["latin", "latin-ext"],
-  weight: ["400", "500"],
-  display: "swap",
-});
-
-const description = `Çayan Kuzu'nun ${projects.length} projelik arşivi: mobil uygulamalar, oyunlar, web deneyimleri, bilim çalışmaları ve bağımsız yayınlar.`;
+const description = `Çayan Kuzu'nun ${projects.length} işi: oyunlar, uygulamalar, bilim simülasyonları ve tasarımlar.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://fikkis.vercel.app"),
@@ -41,7 +36,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0f0f0e",
+  themeColor: "#0b0b0a",
   colorScheme: "dark",
 };
 
@@ -49,7 +44,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="tr" className={`dark ${display.variable} ${mono.variable}`} style={{ colorScheme: "dark" }}>
+    <html lang="tr" className={sans.variable} data-scroll-behavior="smooth">
       <body>{children}</body>
     </html>
   );

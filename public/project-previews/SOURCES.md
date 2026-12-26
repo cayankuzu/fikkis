@@ -104,6 +104,9 @@
   and `atkafasi-stickers-all.webp` all 18 — arrangements of the real captures, not mockups. The
   launch sticker's QR code decodes to `linktr.ee/Atkafasifanzin`. The illustration on page 8 is
   signed by Derin Su (`@theoryofapen`), which the project description credits
+- `cayankuzu-cv-v5.png`, `cayankuzu-cv-pdf-v5.png`, `cayankuzu-cv-mobile-v5.png`: 3200×2000 captures of the
+  redesigned CV site (first screen, two-page PDF without the phone number, phone), generated with
+  `npm run previews` in the CV repository on 2026-12-26
 - `cayankuzu-cv.png`, `cayankuzu-cv-projects.png`: 1040×650 captures of the two-column CV document
   at `cayankuzucv.vercel.app/tr`, re-taken from the live site on 2026-10-12 (the top of the
   document, and the selected projects from Merbut through AtKafası Fanzin into Akademik

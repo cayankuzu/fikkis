@@ -2,33 +2,20 @@
 
 import { useI18n } from "../_lib/i18n";
 
+/** Tek düğme: sitenin öteki dilini gösterir. */
 export function LanguageToggle() {
   const { locale, setLocale } = useI18n();
+  const other = locale === "tr" ? "en" : "tr";
 
   return (
-    <div
+    <button
+      type="button"
       className="langToggle"
-      role="group"
-      aria-label="Dil seçimi / Language selector"
+      lang={other}
+      aria-label={other === "en" ? "Switch to English" : "Türkçeye geç"}
+      onClick={() => setLocale(other)}
     >
-      <button
-        type="button"
-        className={`langBtn${locale === "tr" ? " is-active" : ""}`}
-        aria-pressed={locale === "tr"}
-        onClick={() => setLocale("tr")}
-        title="Türkçe"
-      >
-        TR
-      </button>
-      <button
-        type="button"
-        className={`langBtn${locale === "en" ? " is-active" : ""}`}
-        aria-pressed={locale === "en"}
-        onClick={() => setLocale("en")}
-        title="English"
-      >
-        EN
-      </button>
-    </div>
+      {other.toUpperCase()}
+    </button>
   );
 }

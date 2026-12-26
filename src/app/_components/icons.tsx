@@ -2,6 +2,9 @@ import type { ReactNode } from "react";
 
 type IconProps = { size?: number; className?: string };
 
+/** Simgeler de yazıyla birlikte, ekran genişledikçe büyür. */
+const rem = (size: number) => `${size / 16}rem`;
+
 function Stroke({
   size = 16,
   className,
@@ -10,8 +13,8 @@ function Stroke({
   return (
     <svg
       viewBox="0 0 24 24"
-      width={size}
-      height={size}
+      width={rem(size)}
+      height={rem(size)}
       className={className}
       fill="none"
       stroke="currentColor"
@@ -26,10 +29,11 @@ function Stroke({
   );
 }
 
-export function IconHeart(props: IconProps) {
+export function IconMail(props: IconProps) {
   return (
     <Stroke {...props}>
-      <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z" />
+      <rect x="3" y="5" width="18" height="14" rx="3" />
+      <path d="m4 7.5 8 6 8-6" />
     </Stroke>
   );
 }
@@ -57,8 +61,8 @@ export function IconGithub({ size = 16, className }: IconProps) {
   return (
     <svg
       viewBox="0 0 24 24"
-      width={size}
-      height={size}
+      width={rem(size)}
+      height={rem(size)}
       className={className}
       aria-hidden="true"
       focusable="false"
@@ -141,15 +145,6 @@ export function IconNewgrounds(props: IconProps) {
   );
 }
 
-export function IconMail(props: IconProps) {
-  return (
-    <Stroke {...props}>
-      <rect x="3" y="5" width="18" height="14" rx="2" />
-      <path d="m3 7 9 6 9-6" />
-    </Stroke>
-  );
-}
-
 export function IconArrowUpRight(props: IconProps) {
   return (
     <Stroke {...props}>
@@ -170,14 +165,6 @@ export function IconArrowLeft(props: IconProps) {
   return (
     <Stroke {...props}>
       <path d="M19 12H5M11 6l-6 6 6 6" />
-    </Stroke>
-  );
-}
-
-export function IconArrowDown(props: IconProps) {
-  return (
-    <Stroke {...props}>
-      <path d="M12 5v14M6 13l6 6 6-6" />
     </Stroke>
   );
 }
@@ -223,20 +210,12 @@ export function IconMonitor(props: IconProps) {
   );
 }
 
-export function IconPlay(props: IconProps) {
-  return (
-    <Stroke {...props}>
-      <path d="M7 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L8.5 4.64A1 1 0 0 0 7 5.5z" />
-    </Stroke>
-  );
-}
-
 export function IconApple({ size = 16, className }: IconProps) {
   return (
     <svg
       viewBox="0 0 24 24"
-      width={size}
-      height={size}
+      width={rem(size)}
+      height={rem(size)}
       className={className}
       aria-hidden="true"
       focusable="false"
@@ -345,40 +324,11 @@ export function IconSearch(props: IconProps) {
   );
 }
 
-export function IconGridView(props: IconProps) {
+/** Kapalıyken artı, açıkken çarpı: dönüşü stil dosyası yapar. */
+export function IconPlus(props: IconProps) {
   return (
     <Stroke {...props}>
-      <rect x="3.5" y="3.5" width="7" height="7" rx="1.5" />
-      <rect x="13.5" y="3.5" width="7" height="7" rx="1.5" />
-      <rect x="3.5" y="13.5" width="7" height="7" rx="1.5" />
-      <rect x="13.5" y="13.5" width="7" height="7" rx="1.5" />
-    </Stroke>
-  );
-}
-
-export function IconListView(props: IconProps) {
-  return (
-    <Stroke {...props}>
-      <path d="M9 6h11M9 12h11M9 18h11" />
-      <circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none" />
-      <circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none" />
-      <circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none" />
-    </Stroke>
-  );
-}
-
-export function IconCommand(props: IconProps) {
-  return (
-    <Stroke {...props}>
-      <path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3H6a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
-    </Stroke>
-  );
-}
-
-export function IconSpark(props: IconProps) {
-  return (
-    <Stroke {...props}>
-      <path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8" />
+      <path d="M12 5v14M5 12h14" />
     </Stroke>
   );
 }

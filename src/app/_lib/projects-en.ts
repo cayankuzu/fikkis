@@ -272,7 +272,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "Solves the 4th-order Kirchhoff–Love free-edge thin elastic plate equation (ρh ∂²w/∂t² + D∇⁴w + c ∂w/∂t = F) across 266+ Euler–Bernoulli flexural modes on a 25×25 cm × 1.5 mm flat plate. With zero grooves, 7-segment bars, or reference lines, a 2-stage target-adaptive solver scans 16 natural modal bands to pick the optimal 8 (or 10) frequencies per shape and optimizes complex perimeter piezo amplitudes and phases via Minimax-Barrier Adam gradient descent — carving quiet nodal valleys (I ≈ 0) inside the glyph while enforcing I ≥ 0.48 outside to eliminate stray sand clumps. 45,000–85,000 3D ballistic sand grains respond strictly to local plate acceleration (Γ = a/g > 1) and intensity gradients (−∇I). Includes a non-blocking side-expanding Physics Lab with per-channel manual gain (0%–200%), real-time Kirchhoff–Love Hz retuning, and individual (↺) reset controls, an 8-level Lorentzian resonance cipher game, 35 contextual (?) help popovers, a 5-chapter kid-friendly + academic bilingual (TR/EN) guide with 8 clickable peer-reviewed papers, and real hardware Channel CSV export.",
     platform: "Web (ES Modules, Web Worker, Web Audio API & Canvas 2D)",
-    status: "Live web version · v1.0",
+    status: "v1.0 · Open source code",
     role: "Acoustic plate physics & inverse wave solver · 3D granular sand simulation · Web Audio · UI/UX",
     highlights: [
       "Free-edge Kirchhoff–Love plate solver validated against NASA SP-160 (Leissa, 1969: λ₁,₁ = 13.89 vs. reference 13.49) across 4 materials (Aluminum 6061-T6, Brass C260, Steel 304, Acrylic PMMA)",
@@ -280,7 +280,6 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       "Non-blocking side-expanding Physics Lab: independent per-channel gain (0%–200%) and live Hz tuning that recomputes exact Kirchhoff–Love Green's wavefields in the Web Worker, with individual (↺) and global reset controls",
       "45,000–85,000 3D ballistic sand grains, real-time multi-channel Web Audio synthesizer, 8-level Lorentzian acoustic cipher game, 35 contextual (?) tooltips, bilingual (TR/EN) plain-language + academic guide with 8 peer-reviewed citations, and hardware Channel CSV/JSON export",
     ],
-    ctaLabel: "Launch the simulation",
     tags: ["Acoustic Physics", "Kirchhoff–Love PDE", "Chladni Plate", "Web Audio"],
     images: [
       {
@@ -299,23 +298,23 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   "cayan-kuzu-cv": {
     title: "Çayan Kuzu CV",
-    hook: "Two-column bilingual live curriculum vitae system operating with identical fidelity on screen and print.",
+    hook: "A bilingual CV site that shows the same content on screen and on paper.",
     description:
-      "Two-column A4 document layout fed from a single TypeScript source of truth. Web page, print layout, and clickable-link PDFs sync automatically; updated projects and new experiences immediately reflect across both web and downloadable PDFs.",
+      "The web page and the downloadable PDF are built from the same content. Page one covers profile, experience, education, academic work and skills; page two has projects by category. Each project links to its page here, and a QR code does that job on paper.",
     platform: "Responsive web · Print/PDF",
     status: "Live · Actively maintained",
     role: "Information architecture · Content & copywriting · UI/UX · Frontend engineering",
     highlights: [
-      "Dark sidebar & two-column A4 grid; responsive architecture smartly reconstructed into a single-column flow on mobile",
-      "Automated Playwright-verified 2-page TR/EN PDF builds whenever content changes",
-      "Up-to-date portfolio summary covering SimuLab, Life of a Photon, UniVerse, beaTTer, Zlip, SoRita, and academic research",
+      "Two-page A4 PDFs in Turkish and English",
+      "A new version can't go live until the PDFs match the content",
+      "One column on phones, two on wide screens",
     ],
     ctaLabel: "View CV",
     tags: ["Personal system"],
     images: [
-      { caption: "Live web UI: dark sidebar, profile, and up-to-date experience architecture" },
-      { caption: "2-page A4 print & PDF architecture: selected products and academic research" },
-      { caption: "Responsive mobile experience: streamlined single-column flow" },
+      { caption: "First screen on desktop" },
+      { caption: "Two-page A4 PDF" },
+      { caption: "Profile and selected projects on a phone" },
     ],
   },
   universe: {

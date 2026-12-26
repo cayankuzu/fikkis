@@ -1,9 +1,6 @@
 import type { Project } from "../projects";
-import {
-  categoryTaxonomy,
-  getProjectSubcategory,
-  getSubcategoryDef,
-} from "./project-meta";
+import { getKind } from "./project-kinds";
+import { areas, getPlace, type Area, type Group } from "./taxonomy";
 
 /**
  * Büyük/küçük harf ve Türkçe karakter farkını yok sayar: "Kepçe" ile "kepce" eşleşir.
@@ -23,13 +20,13 @@ export function normalizeForSearch(value: string) {
 type Field = { text: string; weight: number };
 
 function fieldsOf(project: Project): Field[] {
-  const catDef = categoryTaxonomy[project.category];
-  const subDef = getSubcategoryDef(getProjectSubcategory(project));
+  const { area, group } = getPlace(project);
 
   return [
     { text: project.title, weight: 8 },
-    { text: `${subDef.label.tr} ${subDef.label.en} ${subDef.shortLabel.tr}`, weight: 5 },
-    { text: `${catDef.label.tr} ${catDef.label.en}`, weight: 4 },
+    { text: `${getKind(project, "tr")} ${getKind(project, "en")}`, weight: 6 },
+    { text: `${group.title.tr} ${group.title.en}`, weight: 5 },
+    { text: `${area.label.tr} ${area.label.en}`, weight: 4 },
     { text: (project.tags ?? []).join(" "), weight: 4 },
     { text: project.tools.join(" "), weight: 3 },
     { text: project.platform, weight: 2 },
@@ -72,4 +69,29 @@ export function scoreProjects(projects: Project[], query: string) {
   }
 
   return scores;
+}
+
+export type PlaceResult = { area: Area; group: Group | null };
+
+/** "pc" ya da "simülasyon" yazınca o kategorinin kendisi de sonuçlarda çıkar. */
+export function findPlaces(query: string): PlaceResult[] {
+  const tokens = normalizeForSearch(query).split(" ").filter(Boolean);
+  if (tokens.length === 0) return [];
+
+  const hits = (text: string) => {
+    const words = normalizeForSearch(text).split(" ");
+    return tokens.filter((token) => words.some((word) => word.startsWith(token))).length;
+  };
+
+  return areas.flatMap((area) => {
+    const areaText = `${area.label.tr} ${area.label.en}`;
+    const groups = area.groups.filter((group) => {
+      const groupText = `${group.title.tr} ${group.title.en}`;
+      return hits(groupText) > 0 && hits(`${groupText} ${areaText}`) === tokens.length;
+    });
+    return [
+      ...(hits(areaText) === tokens.length ? [{ area, group: null }] : []),
+      ...groups.map((group) => ({ area, group })),
+    ];
+  });
 }

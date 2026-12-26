@@ -1,43 +1,70 @@
 # fikkis
 
-fikkis, Çayan Kuzu'nun kişisel proje arşividir: mobil uygulamalar, oyunlar, web deneyimleri, bilim çalışmaları, tasarım işleri ve bağımsız yayınlar tek bir sayfada.
+fikkis, Çayan Kuzu'nun kişisel sitesidir: oyunlar, uygulamalar, bilim çalışmaları ve tasarım işleri.
 
-## Nasıl çalışır
+## Yapı
 
-- **Kartlar** kısa ve taranabilir: kapak görseli, alan, durum, tek cümlelik vaat ve platform. Üzerine gelince oynanış videosu oynar ya da görseller döner; mobil uygulamalar yan yana ekranlarla gösterilir.
-- **Detay paneli** bir karta tıklayınca açılır: açıklamalı görsel galerisi, proje özeti, öne çıkanlar, rol/durum/platform/araçlar ve bağlantılar. Her projenin paylaşılabilir bir adresi vardır (`/#proje-<id>`); tarayıcının geri tuşu paneli kapatır.
+Site **tek sayfadır**. Basılan her şey olduğu yerde açılır, aynı yere basınca kapanır; CV, oyun ve mağaza gibi dış adresler yeni sekmede açılır.
+
+| Sıra | Bölüm | Adres |
+| --- | --- | --- |
+| 1 | Açılış: kara delik ve tek cümle | `/` |
+| 2 | CV kartı (başa tutturulmuş, CV sitesine götürür) | `/#cv` |
+| 3 | Seçilmiş altı iş | `/#projeler` |
+| 4 | Kategoriler: Oyunlar, Uygulamalar, Bilim, Tasarım | `/#oyunlar`, `/#oyunlar/pc` … |
+| 5 | İletişim: Profesyonel, Oyunlar, Video ve topluluk | `/#iletisim` |
+
+Dokümanlar (`/dokuman/<slug>`) yeni sekmede açılır.
+
+- **Her işin tek bir yeri vardır:** bir kategori ve onun içinde bir alt kategori. Oyunlar ve uygulamalar nerede açıldığına göre (PC, mobil, web), bilim ve tasarım işin türüne göre ayrılır.
+- **Seçilmiş işler ayrı bir kategori değildir.** Sayfanın başında gösterilen altı iş, kendi alt kategorisinde de durur.
+- **Bir işin ayrıntısı** kartının hemen altında açılır; aynı anda tek iş açıktır. Her işin paylaşılabilir bir adresi vardır (`/#proje-<id>`); geri tuşu, `Esc` ya da karta yeniden basmak ayrıntıyı kapatır.
+- **CV ayrı bir sitedir** ([cayankuzucv.vercel.app](https://cayankuzucv.vercel.app/)); burada yalnızca kartı durur ve bütün CV düğmeleri oraya gider. Yerelde başka bir adres denemek için `.env.development.local` içine `NEXT_PUBLIC_CV_URL` yaz.
+- **Açılıştaki kara delik** ekran kartında canlı hesaplanır (Schwarzschild uzayında ışın izleme) ve bakış açısı fareyi izler. WebGL yoksa yerinde bir ışıma kalır; azaltılmış hareket tercihinde durağan çizilir.
+- **Ölçüler ekranla büyür:** boyutlar `rem` ile yazılır, kök yazı boyutu genişliğe göre 16–28 piksel arasında değişir. Yeni stil eklerken `px` yerine `rem` kullan.
+- **Arama** `/` ya da `Ctrl/⌘ K` ile açılır. Kategorileri, alt kategorileri ve işleri bulur, sayfadaki yerini açar; büyük/küçük harf ve Türkçe karakter farkı gözetmez ("kepce" → "Kepçe").
 - **Masaüstü deneyimleri** dar ekranlı ya da dokunmatik cihazlarda engellenmez; bağlantıyı kopyalama ve "yine de aç" seçenekleri sunulur.
-- **"Tümü" görünümü** iki gruptan oluşur: `featured: true` işaretli öne çıkan çalışmalar ve arşiv (oyunlar, deneyler, bilim, tasarım). Sıralama `src/app/_lib/project-meta.ts` içindeki `arrangeProjects` fonksiyonundadır.
-- **Filtreler** her alandaki proje sayısını gösterir; masaüstünde tek satır, 720 px altındaki ekranlarda kaydırma gerektirmeyen iki satırlık ızgaradır. Hero istatistikleri (proje, oyun, mobil uygulama) `src/app/projects.ts` verisinden otomatik hesaplanır.
-- **Arama** filtrelerle aynı yapışkan çubuktadır: masaüstünde sağda hep açık, telefonda filtre ızgarasındaki "Ara" düğmesiyle açılır; `/` tuşu aramaya odaklanır, `Esc` temizler. Başlık, etiket, araç, platform ve açıklamada büyük/küçük harf ve Türkçe karakter farkı gözetmeden arar ("kepce" → "Kepçe"); başlık eşleşmeleri öne çıkar ve filtre sayıları sonuca göre güncellenir (`src/app/_lib/search.ts`).
-- **Mağaza bağlantıları** detay panelinde ilk sırada durur. Henüz yayımlanmamış mağaza sürümleri `upcomingStores: ["Google Play"]` gibi işaretlenir ve tıklanamaz "Çok yakında" rozeti olarak görünür.
-- **Telefon ve masaüstü aynı yapıyı kullanır:** gezinme menüsü, kartlardaki hızlı bağlantı ve bölüm düzeni her ekranda bulunur; yalnızca yerleşim ekrana göre yeniden kurulur.
-- **Dokümanlar** (`/dokuman/<slug>`) masaüstünde tarayıcının PDF görüntüleyicisiyle açılır; PDF'i sayfa içinde gösteremeyen mobil tarayıcılarda önizleme görseli ve "PDF'i aç" düğmesi görünür.
-- Açık/koyu tema, azaltılmış hareket tercihi, klavye erişimi ve ekran okuyucu etiketleri desteklenir.
+- **Mağaza bağlantıları:** henüz yayımlanmamış sürümler `upcomingStores: ["Google Play"]` ile işaretlenir ve tıklanamaz "Yakında" olarak görünür.
+- Site koyu temalıdır. Azaltılmış hareket tercihi, klavye erişimi ve ekran okuyucu etiketleri desteklenir.
 
-## Yeni proje eklemek
+## Dosyalar
 
-`src/app/projects.ts` içindeki diziye bir nesne ekle. İlk görsel kart kapağıdır; her görselin bir açıklaması (`caption`) olmalıdır.
+- `src/app/projects.ts`: işlerin Türkçe verisi
+- `src/app/_lib/projects-en.ts`: aynı verinin İngilizcesi
+- `src/app/_lib/taxonomy.ts`: kategoriler, alt kategoriler, sıralama ve seçilmiş işler (`featuredIds`)
+- `src/app/_lib/cv.ts`: CV sitesinin adresleri
+- `src/app/_lib/page-state.ts`: neyin açık olduğu ve adres çubuğu
+- `src/app/_lib/project-kinds.ts`: kartta başlığın altındaki tek satır
+- `src/app/_components/BlackHole.tsx`: açılıştaki kara delik
+- `src/app/_lib/i18n.tsx`: arayüz metinleri (TR/EN)
 
-```ts
-{
-  id: "yeni-proje",
-  category: "web", // web | mobile | game | science | design | content
-  featured: true, // isteğe bağlı: "Öne çıkan çalışmalar" grubunda gösterilir
-  title: "Yeni Proje",
-  hook: "Kartta görünen tek cümle.",
-  description: "Detay panelindeki özet.",
-  platform: "Responsive web",
-  status: "Canlı", // "Canlı", "yayında", "Satışta" → yeşil; "Geliştiriliyor" → turuncu
-  role: "Ürün tasarımı · Frontend",
-  tools: ["Next.js", "TypeScript"],
-  highlights: ["Birinci öne çıkan", "İkinci öne çıkan"],
-  href: "https://…",
-  images: [{ src: "/project-previews/yeni-proje.png", caption: "Ana ekran" }],
-  video: "/project-previews/videos/yeni-proje.mp4", // isteğe bağlı
-  tone: "blue",
-}
-```
+## Yeni iş eklemek
+
+1. `src/app/projects.ts` içindeki diziye bir nesne ekle. İlk görsel kart kapağıdır; her görselin bir açıklaması (`caption`) olmalıdır.
+
+   ```ts
+   {
+     id: "yeni-proje",
+     category: "web", // web | mobile | game | science | design
+     title: "Yeni Proje",
+     hook: "Ayrıntının başındaki tek cümle.",
+     description: "“Proje hakkında” altındaki özet.",
+     platform: "Responsive web",
+     status: "Canlı",
+     role: "Ürün tasarımı · Frontend",
+     tools: ["Next.js", "TypeScript"],
+     highlights: ["Birinci öne çıkan", "İkinci öne çıkan"],
+     href: "https://…",
+     images: [{ src: "/project-previews/yeni-proje.png", caption: "Ana ekran" }],
+     video: "/project-previews/videos/yeni-proje.mp4", // isteğe bağlı
+     tone: "blue",
+   }
+   ```
+
+2. İngilizcesini `projects-en.ts` dosyasına ekle.
+3. `taxonomy.ts` içinde `id` değerini **tek bir** alt kategorinin `projects` listesine, durması gereken sıraya yaz. Yazmazsan iş kaybolmaz; yeri verisinden tahmin edilir ve alt kategorinin sonuna eklenir.
+4. `project-kinds.ts` dosyasına kısa bir "bu ne?" satırı ekle.
+5. Seçilmiş işlerde de görünsün istiyorsan `featuredIds` listesine ekle; liste altı iş olarak düşünülmüştür.
 
 ## Yerel geliştirme
 

@@ -25,13 +25,12 @@ export default async function DocumentPage({ params }: DocumentPageProps) {
 
   if (!document) notFound();
 
-
   return (
     <main className="docPage">
       <header className="docHeader">
-        <Link className="docBack" href="/#projeler">
+        <Link className="docBack" href="/#bilim/arastirma">
           <IconArrowLeft size={16} />
-          <span>fikkis&apos;e dön</span>
+          <span>Araştırmalara dön</span>
         </Link>
         <div className="docTitle">
           <h1>{document.title}</h1>

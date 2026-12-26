@@ -1,11 +1,11 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { usePrefersReducedMotion } from "../_lib/browser";
 import { useI18n, type Locale } from "../_lib/i18n";
 import type { Project } from "../projects";
-import { IconChevronLeft, IconChevronRight, IconPlay } from "./icons";
+import { IconChevronLeft, IconChevronRight } from "./icons";
 
 type MediaItem =
   | { kind: "image"; src: string; caption: string }
@@ -57,28 +57,8 @@ export function MediaViewer({ project }: { project: Project }) {
   const reducedMotion = usePrefersReducedMotion();
   const items = buildItems(project, locale);
   const [index, setIndex] = useState(0);
-  const figureRef = useRef<HTMLElement>(null);
-  const thumbsRef = useRef<HTMLDivElement>(null);
   const item = items[index] ?? items[0];
   const hasMany = items.length > 1;
-
-  // Ok veya klavyeyle ilerleyince seçili küçük resim şeritte görünür kalsın.
-  // Yalnız şerit yatay kaydırılır; panel ve sayfa yerinden oynamaz.
-  useEffect(() => {
-    const strip = thumbsRef.current;
-    const thumb = strip?.children[index];
-    if (!strip || !(thumb instanceof HTMLElement)) return;
-
-    const stripBox = strip.getBoundingClientRect();
-    const thumbBox = thumb.getBoundingClientRect();
-    const behavior = reducedMotion ? "auto" : "smooth";
-
-    if (thumbBox.left < stripBox.left) {
-      strip.scrollBy({ left: thumbBox.left - stripBox.left - 8, behavior });
-    } else if (thumbBox.right > stripBox.right) {
-      strip.scrollBy({ left: thumbBox.right - stripBox.right + 8, behavior });
-    }
-  }, [index, reducedMotion]);
 
   const go = (step: number) => {
     setIndex((current) => (current + step + items.length) % items.length);
@@ -90,8 +70,7 @@ export function MediaViewer({ project }: { project: Project }) {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.altKey || event.metaKey) return;
       if (event.target instanceof HTMLVideoElement) return;
-      // Panel kapanış animasyonundayken ya da kapalıyken tuşları yok say.
-      if (!figureRef.current?.closest("dialog")?.open) return;
+      if (document.querySelector("dialog[open]")) return;
 
       if (event.key === "ArrowRight") {
         setIndex((current) => (current + 1) % items.length);
@@ -107,7 +86,7 @@ export function MediaViewer({ project }: { project: Project }) {
   if (!item) return null;
 
   return (
-    <figure ref={figureRef} className={`viewer tone-${project.tone}`}>
+    <figure className="viewer">
       <div className="viewerStage">
         {item.kind === "video" ? (
           <video
@@ -129,7 +108,7 @@ export function MediaViewer({ project }: { project: Project }) {
             src={item.src}
             alt={`${project.title}: ${item.caption}`}
             fill
-            sizes="(max-width: 900px) 100vw, 860px"
+            sizes="(max-width: 860px) 100vw, 55vw"
             loading="eager"
           />
         )}
@@ -160,37 +139,10 @@ export function MediaViewer({ project }: { project: Project }) {
         <span>{item.caption}</span>
         {hasMany ? (
           <span className="viewerCount" aria-hidden="true">
-            {String(index + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}
+            {index + 1} / {items.length}
           </span>
         ) : null}
       </figcaption>
-
-      {hasMany ? (
-        <div ref={thumbsRef} className="viewerThumbs" aria-label={locale === "en" ? "Media gallery" : "Görseller"}>
-          {items.map((thumb, thumbIndex) => (
-            <button
-              key={thumb.src}
-              type="button"
-              className="viewerThumb"
-              aria-label={locale === "en" ? `Slide ${thumbIndex + 1}: ${thumb.caption}` : `${thumbIndex + 1}. görsel: ${thumb.caption}`}
-              aria-current={thumbIndex === index ? "true" : undefined}
-              onClick={() => setIndex(thumbIndex)}
-            >
-              <Image
-                src={thumb.kind === "video" ? thumb.poster : thumb.src}
-                alt=""
-                fill
-                sizes="96px"
-              />
-              {thumb.kind === "video" ? (
-                <span className="viewerThumbPlay">
-                  <IconPlay size={12} />
-                </span>
-              ) : null}
-            </button>
-          ))}
-        </div>
-      ) : null}
     </figure>
   );
 }

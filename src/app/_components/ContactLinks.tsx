@@ -17,7 +17,7 @@ import {
 } from "./icons";
 
 export const contactEmail = "cayankuzu.0@gmail.com";
-export const linkedInUrl = "https://www.linkedin.com/in/%C3%A7ayan-kuzu-b774532a9/";
+const linkedInUrl = "https://www.linkedin.com/in/%C3%A7ayan-kuzu-b774532a9/";
 
 type ContactLink = {
   label: string;
@@ -32,7 +32,7 @@ type ContactGroup = {
 };
 
 /** İletişim bağlantıları ziyaretçinin aradığı şeye göre üç grupta durur. */
-export const contactGroups: ContactGroup[] = [
+const contactGroups: ContactGroup[] = [
   {
     id: "work",
     links: [
@@ -65,15 +65,15 @@ export const contactGroups: ContactGroup[] = [
   },
 ];
 
-export function ContactLinks({ className }: { className?: string }) {
+export function ContactLinks() {
   const { t } = useI18n();
 
   return (
-    <div className={className}>
+    <div className="contactGroups">
       {contactGroups.map((group) => (
-        <section key={group.id} className="contactGroup" aria-labelledby={`contact-group-${group.id}`}>
-          <h3 className="contactGroupTitle" id={`contact-group-${group.id}`}>
-            {t.footerSection.groups[group.id]}
+        <section key={group.id} aria-labelledby={`contact-group-${group.id}`}>
+          <h3 id={`contact-group-${group.id}`}>
+            {t.footer.groups[group.id]}
           </h3>
           <ul className="contactList">
             {group.links.map((link) => (
