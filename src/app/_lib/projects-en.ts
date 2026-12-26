@@ -750,9 +750,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     ],
   },
   parking: {
-    hook: "One player tows the trailer, everyone else tries to park on it while it moves. The rest is chaos.",
+    hook: "Park on a moving trailer, get catapulted off, park again. The rest is chaos.",
     description:
-      "An online parking derby born from the real \"King of the Hill Trailer Race\" at American short tracks. Each round one player drives the hauler while the rest climb the ramp and try to stay on the moving trailer's deck for 3 seconds; the first park doesn't end the round, everyone races for 1st, 2nd and 3rd, and when time runs out the race goes into overtime (-0:01, -0:02…). Alone, or when a room has empty places, computer rivals chase, ram and park. Real 3D car models, tyre physics on every wheel (wheelspin, lock-ups, drifts; switchable ABS, traction and stability control), damage that changes how the car drives (crumpled bodywork, a weakening engine, failing suspension, wheels that come off), a cockpit with live mirrors, proximity voice chat that comes from the talker's car, and KORNA FM with 142 songs, playing from a boombox in the garage and on every track that gets louder as you get close. Every day everyone plays the same event in the same car on its own world board (Today's Challenge). 2–16 players meet online with a six-character room code; the full version on itch.io for Windows ($3.33 or more) gets signed (RSA) updates inside the game.",
+      "An online parking derby born from the real \"King of the Hill Trailer Race\" at American short tracks. Each round one player drives the hauler while the rest climb the ramp and try to stay on the moving trailer's deck until the lock fills. A park scores, then the catapult under the deck throws the car into the sky and its driver tries again; the most parks in two minutes takes the round, and parks in the last 20 seconds count double. The hauler can pull the catapult's lever by hand, and a turbo that fills by sliding, flying and hitting helps you catch the trailer or ram a door. Alone, or when a room has empty places, computer rivals chase, ram and park. Real 3D car models, tyre physics on every wheel (wheelspin, lock-ups, drifts; switchable ABS, traction and stability control), damage that changes how the car drives (crumpled bodywork, a weakening engine, failing suspension, wheels that come off), a cockpit with live mirrors, proximity voice chat that comes from the talker's car, and KORNA FM with 142 songs, playing from a boombox in the garage and on every track that gets louder as you get close. Every day everyone plays the same event in the same car on its own world board (Today's Challenge). 2–16 players meet online with a six-character room code; the full version on itch.io for Windows ($3.33 or more) gets signed (RSA) updates inside the game.",
     role: "Independent game design · Vehicle physics, damage and online networking",
     highlights: [
       "Tyre physics on every wheel, damage that changes the driving, a cockpit with live mirrors, photographed skies, and Blender-made grandstands and light towers at 7 venues (OVALanche, Figure H8, RUST IN PEACE, DOCK AND ROLL harbour, snowy SNOW WAY OUT, ROCK BOTTOM quarry, BOWLDOZER)",
@@ -760,7 +760,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       "Bodywork that crumples where it is hit and parts that tear off, the LAST MAN RUSTING derby mode, SCRAPPY HOUR and CRASH COURSE events, computer rivals, a 6-cup career with a boss in every cup, world leaderboards and a fresh Today's Challenge every day; every car is open from the start",
     ],
     platform: "Windows (itch.io) · Online 2–16 players",
-    status: "Live · v0.23 · Full version $3.33+",
+    status: "Live · v0.24 · Full version $3.33+",
     images: [
       { caption: "OVALanche Speedway: the moving ramp trailer and the derby track" },
       { caption: "Figure H8 Fairgrounds: a sunset dirt track and cross-traffic chaos" },
