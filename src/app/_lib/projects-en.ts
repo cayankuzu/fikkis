@@ -610,12 +610,12 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "FUTBOX",
     hook: "Football where you can punch: fill the fire bar, launch a rival into the net. It counts.",
     description:
-      "First-person football, but everyone wears boxing gloves. 3v3, 90 seconds, no fouls. Every punch that lands fills the fire bar, and when it is full you can hit the ball for a flaming shot, or hit a player and watch them fly: in the net, it is a goal. Three punches in a row send a rival flying, and a well-timed punch sends a burning ball back. For the last 15 seconds everyone's fire bar fills fast. On a draw the keepers leave and the first goal ends the match; every win makes the next rivals stronger. Press PLAY and you are on the pitch: nothing to unlock, nothing to study. To play with friends, create a room and send the 6-letter code: up to 8 players, bots fill the empty places, voice chat included. Six pitches, and a radio by the pitch with 290+ absurd Turkish songs that changes the song when you punch it. Keyboard and mouse or gamepad, in English and Turkish. On itch.io for Windows: the full game at $3.33 or more.",
+      "First-person football, but everyone wears boxing gloves. 3v3, 90 seconds, no fouls. Every punch that lands fills the fire bar, and when it is full you can hit the ball for a flaming shot, or hit a player and watch them fly: in the net, it is a goal. When your punch would send a rival into the net, the goal posts light up: hit now. Three punches in a row send a rival flying, and a well-timed punch sends a burning ball back. For the last 15 seconds everyone's fire bar fills fast. On a draw the keepers leave and the first goal ends the match; every win makes the next rivals stronger. Press PLAY and you are on the pitch: nothing to unlock, nothing to study. To play with friends, create a room and send the 6-letter code: up to 8 players, bots fill the empty places, voice chat included. Six pitches, and a radio by the pitch with 290+ absurd Turkish songs that changes the song when you punch it. Keyboard and mouse or gamepad, in English and Turkish. On itch.io for Windows: the full game at $3.33 or more.",
     platform: "Windows PC · Single player and online (up to 8 players)",
-    status: "Out now · v0.19.0 · Full version $3.33+",
+    status: "Out now · v0.20.0 · Full version $3.33+",
     role: "Independent game design · First-person football and boxing, bot AI, online rooms",
     highlights: [
-      "Man goal: a rival launched into the net by a flaming punch counts; a match lasts 90 seconds",
+      "Man goal: punch when the posts light up; a rival launched into the net by a flaming punch counts; a match lasts 90 seconds",
       "Impact: punches land on the face, knocked-out rivals go limp, full shots hit with weight",
       "Online rooms with a 6-letter code: up to 8 players, bots fill the empty places, and the match goes on if the host leaves",
       "Win streak: every win makes the next rivals stronger",
