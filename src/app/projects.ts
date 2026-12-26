@@ -129,7 +129,7 @@ export const projects: Project[] = [
     description:
       "Pencerelerinin üstünde ya da yalnızca masaüstünde yaşayan 32-bit piksel kedi veya köpek. Hazır Kedi (Mırmır) ya da Köpek (Pati) ile başla, tek tıkla masaüstüne bırak: gezer, uyur, oynar, acıkır, yaramazlık yapar ve sana hediye kutuları getirir. Üzerine gelince ihtiyaçlarını görürsün, tıklayınca mama, su, top, lazer, yumak ya da yatak bırakırsın; tutup fırlatabilirsin. Tam sürümde kendi hayvanını oluşturursun: Kurulum sekmesinden promptu kopyala, fotoğrafınla Gemini ya da ChatGPT'ye ver, çıkan çizimi bırak. Pichsel zemini temizler, kareleri keser ve bütün hareketleri kaydetmeden önce oynatır. Kayıt yok, API ücreti yok. itch.io'da tarayıcıda oynanan ücretsiz web sürümü ve Windows ile macOS için 3.33 $ ve üzeri tam sürüm var; tam sürüm uygulamanın içinden imzalı güncellemeler alır.",
     platform: "Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Canlı · v1.5.1 · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
+    status: "Canlı · v1.5.2 · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
     role: "Konsept · Electron şeffaf overlay & OTA · 2D sprite slicer · Fizik/davranış motoru · UI/UX",
     tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "İmzalı OTA"],
     highlights: [
