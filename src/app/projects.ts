@@ -106,6 +106,9 @@ export const MORT_ITCH_URL = "https://memode.itch.io/mort";
 /** RADDY'nin itch.io sayfası: tam Windows x64 PC sürümü, 3.33 $ ve üzeri. */
 export const RADDY_ITCH_URL = "https://memode.itch.io/raddy";
 
+/** Speak To Me'nin itch.io sayfası: tam Windows PC sürümü, 3.33 $ ve üzeri. */
+export const SPEAK_TO_ME_ITCH_URL = "https://memode.itch.io/speak-to-me";
+
 /** FUTBOX'un itch.io sayfası: tam Windows PC sürümü, 3.33 $ ve üzeri. */
 export const FUTBOX_ITCH_URL = "https://memode.itch.io/futbox";
 
@@ -744,6 +747,34 @@ export const projects: Project[] = [
     ],
     video: "/project-previews/videos/bibish-gameplay.mp4",
     tone: "lime",
+  },
+  {
+    id: "speak-to-me",
+    category: "game",
+    desktopOnly: true,
+    title: "Speak To Me",
+    hook: "Ziyaretçi bir cümle söyler, sen aynısını onun aksanıyla söylersin. Tutturamazsan oda kırmızıya döner.",
+    description:
+      "Tek başına ya da çevrimiçi üç kişiye kadar oynanan sesli komedi oyunu. Ziyaretçi 4 numaralı odaya girer, oturur ve İngilizce bir cümle söyler; aynı cümleyi mikrofona onun aksanıyla söylersin. Oyun hem kelimeleri hem aksanı dinler: doğruysa yeşil ışık yanar, yanlışsa oda kıpkırmızı olur, ziyaretçi ellerini havaya kaldırır, sana bir laf eder ve yeniden denersin. Hangi aksana benzediğini de söyler. 20 aksandan 40 ziyaretçi var; her birinin yüzü, sesi ve lafları ayrı. Bazıları kılık değiştirir: şapkaya değil sese güven. Oda kodu göndererek arkadaşlarını çağırırsın, sesli sohbet oyunun içindedir. Vardiyanın sonunda en iyi ve en kötü denemen herkese dinletilir. Konuşma kontrolü oyuncunun kendi bilgisayarında, internetsiz çalışır. Arayüz Türkçe ve İngilizce. itch.io'da 3.33 $ ve üzeri.",
+    platform: "Windows PC · Çevrimiçi 1–3 oyuncu · Mikrofon gerekir",
+    status: "Yayında · v1.1.0 · 3.33 $+",
+    role: "Bağımsız oyun tasarımı · Konuşma ve aksan tanıma, 3B karakterler ve çevrimiçi ağ",
+    tools: ["Godot 4.7.2", "GDScript", "Python", "Whisper", "wav2vec2", "ONNX Runtime", "Cloudflare Workers"],
+    highlights: [
+      "Kelimeleri ve aksanı ayrı ayrı dinleyen, internetsiz çalışan konuşma motoru: 20 aksan, yaklaşık bir saniyede karar",
+      "Konuşurken ağzı oynayan, kızan, sevinen ve laf atan 40 ziyaretçi; bazıları kılık değiştirir",
+      "Oda koduyla üç kişiye kadar çevrimiçi oyun, oyun içi sesli sohbet ve vardiya sonunda dinletilen en iyi ve en kötü deneme",
+    ],
+    href: SPEAK_TO_ME_ITCH_URL,
+    ctaLabel: "itch.io'da aç",
+    purchase: { href: SPEAK_TO_ME_ITCH_URL, label: "Satın al (3.33 $+)", store: "itch.io" },
+    images: [
+      { src: "/project-previews/speak-to-me-fail.jpg", caption: "Olmadı: oda kırmızıya döner, Marco ellerini havaya kaldırır" },
+      { src: "/project-previews/speak-to-me-pass.jpg", caption: "Oldu: yeşil ışık ve Anya'dan bir beğeni" },
+      { src: "/project-previews/speak-to-me-line.jpg", caption: "Sıra sende: aynı cümleyi onun aksanıyla söyle" },
+      { src: "/project-previews/speak-to-me-slippers.jpg", caption: "Kerem'in anneannesi de duydu, terlik geliyor" },
+    ],
+    tone: "red",
   },
   {
     id: "raddy",

@@ -582,6 +582,28 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       { caption: "Outpost skirmish and live leaderboard" },
     ],
   },
+  "speak-to-me": {
+    title: "Speak To Me",
+    hook: "A visitor says a line, you say it back in their accent. Miss it and the whole room turns red.",
+    description:
+      "A voice comedy for one player, or up to three online. A visitor walks into Room 4, sits down and says a line in English; you say the same line into the microphone in their accent. The game listens to both the words and the accent: get it right and the light goes green, get it wrong and the room turns red, the visitor throws their hands up, tells you what they think and you try again. It also tells you which accent you sounded like. There are 40 visitors from 20 places, each with their own face, voice and lines. Some come in disguise: trust the voice, not the hat. Send friends a room code to play together, with voice chat built in. At the end of the shift your best and worst takes are played back to everyone. The speech check runs offline on the player's own computer. The interface is in Turkish and English. $3.33 or more on itch.io.",
+    platform: "Windows PC · Online for 1–3 players · Microphone needed",
+    status: "Live · v1.1.0 · $3.33+",
+    role: "Independent game design · Speech and accent recognition, 3D characters and online play",
+    highlights: [
+      "A speech engine that judges words and accent separately and works offline: 20 accents, a verdict in about a second",
+      "40 visitors whose mouths move as they talk and who get angry, cheer and heckle; some come in disguise",
+      "Online play for up to three with a room code, built-in voice chat, and your best and worst takes played back after the shift",
+    ],
+    ctaLabel: "Open on itch.io",
+    purchase: { href: "https://memode.itch.io/speak-to-me", label: "Buy ($3.33+)", store: "itch.io" },
+    images: [
+      { caption: "Nope: the room turns red and Marco throws his hands up" },
+      { caption: "Yes: a green light and a thumbs up from Anya" },
+      { caption: "Your turn: say the same line in their accent" },
+      { caption: "Kerem's grandmother heard it too, and the slippers are coming" },
+    ],
+  },
   raddy: {
     title: "RADDY",
     hook: "One drives, one reads the map. Rival crews and real two-way traffic on narrow rally roads, and a new road every day.",

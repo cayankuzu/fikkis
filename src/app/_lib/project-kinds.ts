@@ -10,6 +10,7 @@ const kinds: Record<string, Text> = {
   "floor-13": { tr: "Asansörde geçen korku oyunu", en: "Horror game set in a lift" },
   "whats-in-the-box": { tr: "333.333 kutuda para arama oyunu", en: "Find the money in 333,333 boxes" },
   stresst: { tr: "3 dakikalık ortalığı dağıtma oyunu", en: "Three-minute destruction game" },
+  "speak-to-me": { tr: "Aksan taklidi oyunu", en: "Accent imitation game" },
   wheatever: { tr: "1–3 kişilik buğday soygunu", en: "Wheat heist for one to three players" },
   parking: { tr: "Hareketli römorka park yarışı", en: "Race to park on a moving trailer" },
   "trophe-as-cat": { tr: "Şehri dağıtan kedi oyunu", en: "A cat wrecks a whole city" },

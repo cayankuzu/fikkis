@@ -67,6 +67,7 @@ export const areas: Area[] = [
           "floor-13",
           "whats-in-the-box",
           "stresst",
+          "speak-to-me",
           "wheatever",
           "parking",
           "trophe-as-cat",
