@@ -924,13 +924,13 @@ export const projects: Project[] = [
     title: "What's in the box?",
     hook: "333.333 kapalı ayakkabı kutusu. Birinde 128 milyar dolar var; ötekilerde ne olduğunu açmadan bilemezsin.",
     description:
-      "Tek tuşlu, kısa bir birinci şahıs komedi; biraz da korkutur. Loş bir depoda 333.333 kapalı ayakkabı kutusundan bir yığın var ve yapacağın tek şey vurmak. Yumrukla başlarsın; kutu açtıkça elindeki güç kendiliğinden büyür: çekiç, balta, altın terlik, bomba, kutulardan bir tornado ve en sonunda bir kara delik. Kutular biner biner uçar, yığın açtığın her deliğe kum gibi akar. İçlerinden tek terlikten file kadar saçma sapan 3D nesneler, hayvanlar, yığından fırlayan devler ve arada kısa bir korku çıkar (12 fobi türünün her biri kapatılabilir). Kutulardan birinde, her turda başka birinde, 128 milyar dolar oyun parası var; bulunca süre durur ve en iyi süren saklanır. Masadaki radyo stüdyonun Suno ile yapılmış 142 şarkısını çalar. Windows için itch.io'da tam sürüm 3.33 $ ve üzeri. Geliştirmesi Aralık 2026'da sona erdi; 0.5.0 son sürüm.",
+      "Tek tuşlu, kısa bir birinci şahıs korku komedisi. Loş bir depoda 333.333 kapalı ayakkabı kutusundan bir yığın var ve yapacağın tek şey vurmak. Yumrukla başlarsın; kutu açtıkça elindeki güç kendiliğinden büyür: çekiç, balta, altın terlik, bomba, kutulardan bir tornado, kara delik ve en sonunda tavandan inen, kamyon kadar anne terliği. Kutular biner biner uçar, yığın açtığın her deliğe kum gibi akar. İçlerinden tek terlikten file kadar saçma sapan 3D nesneler, hayvanlar ve devler çıkar; bazı kutular ayakkabılarını giyip kaçar. Dakikada iki kez de radyo susar ve korku kendi koluna gelir: örümcekler, kırkayak, kurtçuklar, iğne, dolanan bir piton, deride açılan delikler. Aynı tuşla silkeleyip atarsan beş saniye coşarsın; 12 korku türünün her biri kapatılabilir. Kutulardan birinde, her turda başka birinde, 128 milyar dolar oyun parası var; bulunca süre durur ve en iyi süren saklanır. Masadaki radyo stüdyonun Suno ile yapılmış 142 şarkısını çalar. Fobisi olanı gerçekten rahatsız etmek için yapıldı; 18 yaş ve üzeri. Windows için itch.io'da tam sürüm 3.33 $ ve üzeri.",
     platform: "Windows (itch.io) · Tek oyunculu",
-    status: "Geliştirme sona erdi · v0.5.0 · Tam sürüm 3.33 $+",
-    role: "Bağımsız oyun tasarımı · Fizik, yıkım ve sürpriz sistemleri",
+    status: "Yayında · v0.7.0 · Tam sürüm 3.33 $+",
+    role: "Bağımsız oyun tasarımı · Fizik, yıkım ve korku sistemleri",
     tools: ["Godot 4.7.2", "GDScript", "Jolt Physics"],
     highlights: [
-      "Tek tuş, tek hedef: yumruktan kara deliğe kendiliğinden büyüyen yedi güç; öğretmeye gerek yok",
+      "Tek tuş, tek hedef: yumruktan anne terliğine kendiliğinden büyüyen sekiz güç; öğretmeye gerek yok",
       "Aynı anda yüzlerce uçan kutu ve kum gibi akan 333.333 kutuluk yığın; 142 özgün şarkılı 3D sesli radyo",
       "Low'dan Ultra'ya grafik ayarları, eski bilgisayarlar için OpenGL; oyunun içinden imzalı otomatik güncelleme",
     ],
@@ -938,7 +938,7 @@ export const projects: Project[] = [
     ctaLabel: "itch.io'da aç",
     purchase: { href: WHATS_IN_THE_BOX_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     downloadStatus:
-      "Tam sürüm · Windows · 3.33 $ ve üzeri: 333.333 kutu, yedi güç, bütün eşyalar ve korkular, 128 milyar dolarlık kutu ve 142 şarkı.",
+      "Tam sürüm · Windows · 3.33 $ ve üzeri: 333.333 kutu, sekiz güç, bütün eşyalar ve korkular, 128 milyar dolarlık kutu ve 142 şarkı.",
     images: [
       {
         src: "/project-previews/whats-in-the-box-mountain.jpg",
@@ -950,7 +950,7 @@ export const projects: Project[] = [
       },
       {
         src: "/project-previews/whats-in-the-box-vortex.jpg",
-        caption: "Son güç, kara delik: iki tanesi birden dağı yiyor, papağan seyrediyor",
+        caption: "Kara delik: iki tanesi birden dağı yiyor, papağan seyrediyor",
       },
     ],
     tone: "ink",
