@@ -364,33 +364,31 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   beatter: {
     title: "beaTTer",
-    hook: "A Rock-Paper-Scissors opponent that seals its move with SHA-256 on a frame before your hand lands: it reads your fingers in mid-air and, under the tournament setting, cannot lose a valid round by rule.",
+    hook: "Rock paper scissors played in front of your camera: it reads your move while your fingers are still opening in mid-air and locks its answer before your hand lands.",
     description:
-      "A Rock-Paper-Scissors opponent that tracks the hand on camera with MediaPipe, reads the moment the fingers start to open in mid-air, and seals its decision with SHA-256 on a frame before the hand lands. The referee never looks at the AI's move; under the tournament setting a valid round cannot be lost by rule (Theorem 1 of the thesis), while throws that open late or cannot be read count as fouls or void rounds and are replayed. After each round every seal is opened and verified. The camera-free demo plays with a synthetic hand; all numbers are simulations; apart from the first single-player camera sessions there is no data from real players. On camera only the hand is shown sharp, and the picture never leaves the device.",
-    platform: "Web (browser · camera or camera-free demo)",
-    status: "Live web version · v4.2.3",
+      "Rock paper scissors played with your real hand in front of a camera. The game tracks the hand with MediaPipe; a small neural network predicts your move from the way the fingers travel through the air, and the AI locks its answer with SHA-256 before your hand lands. When the round ends the lock is opened, showing that the decision was not changed afterwards. The referee never looks at the AI's move: under the tournament rule the AI cannot lose a valid round, by rule; a move opened after the hand has landed is a foul and the round is replayed. Rounds follow one another without pressing a button. Without a camera, the game can be watched with a synthetic hand. All numbers are simulations; data from real play is limited to one person's first camera sessions. The camera picture never leaves the device.",
+    platform: "Web (computer · tablet · phone) · With a camera or a camera-free demo",
+    status: "Live web version · v5.0.0",
     role: "Algorithms & game theory · Computer vision · Cryptographic commitment · UI/UX · Thesis",
     highlights: [
-      "Decision before the landing: the move is sealed with SHA-256 on a frame before the hand lands; at the end of the round every seal is opened and verified",
-      "No loss in a valid round under the tournament setting (by rule); zero losses in 17,404 valid rounds of a 15,000-session adversarial fuzz test (simulation)",
-      "Against a synthetic player matched to the detector, 94.75% of attempts are won and 5% are fouls that are replayed; 0.46% of honest on-time throws are fouled (simulation)",
-      "Privacy: the whole camera picture is blurred and only the tracked hand stays sharp; hand tracking runs on the GPU, 2.5 to 2.9 times faster than on the CPU",
-      "126 automated tests; the v4.2 audit closed the guarantee gap found by the fuzz test and removed unfair fouls on honest paper; optional (off by default) cloud sync, step-by-step round report and a thesis in Turkish",
+      "Early decision: the move is locked with SHA-256 before the hand lands; at the end of the round the lock is opened and verified",
+      "A prediction network that reads the fingers frame by frame: the right prediction settles a median 151 ms before the landing, up from 131 ms in the previous version (simulation, 14 conditions)",
+      "No loss in a valid round under the tournament rule: zero in 18,640 valid rounds of a 16,000-session adversarial test (simulation)",
+      "An interface rewritten from scratch: you on the left, a 3D robot hand on the right; checked at 20 sizes from phones to 4K screens",
+      "135 automated tests, round details, a laboratory and a thesis in Turkish; sharing statistics is optional and off by default",
     ],
     ctaLabel: "Play in the arena",
     tags: ["AI", "Computer Vision", "Game Theory"],
     images: [
       {
         caption:
-          "Camera-free demo (synthetic hand): the AI has sealed its move while the stroke is still in the air, ~365 ms before landing; live prediction and beat strip",
+          "Camera-free demo (synthetic hand): the AI read paper 130 ms before the landing, with 34% of the move formed, and locked scissors",
       },
+      { caption: "During the stroke: the hand is still in the air, the AI's decision is locked, about 217 ms to the landing" },
+      { caption: "Round details: the first prediction, the moment of decision and the check of the lock" },
       {
         caption:
-          "Round report: decision 97 ms before landing, with 59% of the move formed; four SHA-256 seals opened and verified",
-      },
-      {
-        caption:
-          "Laboratory: score, decision-time distribution and prediction quality over 13 synthetic rounds, with Wilson intervals and a simulation label",
+          "Laboratory: score, decision time and prediction quality over 13 synthetic rounds, with confidence intervals and a simulation label",
       },
     ],
   },
