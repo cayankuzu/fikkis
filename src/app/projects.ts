@@ -882,7 +882,7 @@ export const projects: Project[] = [
     description:
       "Birinci şahıs, birkaç dakikalık bir asansör korkusu. Her katta parmaklığın ardına biri gelir; el fenerini yüzüne, ellerine, ayaklarına tutarsın ve iki tuştan birine basarsın: içeri al ya da bırak git. İnsanı bırakırsan onu neyin aldığını görürsün. İnsan olmayanı bırakırsan gerçek yüzünü gösterip kapıya saldırır; alırsan yanındakilerden birini yer, yanında kimse kalmadıysa seni. Çok beklersen ışıklar söner ve kararı karanlık verir. 13. katta içeride biri fazladır: onu bulup atarsan kurtulursun. Sonunda bir fotoğraf neyi kaçırdığını kırmızı halkayla gösterir. Türkçe ve İngilizce; fare, klavye ve oyun koluyla oynanır. Windows için itch.io'da 3.33 $ ve üzeri.",
     platform: "Windows PC · Tek oyunculu",
-    status: "Yayında · v3.0.0 · Tam sürüm 3.33 $+",
+    status: "Yayında · v3.0.1 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Birinci şahıs korku, yüz ve hareket sistemleri, shader'lar",
     tools: ["Godot 4.7.2", "GDScript", "GLSL Shaders", "Blender"],
     highlights: [
