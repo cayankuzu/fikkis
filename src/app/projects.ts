@@ -941,16 +941,16 @@ export const projects: Project[] = [
       "Tam sürüm · Windows · 3.33 $ ve üzeri: 333.333 kutu, sekiz güç, bütün eşyalar ve korkular, 128 milyar dolarlık kutu ve 142 şarkı.",
     images: [
       {
-        src: "/project-previews/whats-in-the-box-mountain.jpg",
-        caption: "Oyunun ilk saniyesi: 333.333 kutuluk dağ, sen ve yumruğun",
+        src: "/project-previews/whats-in-the-box-slipper.jpg",
+        caption: "Son güç: kutu dağının karşısında sen ve anne terliği",
       },
       {
-        src: "/project-previews/whats-in-the-box-blast.jpg",
-        caption: "Bombalar geldi: oyuncak kapma makinesi patlamanın ortasında",
+        src: "/project-previews/whats-in-the-box-arm.jpg",
+        caption: "Radyo sustu, korku kolunda: sol tıkla silkele",
       },
       {
-        src: "/project-previews/whats-in-the-box-vortex.jpg",
-        caption: "Kara delik: iki tanesi birden dağı yiyor, papağan seyrediyor",
+        src: "/project-previews/whats-in-the-box-money.jpg",
+        caption: "128 milyar dolar bulundu: para denizi kutuların üstüne çıkıyor",
       },
     ],
     tone: "ink",

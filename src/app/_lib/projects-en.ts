@@ -677,9 +677,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       "Full version · Windows · $3.33 or more: 333,333 boxes, eight powers, every find and scare, the 128-billion-dollar box and all 142 songs.",
     tags: ["Comedy", "Physics", "Indie game"],
     images: [
-      { caption: "The first second of a run: a mountain of 333,333 boxes, you and your fist" },
-      { caption: "Bombs have arrived: a claw machine in the middle of the blast" },
-      { caption: "Black holes: two at once eat the mountain while a parrot watches" },
+      { caption: "The last power: you, your mother's slipper and a mountain of boxes" },
+      { caption: "The radio has died and the fear is on your arm: left click to shake it off" },
+      { caption: "The 128 billion dollars are found: a sea of money rises over the boxes" },
     ],
   },
   "trophe-as-cat": {
