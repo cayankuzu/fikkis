@@ -219,3 +219,8 @@ was left alone. This needs the actual deployment fixed before any new screenshot
 
 - `asi-hatay.jpg`, `asi-hatay-urunler.jpg`, `asi-hatay-mozaik.jpg`: real captures of the live trial site, 25 December 2026
 - `asi-hatay-panel.jpg`: the admin panel on the local copy with made-up sample orders; no real customer appears
+
+## Makro Köprü (makro-kopru.vercel.app)
+
+- `makro-kopru-1.png`, `makro-kopru-3.png`: real captures of the app on a phone, 27 December 2026, with made-up songs and covers; no real listener appears
+- `makro-kopru-2.png`: the interactive bridge from the website

@@ -1630,6 +1630,42 @@ export const projects: Project[] = [
     tone: "blue",
   },
   {
+    id: "makro-kopru",
+    category: "mobile",
+    tags: ["Android"],
+    title: "Makro Köprü",
+    hook: "YouTube Music'te ne çalarsa makromusic'te de arka planda o çalar; sen dinlerken eşleşme araması sürer.",
+    description:
+      "İki müzik uygulamasını birbirine bağlayan Android köprüsü. YouTube Music'teki şarkı değişimini, durdurmayı ve devam ettirmeyi okur; makromusic'i görünmez bir ekranda çalıştırıp aynısını orada yapar. Telefonun kullanımını bölmez, küçük güncellemelerini kendisi kurar.",
+    platform: "Android 13 ve üstü · Samsung",
+    status: "Canlı · v2.1 APK",
+    role: "Ürün tasarımı · Android geliştirme · Web",
+    tools: ["Java", "Android SDK", "ADB", "MediaSession", "Erişilebilirlik API'si"],
+    highlights: [
+      "Hazırlanmış şarkıya 1,4 saniyede geçiş: sıradaki şarkı YouTube Music kuyruğundan okunup makromusic'te önceden aranır",
+      "Görünmez ekranda çalışma: açık uygulamayı bölmez, telefonun ekranı kapalıyken de sürer, makromusic'in sesi ayrı ayarlanır",
+      "Uygulama içi güncelleme: küçük sürümler müzik durunca kendiliğinden kurulur (OTA), büyükler tek düğmeyle; bozuk bir sürümde önceki motora döner",
+    ],
+    apkUrl: "https://github.com/cayankuzu/makro-kopru/releases/latest/download/MakroKopru.apk",
+    websiteUrl: "https://makro-kopru.vercel.app/",
+    sourceUrl: "https://github.com/cayankuzu/makro-kopru",
+    images: [
+      {
+        src: "/project-previews/makro-kopru-2.png",
+        caption: "Sitedeki denenebilir köprü: YouTube Music kartı değişince makromusic kartı onu izler",
+      },
+      {
+        src: "/project-previews/makro-kopru-1.png",
+        caption: "Ana ekran: makromusic'te çalan şarkı, köprü anahtarı ve ses (örnek şarkılarla)",
+      },
+      {
+        src: "/project-previews/makro-kopru-3.png",
+        caption: "Yeni sürüm bulununca çıkan güncelleme düğmesi",
+      },
+    ],
+    tone: "ink",
+  },
+  {
     id: "card-race",
     category: "game",
     title: "Card Race Game",

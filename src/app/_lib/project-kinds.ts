@@ -37,6 +37,7 @@ const kinds: Record<string, Text> = {
   universe: { tr: "Üniversite kulüpleri için sosyal uygulama", en: "Social app for university clubs" },
   sorita: { tr: "Arkadaşlarla mekân keşfi", en: "Discover places with friends" },
   zlip: { tr: "Galaxy Z Flip kapak ekranı uygulaması", en: "Galaxy Z Flip cover screen app" },
+  "makro-kopru": { tr: "YouTube Music'i makromusic'e bağlayan köprü", en: "Bridge from YouTube Music to makromusic" },
   wmatch: { tr: "Film ve dizi zevkine göre eşleşme", en: "Matching by what you watch" },
   etkinlink: { tr: "Etkinlik keşfi prototipi", en: "Event discovery prototype" },
   // Uygulamalar · Masaüstü

@@ -126,7 +126,7 @@ export const areas: Area[] = [
           tr: "iOS ve Android uygulamaları ile bir Figma prototipi.",
           en: "iOS and Android apps, plus one Figma prototype.",
         },
-        projects: ["universe", "sorita", "zlip", "wmatch", "etkinlink"],
+        projects: ["universe", "sorita", "zlip", "makro-kopru", "wmatch", "etkinlink"],
       },
       {
         id: "apps-desktop",
