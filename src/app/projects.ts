@@ -1128,13 +1128,13 @@ export const projects: Project[] = [
     description:
       "Birinci şahıs stres atma ve yıkım oyunu. Üç dakikan, bir sopan ve eşya dolu bir yerin var (ofis, süpermarket, otel): kır, fırlat, patlat. Eşyalar gerçekten parçalanır: kırılma fiziği, ezikler, toz, cam ve kıymıklar. İçerideki yetişkinler panikler, kaçar, saklanır; ileriki odalarda güvenlik karşılık verir. Art arda kırdıkça kombo büyür; puanların yeni odaları açar, her oda yeni bir alet verir. Kızdığın şeyi yaz, eşyaların üstüne asılsın, kır; istersen saati kapat, Süresiz oyna. Yetişkinlere yöneliktir; kan ayarı Tam / Az / Kapalı. NVIDIA ya da AMD ekran kartı gerekir; Intel ekran kartında denenmedi. Windows için itch.io'da 3.33 $ ve üzeri.",
     platform: "Windows (itch.io) · Klavye ve fare",
-    status: "Yayında · v3.1.0 · Tam sürüm 3.33 $+",
+    status: "Yayında · v3.2.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Jolt fizik & kırılma sistemleri · Godot 4.7.2 Forward+ programlama",
     tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "Forward+"],
     highlights: [
       "Üç yer (Ofis, Süpermarket, Otel), on sekiz oda; odalar kırarak kazandığın puanla açılır",
       "Üç dakikalık vardiya, tek skor, tek rekor; ×5 komboda öfke patlaması, kırmızı takımlı müdür, günün mesaisi ve saatsiz Süresiz",
-      "Gerçek kırılma: önceden hesaplanmış parçalanma, ezikler, toz, cam ve kıymık; Jolt fiziğiyle",
+      "Gerçek kırılma: buzdolabından kanepeye, saatten tabloya her şey kırılır; önceden hesaplanmış parçalanma, ezikler, toz, cam ve kıymık; Jolt fiziğiyle",
     ],
     href: "https://memode.itch.io/haluk",
     ctaLabel: "itch.io'da aç",
