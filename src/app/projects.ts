@@ -165,35 +165,35 @@ export const projects: Project[] = [
   {
     id: "pixcast",
     category: "web",
-    tags: ["Masaüstü Uygulaması", "Canlı Hava Durumu", "Electron + OTA", "Otonom Piksel Oyun"],
+    tags: ["Masaüstü Oyunu", "Canlı Hava Durumu", "Godot + Blender", "Otonom Piksel Oyun"],
     title: "Pixcast",
-    hook: "Masaüstünün köşesinde, cam kubbesinde gerçek ve anlık hava durumunu yaşayan küçük bir piksel ada; sakini de kendi kendine craft yapıp masaüstünü kaplayan yeraltı dünyasını keşfediyor.",
+    hook: "Cam bir kubbede gerçek ve anlık havayı yaşayan küçük bir ada; sakini de kendi kendine yaşıyor ve yandaki dağın içinde bütün bir maden dünyası kazıyor.",
     description:
-      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin içindeki gökyüzünde yaşatan 2B piksel masaüstü dünyası: yağmur, kar, sis, şimşek, rüzgâr, gün doğumu/batımı ve gece. Hava olayları kubbenin dışına taşmaz. Adanın sakini kendi başına yaşar; balık tutar, bahçeyi sular, odun keser, sonra merdivenden inip masaüstünü kaplayan Terraria benzeri yeraltı dünyasına keşfe çıkar. Çıplak elle başlayıp çalışma tezgâhı ve fırın kurar; kazma ve kılıcını tahtadan taşa, bakıra, demire, altına ve göktaşına kadar kendisi geliştirir, merdiveni basamak basamak koyar. Sen Tanrı rolündesin: onu yönetmez, taşıyamazsın; ama zamanla dolan inancınla mucize yaparsın: yıldız yakıp yol gösterir, canını doldurur, canavara yıldırım düşürür, hediye indirir, göktaşı çağırırsın. Arada dışarıdaki havaya göre kar tanesi, yaprak ya da ateş böceği gibi süzülen ışıkları toplayıp inancını çabuk doldurursun. Bir diyarın çoğu keşfedilince ada altı yeni diyardan birine yelken açar; her birinde bekçisi olan bir kalıntı saklıdır. Bazı şapkalar yalnızca bulunduğun yerde gerçekten kar yağarken ya da fırtına varken çıkar. Adanı kartpostal ya da GIF olarak paylaşabilirsin. itch.io'da ücretsiz web sürümü tarayıcıda oynanır; Windows ve macOS tam sürümü 3.33 $ ve üzeri ve uygulamanın içinden imzalı güncellemeler alır.",
-    platform: "Web · Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Canlı · v1.5.1 · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
-    role: "Konsept · Electron şeffaf overlay & OTA · Piksel render motoru · Otonom karakter AI & prosedürel dünya · UI/UX",
-    tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "Open-Meteo", "İmzalı OTA"],
+      "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin gökyüzünde yaşatan bir oyun: dışarıda yağmur varsa burada da yağar ve toprak ıslanır, kar adayı örter, fırtına ağaçları eğer, akşam sende olunca burada da olur. 2.0 ile Windows sürümü Godot ve Blender kullanılarak baştan yapıldı: gerçek ışık, gölge ve yansıma, ama yine piksel piksel; yeni sesler, yeni arayüz ve seni adadan madenin içine götüren bir kamera. Adanın sakini kendi başına yaşar: balık tutar, bahçeyi sular, odun keser, sonra sepetle dağa geçip kazar. Tezgâh ve fırın kurar, aletlerini göktaşına kadar kendisi geliştirir. Sen Tanrı rolündesin: onu yönetmezsin ama inancınla mucize yaparsın; yıldız yakıp yol gösterir, canını doldurur, canavara yıldırım düşürür, hediye indirir, göktaşı çağırırsın. Bir diyarın çoğu keşfedilince ada yelken açar; altı yeni diyarın her birinde bir kalıntı saklıdır. Bazı şapkalar yalnızca bulunduğun yerde gerçekten kar yağarken ya da fırtına varken çıkar. Kubbeyi masaüstüne koyup çalışırken yanında yaşatabilirsin. itch.io sayfasında klasik 1.5 sürümü tarayıcıda ücretsiz oynanır; Windows için 2.0, Mac için klasik 1.5.1 tam sürümü 3.33 $ ve üzeridir.",
+    platform: "Windows · macOS ve web: klasik sürüm (itch.io) · Godot 4.7, Blender",
+    status: "Canlı · v2.0.0 (Windows) · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
+    role: "Konsept · Oyun tasarımı · Godot ile ışık ve piksel görüntü · Blender modelleri · Otonom karakter ve prosedürel dünya · UI/UX",
+    tools: ["Godot 4.7", "Blender", "GDScript", "Open-Meteo", "Python", "İmzalı OTA"],
     highlights: [
-      "Canlı hava kubbesi: konumunun gerçek hava durumu adanın kendi gökyüzünde yaşar; yağmur gölete düşer, kar zemini kaplar, gece lambalar yanar ve hiçbir hava olayı kubbenin dışına taşmaz",
-      "Bir yayıncıyı izler gibi: A* yol bulma ile kazan, merdiven koyan, tezgâh/fırın kurup 7 kademe alet geliştiren otonom kaşif; biyoma ve saate göre düşmanlar, canlılar ve derinlerde bir golem boss",
-      "Tanrı rolü: altı mucize (Kutup Yıldızı, Şifa, Yıldırım, Bereket, Hediye, Göktaşı) ve dışarıdaki hava sertleşince daha hızlı dolan inanç; 27 şapka, bazıları yalnızca gerçek kar ya da fırtınada; odak süresi, kartpostal ve GIF",
-      "Gerçek takvim: Ramazan ve Kurban Bayramı, 23 Nisan, 29 Ekim, Cadılar Bayramı, Noel/Yılbaşı, Paskalya, Ay Yeni Yılı ve daha fazlasında ada süslenir; eve tıklayınca canlı pencereli ev içi açılır",
+      "Canlı hava kubbesi: konumunun gerçek hava durumu adanın kendi gökyüzünde yaşar; yağmur toprağı ıslatır, kar her yeri örter, gece lambalar yanar",
+      "Kendi kendine yaşayan bir kaşif: yolunu bulur, kazar, merdiven kurar, tezgâh ve fırın yapar, aletlerini geliştirir; derinlerde canavarlar ve bir golem bekler",
+      "Tanrı rolü: altı mucize (Kutup Yıldızı, Şifa, Yıldırım, Bereket, Hediye, Göktaşı) ve dışarıdaki hava sertleşince daha hızlı dolan inanç; 27 şapka, 26 başarım, 7 diyar",
+      "Seninle çalışır: kubbe masaüstünde öteki pencerelerin üstünde durur, odak süresinde o da işine bakar, adan kartpostal olarak kaydedilir",
     ],
     href: PIXCAST_ITCH_URL,
     ctaLabel: "itch.io'da aç",
     downloadStatus:
-      "Ücretsiz web sürümü · itch.io'da tarayıcıda: canlı havalı ada, kaşif ve dünyası, mucizeler, kartpostal ve saat saat 7 günlük tahmin. Tam sürüm · 3.33 $ ve üzeri · Windows ve macOS: masaüstünde yaşayan kubbe, kaşif ve yeraltı dünyası, göktaşına kadar bütün aletler, 27 şapka, 26 başarım ve kar ile fırtına dahil 25 hava senaryosunun hepsi.",
+      "Ücretsiz web sürümü · itch.io'da tarayıcıda: klasik 1.5 sürümü, eski düz piksel görünümüyle. Tam sürüm · 3.33 $ ve üzeri · Windows: yeni 2.0, canlı havalı ada, maden dünyası, altı mucize, 7 diyar, 27 şapka ve masaüstü küresi. macOS: klasik 1.5.1.",
     images: [
       {
         src: "/project-previews/pixcast.png",
         caption:
-          "Pixcast: kaşifin kazdığı dağlar ve mağaralar, üstte altı mucize, köşede kendi cam kubbesinde gerçek havayı yaşayan piksel ada ve süzülen ışıklar",
+          "Pixcast 2.0: cam kubbesinde gerçek havayı yaşayan ada; evi, göleti ve sakiniyle",
       },
       {
         src: "/project-previews/pixcast-desktop.png",
         caption:
-          "Masaüstü sürümü: kaşif kendi koyduğu merdivenlerle karlı dağa tırmanırken ada, kendi gökyüzünde gerçek hava durumunu yaşıyor",
+          "Dağın içi: kaşif kendi kurduğu merdivenlerle madende ilerliyor, fenerler taşı aydınlatıyor",
       },
     ],
     tone: "blue",
