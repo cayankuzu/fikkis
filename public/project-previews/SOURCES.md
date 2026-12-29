@@ -1,7 +1,7 @@
 # Project preview sources
 
-- `futbox-knockout.jpg`, `futbox-fire-shot.jpg`, `futbox-snow.jpg`, `futbox-win.jpg`: in-game captures of FUTBOX v0.17.0 (Godot 4.7.2,
-  `memode.itch.io/futbox`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-24
+- `futbox-fire-punch.jpg`, `futbox-flaming-goal.jpg`, `futbox-man-flying.jpg`, `futbox-full-time.jpg`: in-game pictures of FUTBOX v0.23.0
+  (Godot 4.7.2, `memode.itch.io/futbox`) scaled to 1280 px, posed with the game's own picture tools on 2026-12-29
 - `mort-road-home.jpg`, `mort-lamp.jpg`, `mort-table.jpg`, `mort-church.jpg`: in-game captures of MORT v0.16.0
   (Godot 4.7.2) at 1280 px, taken on 2026-12-28
 - `raddy-pine-rain.jpg`, `raddy-eagle-nest.jpg`, `raddy-canyon-road.jpg`: in-game captures of RADDY v0.9.0 (Godot 4.7.2,

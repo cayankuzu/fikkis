@@ -873,14 +873,14 @@ export const projects: Project[] = [
     title: "FUTBOX",
     hook: "Yumruk atılabilen futbol: alev barını doldur, rakibi kaleye uçur. Adam gol sayılır.",
     description:
-      "Birinci şahıs futbol, ama herkesin elinde boks eldiveni var. 3v3, 90 saniye, faul yok. İsabet eden her yumruk alev barını doldurur; bar dolunca topa vurursan alevli şut çıkar, adama vurursan uçar ve kaleye girerse gol sayılır. Yumruğun rakibi kaleye uçuracaksa direkler yanar: o an vur. Üst üste üç yumruk rakibi uçurur; alevli topa zamanında yumruk atan onu geri yollar. Son 15 saniyede herkesin alev barı hızla dolar. Beraberlikte kaleciler çıkar ve ilk gol maçı bitirir; her galibiyette rakipler güçlenir. OYNA'ya basınca doğrudan sahadasın: açılacak kilit, ezberlenecek kural yok. Arkadaşlarla oynamak için oda kurup 6 harfli kodu göndermek yeter; 8 kişiye kadar, boş yerleri botlar doldurur, sesli sohbet içindedir. Altı saha ve saha kenarında yumruklayınca şarkı değiştiren, 290'dan fazla absürt Türkçe şarkılı bir radyo. Klavye ve fare ya da oyun kolu, Türkçe ve İngilizce. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri.",
+      "Birinci şahıs futbol, ama herkesin elinde boks eldiveni var. 3v3, 90 saniye, faul yok. İsabet eden her yumruk alev barını doldurur; bar dolunca topa vurursan alevli şut çıkar, adama vurursan uçar ve kaleye girerse gol sayılır. Yumruğun rakibi kaleye uçuracaksa direkler yanar: o an vur. Üst üste üç yumruk rakibi uçurur; alevli topa zamanında yumruk atan onu geri yollar. Son 15 saniyede herkesin alev barı hızla dolar. Beraberlikte kaleciler çıkar ve ilk gol maçı bitirir; her galibiyette rakipler güçlenir. OYNA'ya basınca doğrudan sahadasın: açılacak kilit, ezberlenecek kural yok. Arkadaşlarla oynamak için oda kurup 6 harfli kodu göndermek yeter; 8 kişiye kadar, boş yerleri botlar doldurur, sesli sohbet içindedir. Maçlar dolu tribünlü bir gece arenasında geçer: yumruk nereye değerse orası savrulur, alevli şut çimde yanık izi bırakır, formalar kumaş gibi sallanır ve kirlenir. Saha kenarında, yumruklayınca şarkı değiştiren, 290'dan fazla absürt Türkçe şarkılı bir radyo durur. Grafik ayarı Çok Düşük'ten Ultra'ya gider. Klavye ve fare ya da oyun kolu, Türkçe ve İngilizce. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri.",
     platform: "Windows PC · Tek oyunculu ve çevrimiçi (8 kişiye kadar)",
-    status: "Yayında · v0.21.0 · Tam sürüm 3.33 $+",
+    status: "Yayında · v0.23.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Birinci şahıs futbol ve boks, bot yapay zekâsı, çevrimiçi odalar",
     tools: ["Godot 4.7.2", "GDScript", "WebRTC", "Cloudflare Workers", "Blender"],
     highlights: [
       "Adam gol: direkler yanınca vur, alevli yumrukla uçan rakip kaleye girerse gol; bir maç 90 saniye",
-      "Darbe hissi: yumruk yüze oturur, nakavt olan yere yığılır, dolu şut ağır gelir",
+      "Darbe hissi: yumruk değdiği yeri savurur, nakavt olan yere yığılır, alevli şut çimi yakar",
       "6 harfli kodla çevrimiçi oda: 8 kişiye kadar, boş yerler botlarla dolar, odayı kuran çıkarsa maç sürer",
       "Galibiyet serisi: her galibiyette rakipler güçlenir",
     ],
@@ -889,19 +889,19 @@ export const projects: Project[] = [
     purchase: { href: FUTBOX_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     images: [
       {
-        src: "/project-previews/futbox-knockout.jpg",
-        caption: "Nakavt: rakip havada, alev barı dolu",
+        src: "/project-previews/futbox-fire-punch.jpg",
+        caption: "Alevli yumruk: rakip uçmak üzere",
       },
       {
-        src: "/project-previews/futbox-fire-shot.jpg",
-        caption: "Alevli şut kaleye gidiyor",
+        src: "/project-previews/futbox-flaming-goal.jpg",
+        caption: "Alevli gol: topun geçtiği çim yandı",
       },
       {
-        src: "/project-previews/futbox-snow.jpg",
-        caption: "Karlı meydan: altı sahadan biri",
+        src: "/project-previews/futbox-man-flying.jpg",
+        caption: "Gol tekrarı: yumruklanan rakip kaleye uçuyor",
       },
       {
-        src: "/project-previews/futbox-win.jpg",
+        src: "/project-previews/futbox-full-time.jpg",
         caption: "Maç sonu: skor, nakavtlar ve galibiyet serisi",
       },
     ],
