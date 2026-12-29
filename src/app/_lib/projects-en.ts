@@ -805,7 +805,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
       "Bodywork that crumples where it is hit and parts that tear off, the LAST MAN RUSTING derby mode, SCRAPPY HOUR and CRASH COURSE events, computer rivals, a 6-cup career with a boss in every cup, world leaderboards and a fresh Today's Challenge every day; every car is open from the start",
     ],
     platform: "Windows (itch.io) · Online 2–16 players",
-    status: "Live · v0.25 · Full version $3.33+",
+    status: "Live · v0.26 · Full version $3.33+",
     images: [
       { caption: "OVALanche Speedway: the moving ramp trailer and the derby track" },
       { caption: "Figure H8 Fairgrounds: a sunset dirt track and cross-traffic chaos" },
