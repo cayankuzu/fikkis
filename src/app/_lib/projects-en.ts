@@ -777,7 +777,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A short, simple co-op heist comedy for one to three players. There is one job: move the wheat in the depot to your own. Load empty sacks and foam onto the truck, take a short, bumpy road to the depot, dig with a shovel and plug the hole with foam before a guard sees it. Carry the full sacks to the truck, put back whatever falls off on the way, drive home, unload them one by one and go again. No money, no shop, no night counter: day and night run on their own and you can rob the place at any hour. When a guard comes, pull a sack over your head and keep still: he wonders, and leaves. A guard who catches you puts you in cuffs and a friend gets you out. The loudspeaker calls inspections, a guard on a moped chases the loaded truck home, and a friend in a sack can be carried, thrown and loaded like any other. Easy, Normal and Hard change how many guards there are and how sharp they get. When the depot is empty the scandal makes the paper: who carried how many sacks and who got caught how often. Play online with a room code and voice chat, or alone; one job takes about an hour. In Turkish and English. The people, institutions and events in the game are fictional. On itch.io for Windows: the full game at $3.33 or more.",
     platform: "Windows PC · Online 1–3 players · Single player",
-    status: "Released · v0.7.0 · Full version $3.33+",
+    status: "Released · v0.8.0 · Full version $3.33+",
     role: "Independent game design · Physical carrying, guard AI & networking",
     highlights: [
       "One loop with nothing to explain: load, drive, dig, plug it with foam, drive back, unload",
