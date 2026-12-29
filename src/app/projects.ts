@@ -171,19 +171,19 @@ export const projects: Project[] = [
     description:
       "Bulunduğun yerin gerçek, anlık hava durumunu (Open-Meteo) cam kubbesinin gökyüzünde yaşatan bir oyun: dışarıda yağmur varsa burada da yağar ve toprak ıslanır, kar adayı örter, fırtına ağaçları eğer, akşam sende olunca burada da olur. 2.0 ile Windows sürümü Godot ve Blender kullanılarak baştan yapıldı: gerçek ışık, gölge ve yansıma, ama yine piksel piksel; yeni sesler, yeni arayüz ve seni adadan madenin içine götüren bir kamera. Adanın sakini kendi başına yaşar: balık tutar, bahçeyi sular, odun keser, sonra sepetle dağa geçip kazar. Tezgâh ve fırın kurar, aletlerini göktaşına kadar kendisi geliştirir. Sen Tanrı rolündesin: onu yönetmezsin ama inancınla mucize yaparsın; yıldız yakıp yol gösterir, canını doldurur, canavara yıldırım düşürür, hediye indirir, göktaşı çağırırsın. Bir diyarın çoğu keşfedilince ada yelken açar; altı yeni diyarın her birinde bir kalıntı saklıdır. Bazı şapkalar yalnızca bulunduğun yerde gerçekten kar yağarken ya da fırtına varken çıkar. Kubbeyi masaüstüne koyup çalışırken yanında yaşatabilirsin. itch.io sayfasında klasik 1.5 sürümü tarayıcıda ücretsiz oynanır; Windows için 2.0, Mac için klasik 1.5.1 tam sürümü 3.33 $ ve üzeridir.",
     platform: "Windows · macOS ve web: klasik sürüm (itch.io) · Godot 4.7, Blender",
-    status: "Canlı · v2.0.0 (Windows) · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
+    status: "Canlı · v2.0.1 (Windows) · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
     role: "Konsept · Oyun tasarımı · Godot ile ışık ve piksel görüntü · Blender modelleri · Otonom karakter ve prosedürel dünya · UI/UX",
     tools: ["Godot 4.7", "Blender", "GDScript", "Open-Meteo", "Python", "İmzalı OTA"],
     highlights: [
       "Canlı hava kubbesi: konumunun gerçek hava durumu adanın kendi gökyüzünde yaşar; yağmur toprağı ıslatır, kar her yeri örter, gece lambalar yanar",
       "Kendi kendine yaşayan bir kaşif: yolunu bulur, kazar, merdiven kurar, tezgâh ve fırın yapar, aletlerini geliştirir; derinlerde canavarlar ve bir golem bekler",
       "Tanrı rolü: altı mucize (Kutup Yıldızı, Şifa, Yıldırım, Bereket, Hediye, Göktaşı) ve dışarıdaki hava sertleşince daha hızlı dolan inanç; 27 şapka, 26 başarım, 7 diyar",
-      "Seninle çalışır: kubbe masaüstünde öteki pencerelerin üstünde durur, odak süresinde o da işine bakar, adan kartpostal olarak kaydedilir",
+      "Seninle çalışır: ekranın köşesinde küçük bir küre olarak açılır, kaşif madene inince tünelleri masaüstüne yayılır ve dönünce toplanır; odak süresinde o da işine bakar, adan kartpostal olarak kaydedilir",
     ],
     href: PIXCAST_ITCH_URL,
     ctaLabel: "itch.io'da aç",
     downloadStatus:
-      "Ücretsiz web sürümü · itch.io'da tarayıcıda: klasik 1.5 sürümü, eski düz piksel görünümüyle. Tam sürüm · 3.33 $ ve üzeri · Windows: yeni 2.0, canlı havalı ada, maden dünyası, altı mucize, 7 diyar, 27 şapka ve masaüstü küresi. macOS: klasik 1.5.1.",
+      "Ücretsiz web sürümü · itch.io'da tarayıcıda: klasik 1.5 sürümü, eski düz piksel görünümüyle. Tam sürüm · 3.33 $ ve üzeri · Windows: yeni 2.0, canlı havalı ada, maden dünyası, altı mucize, 7 diyar, 27 şapka ve masaüstünün köşesinde yaşayan küre. macOS: klasik 1.5.1.",
     images: [
       {
         src: "/project-previews/pixcast.png",
