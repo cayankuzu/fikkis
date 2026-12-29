@@ -611,9 +611,9 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "RADDY",
     hook: "One drives, one reads the map. Rival crews and real two-way traffic on narrow rally roads, and a new road every day.",
     description:
-      "An online co-op rally game for up to six players across three two-seat crews. The driver sees only the road through a windshield that gets muddier by the metre; the navigator reads a real paper map and road book, picks the shortcuts and calls every crest, junction and hairpin with their own voice (the game never speaks); one key pressed at the right moment puts the call on the driver's screen. Rival crews fill the empty cars. Hit the gas as the lights turn green and the car shoots off with a perfect start; the engine echoes off houses, rock and the canyon. There are 72 new roads: the Daily Stage is another one every day, the same for everybody in the world. Three main stages, each a road network: Pine Road through the forest (4.5 km), Canyon Road through the desert (4.6 km) and Eagle's Nest up the mountain (4 km), with narrow rally roads, shortcuts that cost something, three-way forks, dead ends that look like the road, towns to go round and a three-arch stone bridge. Real traffic runs both ways: every car, dolmuş and lorry is a physical vehicle with weight, springs and tyres that keeps its lane, slows for corners, overtakes, pulls over when you honk and becomes a wreck when hit hard. 120 Hz Jolt physics, four driving feels, dents, cracked glass and lamps, a bonnet that comes loose; rain that turns the road to mud with ruts that stay, fog, snow, dust storms and four times of day. Room codes with no port forwarding, world leaderboards, close calls, a ghost car, the race's best moment saved as a GIF, the Rally Weekend, a Solo mode with a bot co-driver, RADDY FM and signed in-game updates. On itch.io: the full game at $3.33 or more.",
+      "An online co-op rally game for up to six players across three two-seat crews. The driver sees only the road through a windshield that gets muddier by the metre; the navigator reads a real paper map and road book, picks the shortcuts and calls every crest, junction and hairpin with their own voice (the game never speaks); one key pressed at the right moment puts the call on the driver's screen. Rival crews fill the empty cars. With v0.11 the whole game was made again: a new car inside and out, new forest, canyon and villages, real skies and stars, a real engine recorded; the car leans and dives, and rivals pass 120 km/h. There are 72 new roads: the Daily Stage is another one every day, the same for everybody in the world. Three main stages, each a road network: Pine Road through the forest (4.5 km), Canyon Road through the desert (4.6 km) and Eagle's Nest up the mountain (4 km), with narrow rally roads, shortcuts that cost something, three-way forks, dead ends that look like the road, towns to go round and a three-arch stone bridge. Real traffic runs both ways: every car, dolmuş and lorry is a physical vehicle with weight, springs and tyres that keeps its lane, slows for corners, overtakes, pulls over when you honk and becomes a wreck when hit hard. 120 Hz Jolt physics, four driving feels, dents, cracked glass and lamps, a bonnet that comes loose; rain that turns the road to mud with ruts that stay, fog, snow, dust storms and four times of day. Room codes with no port forwarding, world leaderboards, close calls, a ghost car, the race's best moment saved as a GIF, the Rally Weekend, a Solo mode with a bot co-driver, RADDY FM and signed in-game updates. On itch.io: the full game at $3.33 or more.",
     platform: "Windows PC · Online 1–6 players · Single player",
-    status: "Out now · v0.10.2 · Full version $3.33+",
+    status: "Out now · v0.11.0 · Full version $3.33+",
     role: "Independent game design · Vehicle physics, traffic AI, procedural stages & networking",
     highlights: [
       "Driver + navigator co-op: a real paper map, road book, trip meter, hand signs and crew voice chat; no minimap, no arrows on the road",
@@ -624,10 +624,10 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     purchase: { href: "https://memode.itch.io/raddy", label: "Get the full version ($3.33+)", store: "itch.io" },
     tags: ["Racing", "Co-op", "Physics"],
     images: [
-      { caption: "Pine Road in the rain: mud, water in the ruts and a fork in the woods" },
+      { caption: "Pine Road at golden hour: a rival's dust over the dirt road through the forest" },
       { caption: "The navigator's seat: paper map, road book and pace notes" },
-      { caption: "Eagle's Nest at golden hour: a mountain bend among the rocks" },
-      { caption: "Canyon Road: the desert road at sunset and a jump coming up" },
+      { caption: "Canyon Road: three crews at the start arch" },
+      { caption: "Eagle's Nest in snow: wheel tracks and a mountain bend behind its guard rail" },
     ],
   },
   mort: {

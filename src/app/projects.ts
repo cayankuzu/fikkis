@@ -794,9 +794,9 @@ export const projects: Project[] = [
     title: "RADDY",
     hook: "Biri sürer, biri haritayı okur. Dar ralli yollarında rakip ekipler, iki yönlü gerçek trafik ve her gün yeni bir yol.",
     description:
-      "Altı oyuncuya kadar (üç iki kişilik ekip) çevrimiçi oynanan co-op ralli oyunu. Sürücü çamurlanan ön camın ardından yalnızca yola bakar; navigatör dizlerindeki gerçek kâğıt haritayı ve yol kitabını okur, kısayolu seçer, her tümseği, kavşağı ve keskin virajı kendi sesiyle söyler (oyun hiç konuşmaz); tam zamanında tek tuşa basınca not sürücünün ekranına düşer. Boş kalan arabalara rakip ekipler biner. Işık yeşile dönerken gaza basan ekip tam kalkışla fırlar; motorun sesi evlerden, kayalardan ve kanyondan geri döner. 72 yeni yol var: Günlük Etap her gün başka bir yol, dünyadaki herkes için aynı. Üç ana etap, her biri bir yol ağı: ormanda Çam Yolu (4,5 km), çölde Kanyon Yolu (4,6 km) ve dağda Kartal Yuvası (4 km); dar ralli yolları, bedeli olan kısayollar, üç yol ağızları, yol gibi görünen çıkmazlar, etrafından dolaşılan kasabalar ve üç kemerli bir taş köprü. İki yönde gerçek trafik akar: her araba, dolmuş ve kamyon ağırlığı, yayları ve lastikleriyle gerçek bir araç; şeridini tutar, virajda yavaşlar, sollar, korna çalınca kenara çekilir, sert çarpınca enkaz olur. 120 Hz Jolt fiziği, dört sürüş hissi, göçük, çatlayan cam ve far, gevşeyen kaput; yağmurda çamura dönen ve tekerlek izi tutan yollar, sis, kar, kum fırtınası ve gündüzden geceye dört saat. Modem ayarı gerektirmeyen oda kodu, dünya sıralaması, kıl payı geçişler, hayalet araba, yarışın en iyi anını GIF olarak kaydetme, Ralli Hafta Sonu, bot yardımcı pilotlu tek kişilik mod, RADDY FM ve oyun içinden imzalı güncelleme. itch.io'da 3.33 $ ve üzeri tam sürüm.",
+      "Altı oyuncuya kadar (üç iki kişilik ekip) çevrimiçi oynanan co-op ralli oyunu. Sürücü çamurlanan ön camın ardından yalnızca yola bakar; navigatör dizlerindeki gerçek kâğıt haritayı ve yol kitabını okur, kısayolu seçer, her tümseği, kavşağı ve keskin virajı kendi sesiyle söyler (oyun hiç konuşmaz); tam zamanında tek tuşa basınca not sürücünün ekranına düşer. Boş kalan arabalara rakip ekipler biner. v0.11 ile bütün oyun baştan yapıldı: içi dışı yeni araba, yeni orman, kanyon ve köyler, gerçek gökyüzü ve yıldızlar, gerçek motor kaydı; araba virajda yatar, frende dalar, rakipler 120 km/sa'i geçer. 72 yeni yol var: Günlük Etap her gün başka bir yol, dünyadaki herkes için aynı. Üç ana etap, her biri bir yol ağı: ormanda Çam Yolu (4,5 km), çölde Kanyon Yolu (4,6 km) ve dağda Kartal Yuvası (4 km); dar ralli yolları, bedeli olan kısayollar, üç yol ağızları, yol gibi görünen çıkmazlar, etrafından dolaşılan kasabalar ve üç kemerli bir taş köprü. İki yönde gerçek trafik akar: her araba, dolmuş ve kamyon ağırlığı, yayları ve lastikleriyle gerçek bir araç; şeridini tutar, virajda yavaşlar, sollar, korna çalınca kenara çekilir, sert çarpınca enkaz olur. 120 Hz Jolt fiziği, dört sürüş hissi, göçük, çatlayan cam ve far, gevşeyen kaput; yağmurda çamura dönen ve tekerlek izi tutan yollar, sis, kar, kum fırtınası ve gündüzden geceye dört saat. Modem ayarı gerektirmeyen oda kodu, dünya sıralaması, kıl payı geçişler, hayalet araba, yarışın en iyi anını GIF olarak kaydetme, Ralli Hafta Sonu, bot yardımcı pilotlu tek kişilik mod, RADDY FM ve oyun içinden imzalı güncelleme. itch.io'da 3.33 $ ve üzeri tam sürüm.",
     platform: "Windows PC · Çevrimiçi 1–6 oyuncu · Tek kişilik",
-    status: "Yayında · v0.10.2 · Tam sürüm 3.33 $+",
+    status: "Yayında · v0.11.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Araç fiziği, trafik yapay zekâsı, prosedürel etaplar ve çevrimiçi ağ",
     tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "Cloudflare Workers", "WebRTC"],
     highlights: [
@@ -809,20 +809,20 @@ export const projects: Project[] = [
     purchase: { href: RADDY_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     images: [
       {
-        src: "/project-previews/raddy-pine-rain.jpg",
-        caption: "Yağmurda Çam Yolu: çamur, su dolu tekerlek izleri ve ormanda bir yol ayrımı",
+        src: "/project-previews/raddy-forest-dust.jpg",
+        caption: "Altın saatte Çam Yolu: öndeki rakibin tozu ve ormanın içinden geçen toprak yol",
       },
       {
-        src: "/project-previews/raddy-map.jpg",
+        src: "/project-previews/raddy-navigator.jpg",
         caption: "Navigatör koltuğu: kâğıt harita, yol kitabı ve tempo notları",
       },
       {
-        src: "/project-previews/raddy-eagle-nest.jpg",
-        caption: "Altın saatte Kartal Yuvası: kayalıkların arasında dağ virajı",
+        src: "/project-previews/raddy-canyon-start.jpg",
+        caption: "Kanyon Yolu: üç ekip start takının önünde",
       },
       {
-        src: "/project-previews/raddy-canyon-road.jpg",
-        caption: "Kanyon Yolu: gün batımında çöl yolu ve yaklaşan bir atlama",
+        src: "/project-previews/raddy-snow.jpg",
+        caption: "Karda Kartal Yuvası: tekerlek izleri ve korkuluklu dağ virajı",
       },
     ],
     tone: "red",

@@ -4,9 +4,8 @@
   (Godot 4.7.2, `memode.itch.io/futbox`) scaled to 1280 px, posed with the game's own picture tools on 2026-12-29
 - `mort-road-home.jpg`, `mort-lamp.jpg`, `mort-table.jpg`, `mort-church.jpg`: in-game captures of MORT v0.16.0
   (Godot 4.7.2) at 1280 px, taken on 2026-12-28
-- `raddy-pine-rain.jpg`, `raddy-eagle-nest.jpg`, `raddy-canyon-road.jpg`: in-game captures of RADDY v0.9.0 (Godot 4.7.2,
-  `memode.itch.io/raddy`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-24
-- `raddy-map.jpg`: the navigator's paper map and road book, RADDY v0.7.0, 2026-12-18
+- `raddy-forest-dust.jpg`, `raddy-navigator.jpg`, `raddy-canyon-start.jpg`, `raddy-snow.jpg`: in-game captures of RADDY v0.11.0 (Godot 4.7.2,
+  `memode.itch.io/raddy`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-29
 - `raddy-stages-mosaic.jpg`, `raddy-banner.png`: RADDY v0.2.0 captures of 2026-12-04 (2×2 stage mosaic, editorial banner)
 - `wheatever-bonk.jpg`, `wheatever-moped.jpg`, `wheatever-sack.jpg`, `wheatever-news.jpg`: in-game pictures of Wheatever
   v0.6.2 (Godot 4.7.2, `memode.itch.io/wheatever`) scaled to 1280 px, posed with the game's own picture tool on 2026-12-26;
