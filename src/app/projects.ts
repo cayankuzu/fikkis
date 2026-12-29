@@ -169,13 +169,14 @@ export const projects: Project[] = [
     title: "Pixcast",
     hook: "Masaüstünün köşesinde cam bir küre: içinde küçük bir ada, bulunduğun yerin şu anki gerçek havası ve kendi kendine yaşayan bir kaşif.",
     description:
-      "Bulunduğun yerin gerçek, anlık havasını (Open-Meteo) küçük bir cam dünyada yaşatan bir masaüstü oyunu: dışarıda yağmur varsa burada da yağar ve toprak ıslanır, kar adayı örter, fırtına ağaçları eğer, akşam sende olunca burada da olur. Yerini kendisi bulur; şehir ve derece hep kürenin üstündedir, tek tıkla önümüzdeki saatler ve günler açılır. Senin bir şey yapman gerekmez: adanın sakini yağmurda şemsiyesini açar, hava kuruyken balık tutar, rüzgârda uçurtma uçurur, bankta kitap okur, geç olunca yatar. Windows sürümü Godot ve Blender ile yapıldı: gerçek ışık, gölge ve yansıma, ama piksel piksel. Daha fazlasını isteyen ayarlardan Macera'yı açar: kaşif dağa geçip yedi diyarı kazar, tünelleri masaüstüne yayılır, sen de altı mucizeyle yardım edersin. itch.io sayfasında klasik 1.5 sürümü tarayıcıda ücretsiz oynanır; Windows için 2.1, Mac için klasik 1.5.1 tam sürümü 3.33 $ ve üzeridir.",
+      "Bulunduğun yerin gerçek, anlık havasını (Open-Meteo) küçük bir cam dünyada yaşatan bir masaüstü oyunu: dışarıda yağmur varsa burada da yağar ve toprak ıslanır, kar adayı örter, fırtına ağaçları eğer, akşam sende olunca burada da olur. Yerini kendisi bulur; şehir ve derece hep kürenin üstündedir, tek tıkla bütün hafta, saat saat açılır. Bir gün ya da saat seçince ada o saatin havasını yaşar. Senin bir şey yapman gerekmez: adanın sakini yağmurda şemsiyesini açar, hava kuruyken balık tutar, rüzgârda uçurtma uçurur, bankta kitap okur, geç olunca yatar. Windows sürümü Godot ve Blender ile yapıldı: gerçek ışık, gölge ve yansıma, ama piksel piksel. Daha fazlasını isteyen ayarlardan Macera'yı açar: kaşif dağa geçip yedi diyarı kazar, tünelleri masaüstüne yayılır, sen de altı mucizeyle yardım edersin. itch.io sayfasında klasik 1.5 sürümü tarayıcıda ücretsiz oynanır; Windows için 2.2, Mac için klasik 1.5.1 tam sürümü 3.33 $ ve üzeridir.",
     platform: "Windows · macOS ve web: klasik sürüm (itch.io) · Godot 4.7, Blender",
-    status: "Canlı · v2.1.0 (Windows) · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
+    status: "Canlı · v2.2.0 (Windows) · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
     role: "Konsept · Oyun tasarımı · Godot ile ışık ve piksel görüntü · Blender modelleri · Otonom karakter ve prosedürel dünya · UI/UX",
     tools: ["Godot 4.7", "Blender", "GDScript", "Open-Meteo", "Python", "İmzalı OTA"],
     highlights: [
-      "Gerçek hava: bulunduğun yerin yağmuru, karı, sisi, rüzgârı, gün doğumu ve batımı adanın kendi gökyüzünde yaşar; önümüzdeki saatler ve günler tek tıkla açılır",
+      "Gerçek hava: bulunduğun yerin yağmuru, karı, sisi, rüzgârı, gün doğumu ve batımı adanın kendi gökyüzünde yaşar",
+      "Bütün hafta, saat saat: yedi günün sıcaklığı, yağışı ve rüzgârı; seçtiğin saati ada da yaşar, istersen bütün günü oynatır",
       "Kendi kendine yaşayan bir kaşif: hava neye uygunsa onu yapar; şemsiyesini açar, balık tutar, uçurtma uçurur, kardan adam yapar",
       "Seninle çalışır: ekranın köşesinde küçük bir küre olarak durur, istediğin yere sürüklenir; odak süresinde o da işine bakar, adan kartpostal olarak kaydedilir",
       "İsteyene macera: tek düğmeyle maden, altı mucize, 7 diyar, 27 şapka ve 26 başarım açılır; kapatınca ada yine sakinleşir",
@@ -183,12 +184,16 @@ export const projects: Project[] = [
     href: PIXCAST_ITCH_URL,
     ctaLabel: "itch.io'da aç",
     downloadStatus:
-      "Ücretsiz web sürümü · itch.io'da tarayıcıda: klasik 1.5 sürümü, eski düz piksel görünümüyle. Tam sürüm · 3.33 $ ve üzeri · Windows: 2.1, bulunduğun yerin gerçek havasıyla masaüstünün köşesinde yaşayan küre ve isteğe bağlı macera. macOS: klasik 1.5.1.",
+      "Ücretsiz web sürümü · itch.io'da tarayıcıda: klasik 1.5 sürümü, eski düz piksel görünümüyle. Tam sürüm · 3.33 $ ve üzeri · Windows: 2.2, bulunduğun yerin gerçek havasıyla masaüstünün köşesinde yaşayan küre ve isteğe bağlı macera. macOS: klasik 1.5.1.",
     images: [
       {
         src: "/project-previews/pixcast.png",
         caption:
           "Masaüstünün köşesindeki küre ve yanında açılan hava tahmini",
+      },
+      {
+        src: "/project-previews/pixcast-week.png",
+        caption: "Bir gün seç, ada o günü yaşasın: aynı şehrin perşembesi, cuması ve pazartesisi",
       },
       {
         src: "/project-previews/pixcast-desktop.png",

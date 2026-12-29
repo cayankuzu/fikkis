@@ -43,24 +43,28 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Pixcast",
     hook: "A glass globe in the corner of your desktop: inside it a small island, the real weather where you are right now, and a little explorer who lives by himself.",
     description:
-      "A desktop game that brings the real, live weather where you are (Open-Meteo) into a small glass world: when it rains outside, it rains here and the ground gets wet, snow covers the island, storms bend the trees, and evening comes when it comes to you. It finds your place by itself; the city and the temperature are always on the globe, and one click opens the next hours and days. You don't have to do anything: the inhabitant opens his umbrella in the rain, goes fishing when it is dry, flies a kite in the wind, reads on the bench and goes to bed when it gets late. The Windows version is made with Godot and Blender: real light, shadows and reflections, still pixel by pixel. If you want more, switch on the adventure in the settings: he rides over to the mountain and digs through seven lands, his tunnels spread over your desktop, and you help him with six miracles. On the itch.io page the classic 1.5 edition plays in the browser for free; the full version is $3.33 or more: 2.1 for Windows, the classic 1.5.1 for Mac.",
+      "A desktop game that brings the real, live weather where you are (Open-Meteo) into a small glass world: when it rains outside, it rains here and the ground gets wet, snow covers the island, storms bend the trees, and evening comes when it comes to you. It finds your place by itself; the city and the temperature are always on the globe, and one click opens the whole week, hour by hour. Choose a day or an hour and the island lives its weather. You don't have to do anything: the inhabitant opens his umbrella in the rain, goes fishing when it is dry, flies a kite in the wind, reads on the bench and goes to bed when it gets late. The Windows version is made with Godot and Blender: real light, shadows and reflections, still pixel by pixel. If you want more, switch on the adventure in the settings: he rides over to the mountain and digs through seven lands, his tunnels spread over your desktop, and you help him with six miracles. On the itch.io page the classic 1.5 edition plays in the browser for free; the full version is $3.33 or more: 2.2 for Windows, the classic 1.5.1 for Mac.",
     platform: "Windows · macOS and web: classic edition (itch.io) · Godot 4.7, Blender",
-    status: "Live · v2.1.0 (Windows) · Free web version · Full version $3.33+",
+    status: "Live · v2.2.0 (Windows) · Free web version · Full version $3.33+",
     role: "Concept · Game design · Light and pixel rendering in Godot · Blender models · Autonomous character & procedural world · UI/UX",
     highlights: [
-      "Real weather: the rain, snow, fog, wind, sunrise and sunset where you are live in the island's own sky; the next hours and days are one click away",
+      "Real weather: the rain, snow, fog, wind, sunrise and sunset where you are live in the island's own sky",
+      "The whole week, hour by hour: temperature, rain and wind for seven days; the island lives the hour you choose, or plays the whole day",
       "An explorer with a life of his own: he does what the weather is good for, opens his umbrella, goes fishing, flies a kite, builds a snowman",
       "Good company at work: a small globe in the corner of your screen that you can drag anywhere; he minds his own work during your focus time, and your island can be saved as a postcard",
       "An adventure for those who want it: one switch opens the mine, six miracles, 7 lands, 27 hats and 26 achievements; switch it off and the island is calm again",
     ],
     ctaLabel: "Open on itch.io",
     downloadStatus:
-      "Free web version · in the browser on itch.io: the classic 1.5 edition with its earlier, flat pixel look. Full version · $3.33 or more · Windows: 2.1, the globe that lives in the corner of your desktop with the real weather where you are, and an optional adventure. macOS: the classic 1.5.1.",
+      "Free web version · in the browser on itch.io: the classic 1.5 edition with its earlier, flat pixel look. Full version · $3.33 or more · Windows: 2.2, the globe that lives in the corner of your desktop with the real weather where you are, and an optional adventure. macOS: the classic 1.5.1.",
     tags: ["Desktop Game", "Live Weather", "Godot + Blender", "Autonomous Pixel Game"],
     images: [
       {
         caption:
           "The globe in the corner of the desktop, with the forecast open beside it",
+      },
+      {
+        caption: "Choose a day and the island lives it: Thursday, Friday and Monday in the same city",
       },
       {
         caption:
