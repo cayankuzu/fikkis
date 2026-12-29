@@ -41,30 +41,30 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
   },
   pixcast: {
     title: "Pixcast",
-    hook: "A small island living your real, live weather inside a glass dome, while its explorer lives his own life and digs a whole world of mines into the mountain next door.",
+    hook: "A glass globe in the corner of your desktop: inside it a small island, the real weather where you are right now, and a little explorer who lives by himself.",
     description:
-      "A game that brings the real, live weather where you are (Open-Meteo) into the sky of a glass dome: when it rains outside, it rains here and the ground gets wet, snow covers the island, storms bend the trees, and evening comes when it comes to you. With 2.0 the Windows version was rebuilt from the ground up in Godot and Blender: real light, shadows and reflections, still pixel by pixel, with new sounds, a new interface and a camera that takes you from the island right into the mine. The inhabitant lives on his own: he fishes, waters the garden, chops wood, then rides the basket over to the mountain and digs. He builds a workbench and a furnace and upgrades his tools all the way to meteorite. You play god: you can't steer him, but your faith pays for miracles: light a star to guide him, heal him, strike monsters with lightning, drop a gift or call down a meteor. Once most of a land is explored, the island sets sail; each of the six new lands hides a relic. Some hats only turn up while it is really snowing or storming where you are. You can put the dome on your desktop and let him live beside you while you work. On the itch.io page the classic 1.5 edition plays in the browser for free; the full version is $3.33 or more: 2.0 for Windows, the classic 1.5.1 for Mac.",
+      "A desktop game that brings the real, live weather where you are (Open-Meteo) into a small glass world: when it rains outside, it rains here and the ground gets wet, snow covers the island, storms bend the trees, and evening comes when it comes to you. It finds your place by itself; the city and the temperature are always on the globe, and one click opens the next hours and days. You don't have to do anything: the inhabitant opens his umbrella in the rain, goes fishing when it is dry, flies a kite in the wind, reads on the bench and goes to bed when it gets late. The Windows version is made with Godot and Blender: real light, shadows and reflections, still pixel by pixel. If you want more, switch on the adventure in the settings: he rides over to the mountain and digs through seven lands, his tunnels spread over your desktop, and you help him with six miracles. On the itch.io page the classic 1.5 edition plays in the browser for free; the full version is $3.33 or more: 2.1 for Windows, the classic 1.5.1 for Mac.",
     platform: "Windows · macOS and web: classic edition (itch.io) · Godot 4.7, Blender",
-    status: "Live · v2.0.1 (Windows) · Free web version · Full version $3.33+",
+    status: "Live · v2.1.0 (Windows) · Free web version · Full version $3.33+",
     role: "Concept · Game design · Light and pixel rendering in Godot · Blender models · Autonomous character & procedural world · UI/UX",
     highlights: [
-      "Live weather dome: your location's real weather lives in the island's own sky; rain soaks the ground, snow covers everything, lamps light up at night",
-      "An explorer with a life of his own: he finds his way, digs, builds ladders, a bench and a furnace, and upgrades his tools; monsters and a golem wait deep below",
-      "God role: six miracles (Guiding Star, Healing, Lightning, Bloom, Gift, Meteor) and faith that fills faster when the real weather is wild; 27 hats, 26 achievements, 7 lands",
-      "Good company at work: it opens as a small globe in the corner of your screen, and while he is in the mine his tunnels spread over your desktop and fold away when he comes home; he minds his own work during your focus time, and your island can be saved as a postcard",
+      "Real weather: the rain, snow, fog, wind, sunrise and sunset where you are live in the island's own sky; the next hours and days are one click away",
+      "An explorer with a life of his own: he does what the weather is good for, opens his umbrella, goes fishing, flies a kite, builds a snowman",
+      "Good company at work: a small globe in the corner of your screen that you can drag anywhere; he minds his own work during your focus time, and your island can be saved as a postcard",
+      "An adventure for those who want it: one switch opens the mine, six miracles, 7 lands, 27 hats and 26 achievements; switch it off and the island is calm again",
     ],
     ctaLabel: "Open on itch.io",
     downloadStatus:
-      "Free web version · in the browser on itch.io: the classic 1.5 edition with its earlier, flat pixel look. Full version · $3.33 or more · Windows: the new 2.0 with the live-weather island, the world of mines, six miracles, 7 lands, 27 hats and the globe that lives in the corner of your desktop. macOS: the classic 1.5.1.",
+      "Free web version · in the browser on itch.io: the classic 1.5 edition with its earlier, flat pixel look. Full version · $3.33 or more · Windows: 2.1, the globe that lives in the corner of your desktop with the real weather where you are, and an optional adventure. macOS: the classic 1.5.1.",
     tags: ["Desktop Game", "Live Weather", "Godot + Blender", "Autonomous Pixel Game"],
     images: [
       {
         caption:
-          "Pixcast 2.0: the island living its real weather in a glass dome, with its cottage, pond and inhabitant",
+          "The globe in the corner of the desktop, with the forecast open beside it",
       },
       {
         caption:
-          "Inside the mountain: the explorer works his way through the mine on ladders he built himself, lanterns lighting the rock",
+          "When it rains outside, it rains here: the explorer under his umbrella in front of his cottage",
       },
     ],
   },
