@@ -1004,9 +1004,9 @@ export const projects: Project[] = [
     title: "Wheatever",
     hook: "Kâğıt üzerinde dolu bir buğday ambarı. Siz kazarsınız, çukuru strafor kapatır, bekçi \"Hayırdır hemşerim?\" der.",
     description:
-      "Bir ile üç kişi arasında oynanan, kısa ve sade bir co-op soygun komedisi. Tek iş var: ambardaki buğdayı kendi deponuza taşımak. Boş çuvalları ve straforu kamyona yükler, şehirden, gölün ve ayçiçeklerinin yanından geçen iki kilometrelik yoldan ambara gider, kürekle kazar, bekçi görmesin diye çukuru straforla kapatırsınız. Dolu çuvalları kamyona taşır, yolda kasadan düşeni geri koyar, döner, tek tek indirir ve yeniden gidersiniz. Para, dükkân ya da gece sayacı yok; gündüz ve gece kendi akar, soygun her saatte yapılır. Bekçi gelirse başına bir çuval geçirip kıpırdamazsın: bakar, şaşırır, gider. Yaklaşan bekçi elektroşokla çarpıp ellerini bağlar: yana kaç, zıpla ya da kay; bağlandıysan arkadaşın çözer. Kamyonun kasasına zıplayarak binilir, yükün gerçek ağırlığı vardır ve hızlı alınan virajda dökülür. Dönüşte mopedli bekçi dolu kamyonun peşine düşer; çuval kılığındaki arkadaşını da çuval gibi taşır, fırlatır, kamyona yüklersin. Kolay, Orta ve Zor modlarında bekçilerin sayısı ve dikkati değişir. Ambar boşalınca skandal gazeteye düşer: kim kaç çuval taşımış, kim kaç kez yakalanmış. Oda koduyla çevrimiçi ve sesli sohbetle ya da tek başına oynanır; bir iş yaklaşık bir saat sürer. Türkçe ve İngilizce. Oyundaki kişi, kurum ve olaylar hayal ürünüdür. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri.",
+      "Bir ile üç kişi arasında oynanan, kısa ve sade bir co-op soygun komedisi. Tek iş var: ambardaki buğdayı kendi deponuza taşımak. Boş çuvalları ve straforu kamyona yükler, şehirden, gölün ve ayçiçeklerinin yanından geçen iki kilometrelik yoldan ambara gider, kürekle kazar, bekçi görmesin diye çukuru straforla kapatırsınız. Dolu çuvalları kamyona taşır, yolda kasadan düşeni geri koyar, döner, tek tek indirir ve yeniden gidersiniz. Para, dükkân ya da gece sayacı yok; gündüz ve gece kendi akar, soygun her saatte yapılır. Bekçi gelirse başına bir çuval geçirip kıpırdamazsın: bakar, şaşırır, gider. Yaklaşan bekçi elektroşokla çarpıp ellerini bağlar: yana kaç, zıpla ya da kay; bağlandıysan arkadaşın çözer. Kamyonun kasasına zıplayarak binilir, yükün gerçek ağırlığı vardır ve hızlı alınan virajda dökülür; kasadaki arkadaşın da virajı, tahtaları ve rüzgârı hisseder. Dönüşte mopedli bekçi dolu kamyonun peşine düşer; çuval kılığındaki arkadaşını da çuval gibi taşır, fırlatır, kamyona yüklersin. Kolay, Orta ve Zor modlarında bekçilerin sayısı ve dikkati değişir. Ambar boşalınca skandal gazeteye düşer: kim kaç çuval taşımış, kim kaç kez yakalanmış. Oda koduyla çevrimiçi ve sesli sohbetle ya da tek başına oynanır; bir iş yaklaşık bir saat sürer. Türkçe ve İngilizce. Oyundaki kişi, kurum ve olaylar hayal ürünüdür. itch.io'da Windows için tam sürüm 3.33 $ ve üzeri.",
     platform: "Windows PC · Çevrimiçi 1–3 oyuncu · Tek kişilik",
-    status: "Yayında · v0.9.0 · Tam sürüm 3.33 $+",
+    status: "Yayında · v0.10.0 · Tam sürüm 3.33 $+",
     role: "Bağımsız oyun tasarımı · Fizikli taşıma, bekçi yapay zekâsı ve çevrimiçi ağ",
     tools: ["Godot 4.7.2", "GDScript", "Jolt Physics", "Blender", "Cloudflare Workers", "WebRTC"],
     highlights: [
@@ -1019,15 +1019,15 @@ export const projects: Project[] = [
     purchase: { href: WHEATEVER_ITCH_URL, label: "Tam sürümü al (3.33 $+)", store: "itch.io" },
     images: [
       {
-        src: "/project-previews/wheatever-zap-v9.jpg",
+        src: "/project-previews/wheatever-zap-v10.jpg",
         caption: "Bekçinin elektroşoku: hırsız çarpıldı, kürek havada",
       },
       {
-        src: "/project-previews/wheatever-moped-v8.jpg",
+        src: "/project-previews/wheatever-moped-v10.jpg",
         caption: "Mopedli bekçi dolu kamyonun kasasından kancayla çuval çekiyor",
       },
       {
-        src: "/project-previews/wheatever-road-v9.jpg",
+        src: "/project-previews/wheatever-road-v10.jpg",
         caption: "Ayçiçeklerinin arasından dönüş: kasada on dört çuval, yirmilik yer",
       },
       {

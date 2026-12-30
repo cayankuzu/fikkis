@@ -7,8 +7,8 @@
 - `raddy-forest-dust.jpg`, `raddy-navigator.jpg`, `raddy-canyon-start.jpg`, `raddy-snow.jpg`: in-game captures of RADDY v0.11.0 (Godot 4.7.2,
   `memode.itch.io/raddy`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-29
 - `raddy-stages-mosaic.jpg`, `raddy-banner.png`: RADDY v0.2.0 captures of 2026-12-04 (2×2 stage mosaic, editorial banner)
-- `wheatever-zap-v9.jpg`, `wheatever-road-v9.jpg`, `wheatever-moped-v8.jpg`, `wheatever-news-v8.jpg`: in-game pictures of
-  Wheatever v0.9.0 and v0.8.0 (Godot 4.7.2, `memode.itch.io/wheatever`) scaled to 1280 px, posed with the game's own picture
+- `wheatever-zap-v10.jpg`, `wheatever-road-v10.jpg`, `wheatever-moped-v10.jpg`, `wheatever-news-v8.jpg`: in-game pictures of
+  Wheatever v0.10.0 and v0.8.0 (Godot 4.7.2, `memode.itch.io/wheatever`) scaled to 1280 px, posed with the game's own picture
   tool on 2026-12-29 and 2026-12-30; the names and numbers in the newspaper are examples
 - `speak-to-me-tomato-v12.jpg`, `speak-to-me-slipper-v12.jpg`, `speak-to-me-friends-v12.jpg`, `speak-to-me-approved-v12.jpg`: in-game pictures of
   Speak To Me v1.2.0 (Godot 4.7.2, `memode.itch.io/speak-to-me`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-30
