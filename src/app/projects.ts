@@ -118,7 +118,7 @@ export const WHEATEVER_ITCH_URL = "https://memode.itch.io/wheatever";
 /** AudioRoom'un itch.io sayfası: 3.33 $ ve üzeri tam sürüm, kendini günceller. */
 export const AUDIOROOM_ITCH_URL = "https://memode.itch.io/audioroom";
 
-/** STACK DRIFT'in itch.io sayfası: tarayıcıda oynanır, ücretsiz, isteyen bağış yapar. */
+/** STACK DRIFT'in itch.io sayfası: Windows ve Android için ücretsiz indirilir, isteyen bağış yapar. */
 export const STACK_DRIFT_ITCH_URL = "https://memode.itch.io/stack-drift";
 
 export const projects: Project[] = [
@@ -541,36 +541,34 @@ export const projects: Project[] = [
     title: "STACK DRIFT",
     hook: "Açık şehirde drift at, makas at, polisi atlat. Direksiyondaki piksel yüz her çarpmada biraz daha dağılıyor.",
     description:
-      "Tarayıcıda, kurulumsuz çalışan açık şehir drift, yıkım ve polis kaçışı oyunu; korku tonunda ve bol kanlı. Gerçek lastik modeline dayanan sürüşte araba kendi kendine kaymaz: drift Space ile başlar, gazla sürer, açısı direksiyonla ayarlanır. Altı sürücünün gerçek zamanlı hesaplanan üç boyutlu piksel yüzleri kanlanır, acı çeker ve her ana göre konuşur. Makas, drift ve yıkım kombo çarpanını büyütür; gösterge dolunca öfke modu açılır. Polis duran arabayı kuşatıp yakalar, beş yıldızda helikopter gelir. Görevler, rütbeler ve araç yükseltmeleri var; Günün Avı herkese aynı aracı, aynı kuralı ve 90 saniyeyi verir. Her turun en iyi 12 saniyesi paylaşılabilir dikey klibe, skor da arkadaşa gönderilen bir meydan okuma bağlantısına dönüşür. Dört atmosfer; takip, kokpit ve kuşbakışı kamera; Türkçe ve İngilizce. Kan seviyesi ayarlardan kapatılabilir.",
-    platform: "Web (masaüstü · mobil · tablet) · Tek oyunculu",
-    status: "Canlı · Ücretsiz",
+      "Windows ve Android için ücretsiz indirilen açık şehir drift, yıkım ve polis kaçışı oyunu; korku tonunda ve bol kanlı. Islak, neon ışıklı gece şehrinde her arabanın kendi ağırlığı, sesi ve yol tutuşu var; çarptıkça kaportası göçer, kokpitte sürücünün ellerini görürsün. Gerçek lastik modeline dayanan sürüşte araba kendi kendine kaymaz: drift Space ile başlar, gazla sürer, açısı direksiyonla ayarlanır. Altı sürücünün gerçek zamanlı hesaplanan üç boyutlu piksel yüzleri kanlanır, acı çeker ve her ana göre konuşur. Makas, drift ve yıkım kombo çarpanını büyütür; gösterge dolunca öfke modu açılır. Polis duran arabayı kuşatıp yakalar, beş yıldızda helikopter gelir. Görevler, rütbeler ve araç yükseltmeleri var; Günün Avı herkese aynı aracı, aynı kuralı ve 90 saniyeyi verir. Her turun en iyi 12 saniyesi paylaşılabilir dikey klibe, skor da arkadaşa gönderilen bir meydan okuma bağlantısına dönüşür. Dört atmosfer; takip, kokpit ve kuşbakışı kamera; Türkçe ve İngilizce. Kan seviyesi ayarlardan kapatılabilir.",
+    platform: "Windows PC · Android · Tek oyunculu · 18+",
+    status: "Yayında · v1.2.0 · Ücretsiz",
     role: "Bağımsız oyun tasarımı · Araç fiziği, şehir simülasyonu ve gerçek zamanlı yüz çizimi",
-    tools: ["Three.js", "WebGL2", "React 19", "TypeScript", "Vite", "Vitest", "GitHub Pages"],
+    tools: ["Three.js", "WebGL2", "React 19", "TypeScript", "Blender", "Electron", "Capacitor"],
     highlights: [
       "Gerçek lastik modeline dayanan sürüş: Space ile başlayan, gazla sürdürülen, ters direksiyonla tutulan drift; makas, kombo ve öfke modu",
       "Işın yürütme (ray marching) gölgelendiricisiyle çizilen altı piksel sürücü yüzü: yaralanan, konuşan, ölürken yakın plana giren portreler",
       "Her turdan otomatik 12 saniyelik dikey klip, skor kartı ve meydan okuma bağlantısı; 18 araç, görevler ve her gün değişen Günün Avı",
     ],
-    href: "https://cayankuzu.github.io/stack-drift/",
-    ctaLabel: "Tarayıcıda oyna",
-    secondaryHref: STACK_DRIFT_ITCH_URL,
-    secondaryLabel: "itch.io'da oyna, destekle",
+    href: STACK_DRIFT_ITCH_URL,
+    ctaLabel: "itch.io'da indir",
     sourceUrl: "https://github.com/cayankuzu/stack-drift",
     images: [
       {
-        src: "/project-previews/stack-drift-neon.jpg",
-        caption: "Neon gecede kalabalığa dalış: dört yıldız ve tepede polis helikopteri",
+        src: "/project-previews/stack-drift-gece-drift.jpg",
+        caption: "Islak asfaltta gece drifti: neon tabelalar yola yansıyor",
       },
       {
-        src: "/project-previews/stack-drift-drift.jpg",
-        caption: "Gün batımında 43 derecelik drift, lastik izleri ve canlı puan",
+        src: "/project-previews/stack-drift-kokpit.jpg",
+        caption: "Kokpit: sürücünün elleri, çalışan göstergeler ve dikiz aynası",
       },
       {
-        src: "/project-previews/stack-drift-rain.jpg",
-        caption: "Yağmurda polis helikopteri: ışığından kaçarak kontrol noktasına",
+        src: "/project-previews/stack-drift-yikim.jpg",
+        caption: "Yağmurda polis helikopterinin ışığı altında, yıkılan binanın parçaları arasında",
       },
       {
-        src: "/project-previews/stack-drift-menu.jpg",
+        src: "/project-previews/stack-drift-garaj.jpg",
         caption: "Garaj: sürücü, araç, yükseltmeler, görevler ve Günün Avı",
       },
     ],
