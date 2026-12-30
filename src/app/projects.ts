@@ -132,7 +132,7 @@ export const projects: Project[] = [
     description:
       "Pencerelerinin üstünde ya da yalnızca masaüstünde yaşayan 32-bit piksel kedi veya köpek. Hazır Kedi (Mırmır) ya da Köpek (Pati) ile başla, tek tıkla masaüstüne bırak: 32 akıcı hareketle gezer, uyur, oynar, acıkır, yaramazlık yapar ve sana hediye kutuları getirir. Üzerine gelince ihtiyaçlarını görürsün, tıklayınca mama, su, top, lazer, yumak ya da yatak bırakırsın; tutup fırlatabilirsin. Tam sürümde kendi hayvanını oluşturursun: Kurulum sekmesinden promptu kopyala, fotoğrafınla Gemini ya da ChatGPT'ye ver, çıkan çizimi bırak. Pichsel zemini temizler, kareleri keser ve bütün hareketleri kaydetmeden önce oynatır. Kayıt yok, API ücreti yok. itch.io'da tarayıcıda oynanan ücretsiz web sürümü ve Windows ile macOS için 3.33 $ ve üzeri tam sürüm var; tam sürüm uygulamanın içinden imzalı güncellemeler alır.",
     platform: "Windows · macOS (itch.io) · Electron, React 19, TypeScript",
-    status: "Canlı · v1.6.1 · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
+    status: "Canlı · v1.7.0 · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
     role: "Konsept · Electron şeffaf overlay & OTA · 2D sprite slicer · Fizik/davranış motoru · UI/UX",
     tools: ["Electron", "React 19", "TypeScript", "Canvas 2D", "Vite", "İmzalı OTA"],
     highlights: [
@@ -140,7 +140,7 @@ export const projects: Project[] = [
       "6 pakette 24 hareket ve Market'te 8 numara; her biri kedi ve köpek için poz poz tarif edildi. Bulanıklaşmayan net pikseller, her hareketin kendi ritmi",
       "Kendi huyu var: sevgi arsızı, uykucu, oyuncu, obur, meraklı ya da yaramaz. Sevdiği köşede uyur, rüya görür, imlecini izler, fırlattığın topu havada kapar",
       "Hediyeler ve 20 parçalık Albüm, 30 saniyelik Ödül Yağmuru mini oyunu, birlikte odaklanma sayacı",
-      "Kendi odası var: ışığı saate göre değişir; dokunduğu her şey tepki verir, sesler hareketin tam anında gelir",
+      "Pencerenin kendisi onun odası: ahşap dolap, mantar pano, tenteli mağaza; ışığı saate göre değişir. Tuttuğun oyuncak elinde sallanır, okşayınca başını eline yaslar",
       "Canlı oynanış: serbest gezinme, birbirine bağlı ihtiyaçlar, konuşma ve yaramazlıklar, Ctrl+Shift+P Hayalet Modu ve Tatil Modu",
       "Paylaşım: hareketli GIF, arka plansız çıkartma ve 9:16 hikâye kartı",
     ],
@@ -152,7 +152,7 @@ export const projects: Project[] = [
       {
         src: "/project-previews/pichsel.png",
         caption:
-          "Pichsel Oyna ekranı: dostun kendi odasında, ihtiyaç çubukları, oyuncak rafı, odak sayacı ve mini oyun",
+          "Pichsel Oyna ekranı: dostun kendi odasında, ihtiyaç çubukları, oyuncak dolabı ve görevlerin iğneli olduğu mantar pano",
       },
       {
         src: "/project-previews/pichsel-setup.png",
