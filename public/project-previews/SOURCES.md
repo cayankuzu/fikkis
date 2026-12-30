@@ -10,6 +10,8 @@
 - `wheatever-zap-v9.jpg`, `wheatever-road-v9.jpg`, `wheatever-moped-v8.jpg`, `wheatever-news-v8.jpg`: in-game pictures of
   Wheatever v0.9.0 and v0.8.0 (Godot 4.7.2, `memode.itch.io/wheatever`) scaled to 1280 px, posed with the game's own picture
   tool on 2026-12-29 and 2026-12-30; the names and numbers in the newspaper are examples
+- `speak-to-me-tomato-v12.jpg`, `speak-to-me-slipper-v12.jpg`, `speak-to-me-friends-v12.jpg`, `speak-to-me-approved-v12.jpg`: in-game pictures of
+  Speak To Me v1.2.0 (Godot 4.7.2, `memode.itch.io/speak-to-me`, the itch.io page's screenshots) scaled to 1280 px, taken on 2026-12-30
 - `trai.png`: live capture from `trai-theta.vercel.app`
 - `mrap.png`: local verified demo capture from `mrap.vercel.app`
 - `merbut-menu.png`, `merbut-titlecard.png`, `merbut-combat.png`: live captures of v3.1.0 at
