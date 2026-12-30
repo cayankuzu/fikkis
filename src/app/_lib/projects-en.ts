@@ -682,12 +682,13 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A few minutes of first-person lift horror. At every floor somebody comes to the bars; you shine your light on the face, the hands, the feet and press one of two buttons: let them in, or go on. Leave a human behind and you see what takes them. Refuse a thing and it shows its true face and goes for the gate; let it in and it eats one of the people standing next to you, and when nobody is left, it eats you. Wait too long and the lights go out, and the dark decides. On floor 13 there is one too many of you in the lift: find it and throw it out, and you get away. Afterwards a photograph shows what you missed, with a red ring round it. In Turkish and English, with mouse, keyboard or gamepad. On itch.io for Windows for $3.33 or more.",
     platform: "Windows PC · Single player",
-    status: "Out now · v4.0.0 · Full version $3.33+",
+    status: "Out now · v4.1.0 · Full version $3.33+",
     role: "Independent game design · First-person horror, face and movement systems, shaders",
     highlights: [
       "One question, two buttons: is the one at the gate human? A run takes three to four minutes, and you are back in seconds after you die",
       "Twenty things that can be wrong, each with its own true face and its own attack, and people who are only ill, hurt or afraid",
       "Storeys rebuilt in Blender with baked light; the people at the gate speak Turkish and English, and their lips move with it",
+      "The lift has weight and sways; you see your own hand and your lamp",
       "Measures the computer at the first start and goes over to a lighter picture by itself on a weak one",
     ],
     ctaLabel: "Open on itch.io",
