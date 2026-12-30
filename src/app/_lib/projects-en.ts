@@ -45,7 +45,7 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     description:
       "A desktop game that brings the real, live weather where you are (Open-Meteo) into a small glass world: when it rains outside, it rains here and the ground gets wet, snow covers the island, storms bend the trees, and evening comes when it comes to you. It finds your place by itself; the city and the temperature are always on the globe, and one click opens the whole week, hour by hour. Choose a day or an hour and the island lives its weather. You don't have to do anything: the inhabitant opens his umbrella in the rain, goes fishing when it is dry, flies a kite in the wind, reads on the bench and goes to bed when it gets late. The Windows version is made with Godot and Blender: real light, shadows and reflections, still pixel by pixel. If you want more, switch on the adventure in the settings: he rides over to the mountain and digs through seven lands, his tunnels spread over your desktop, and you help him with six miracles. On the itch.io page the classic 1.5 edition plays in the browser for free; the full version is $3.33 or more: 2.2 for Windows, the classic 1.5.1 for Mac.",
     platform: "Windows · macOS and web: classic edition (itch.io) · Godot 4.7, Blender",
-    status: "Live · v2.2.0 (Windows) · Free web version · Full version $3.33+",
+    status: "Live · v2.2.1 (Windows) · Free web version · Full version $3.33+",
     role: "Concept · Game design · Light and pixel rendering in Godot · Blender models · Autonomous character & procedural world · UI/UX",
     highlights: [
       "Real weather: the rain, snow, fog, wind, sunrise and sunset where you are live in the island's own sky",

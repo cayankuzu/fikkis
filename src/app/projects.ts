@@ -171,7 +171,7 @@ export const projects: Project[] = [
     description:
       "Bulunduğun yerin gerçek, anlık havasını (Open-Meteo) küçük bir cam dünyada yaşatan bir masaüstü oyunu: dışarıda yağmur varsa burada da yağar ve toprak ıslanır, kar adayı örter, fırtına ağaçları eğer, akşam sende olunca burada da olur. Yerini kendisi bulur; şehir ve derece hep kürenin üstündedir, tek tıkla bütün hafta, saat saat açılır. Bir gün ya da saat seçince ada o saatin havasını yaşar. Senin bir şey yapman gerekmez: adanın sakini yağmurda şemsiyesini açar, hava kuruyken balık tutar, rüzgârda uçurtma uçurur, bankta kitap okur, geç olunca yatar. Windows sürümü Godot ve Blender ile yapıldı: gerçek ışık, gölge ve yansıma, ama piksel piksel. Daha fazlasını isteyen ayarlardan Macera'yı açar: kaşif dağa geçip yedi diyarı kazar, tünelleri masaüstüne yayılır, sen de altı mucizeyle yardım edersin. itch.io sayfasında klasik 1.5 sürümü tarayıcıda ücretsiz oynanır; Windows için 2.2, Mac için klasik 1.5.1 tam sürümü 3.33 $ ve üzeridir.",
     platform: "Windows · macOS ve web: klasik sürüm (itch.io) · Godot 4.7, Blender",
-    status: "Canlı · v2.2.0 (Windows) · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
+    status: "Canlı · v2.2.1 (Windows) · Ücretsiz web sürümü · Tam sürüm 3.33 $+",
     role: "Konsept · Oyun tasarımı · Godot ile ışık ve piksel görüntü · Blender modelleri · Otonom karakter ve prosedürel dünya · UI/UX",
     tools: ["Godot 4.7", "Blender", "GDScript", "Open-Meteo", "Python", "İmzalı OTA"],
     highlights: [
