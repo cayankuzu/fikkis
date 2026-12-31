@@ -222,5 +222,5 @@ was left alone. This needs the actual deployment fixed before any new screenshot
 
 ## Makro Köprü (makro-kopru.vercel.app)
 
-- `makro-kopru-1.png`, `makro-kopru-3.png`: real captures of the app on a phone, 27 December 2026, with made-up songs and covers; no real listener appears
-- `makro-kopru-2.png`: the interactive bridge from the website
+- `makro-kopru-ekran-v22.png`, `makro-kopru-guncelleme-v22.png`: real captures of Makro Köprü v2.2 on a phone, 31 December 2026, with made-up songs and covers; no real listener appears
+- `makro-kopru-site-v22.png`: the interactive bridge from the website, 31 December 2026

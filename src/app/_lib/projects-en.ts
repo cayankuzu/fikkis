@@ -471,21 +471,21 @@ export const projectsEn: Record<string, ProjectEnOverride> = {
     title: "Makro Köprü",
     hook: "Whatever plays in YouTube Music also plays in makromusic in the background, so matching goes on while you listen.",
     description:
-      "An Android bridge between two music apps. It reads song changes, pauses and resumes from YouTube Music, runs makromusic on an invisible display and repeats them there. It never interrupts what you are doing on the phone and installs its own small updates.",
+      "An Android bridge between two music apps. It reads song changes, pauses and resumes from YouTube Music, runs makromusic on an invisible display and repeats them there. It never interrupts what you are doing on the phone, rests makromusic when the battery runs low or the phone gets hot, and installs its own small updates.",
     platform: "Android 13 and up · Samsung",
-    status: "Live · v2.1 APK",
+    status: "Live · v2.2.1 APK",
     role: "Product design · Android engineering · Web",
     tools: ["Java", "Android SDK", "ADB", "MediaSession", "Accessibility API"],
     highlights: [
-      "Switches to a prepared song in 1.4 seconds: the next track is read from the YouTube Music queue and searched in makromusic ahead of time",
+      "Both apps change together when a song ends and a skip catches up in 2-4 seconds: the next track is read from the YouTube Music queue and searched in makromusic ahead of time",
       "Runs on an invisible display: it does not interrupt the app in front, keeps going with the screen off, and makromusic has its own volume",
       "In-app updates: small versions install themselves when the music stops (OTA), bigger ones take one button, and a broken version falls back to the previous engine",
     ],
     tags: ["Android"],
     images: [
       { caption: "The interactive bridge on the website: the makromusic card follows the YouTube Music card" },
-      { caption: "Home screen: the song playing in makromusic, bridge switch and volume (sample songs)" },
-      { caption: "The update button shown when a new version is found" },
+      { caption: "Home screen: the song playing in makromusic, the resync button, bridge switch and volume (sample songs)" },
+      { caption: "The card shown on top when a new version is out: what changed and the install button" },
     ],
   },
   wmatch: {

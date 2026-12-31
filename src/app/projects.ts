@@ -1681,13 +1681,13 @@ export const projects: Project[] = [
     title: "Makro Köprü",
     hook: "YouTube Music'te ne çalarsa makromusic'te de arka planda o çalar; sen dinlerken eşleşme araması sürer.",
     description:
-      "İki müzik uygulamasını birbirine bağlayan Android köprüsü. YouTube Music'teki şarkı değişimini, durdurmayı ve devam ettirmeyi okur; makromusic'i görünmez bir ekranda çalıştırıp aynısını orada yapar. Telefonun kullanımını bölmez, küçük güncellemelerini kendisi kurar.",
+      "İki müzik uygulamasını birbirine bağlayan Android köprüsü. YouTube Music'teki şarkı değişimini, durdurmayı ve devam ettirmeyi okur; makromusic'i görünmez bir ekranda çalıştırıp aynısını orada yapar. Telefonun kullanımını bölmez, pil azalınca ya da telefon ısınınca makromusic'i dinlendirir, küçük güncellemelerini kendisi kurar.",
     platform: "Android 13 ve üstü · Samsung",
-    status: "Canlı · v2.1 APK",
+    status: "Canlı · v2.2.1 APK",
     role: "Ürün tasarımı · Android geliştirme · Web",
     tools: ["Java", "Android SDK", "ADB", "MediaSession", "Erişilebilirlik API'si"],
     highlights: [
-      "Hazırlanmış şarkıya 1,4 saniyede geçiş: sıradaki şarkı YouTube Music kuyruğundan okunup makromusic'te önceden aranır",
+      "Şarkı bitince iki uygulama birlikte geçer, atlayınca 2-4 saniyede yetişir: sıradaki şarkı YouTube Music kuyruğundan okunup makromusic'te önceden aranır",
       "Görünmez ekranda çalışma: açık uygulamayı bölmez, telefonun ekranı kapalıyken de sürer, makromusic'in sesi ayrı ayarlanır",
       "Uygulama içi güncelleme: küçük sürümler müzik durunca kendiliğinden kurulur (OTA), büyükler tek düğmeyle; bozuk bir sürümde önceki motora döner",
     ],
@@ -1696,16 +1696,16 @@ export const projects: Project[] = [
     sourceUrl: "https://github.com/cayankuzu/makro-kopru",
     images: [
       {
-        src: "/project-previews/makro-kopru-2.png",
+        src: "/project-previews/makro-kopru-site-v22.png",
         caption: "Sitedeki denenebilir köprü: YouTube Music kartı değişince makromusic kartı onu izler",
       },
       {
-        src: "/project-previews/makro-kopru-1.png",
-        caption: "Ana ekran: makromusic'te çalan şarkı, köprü anahtarı ve ses (örnek şarkılarla)",
+        src: "/project-previews/makro-kopru-ekran-v22.png",
+        caption: "Ana ekran: makromusic'te çalan şarkı, Yeniden eşitle düğmesi, köprü anahtarı ve ses (örnek şarkılarla)",
       },
       {
-        src: "/project-previews/makro-kopru-3.png",
-        caption: "Yeni sürüm bulununca çıkan güncelleme düğmesi",
+        src: "/project-previews/makro-kopru-guncelleme-v22.png",
+        caption: "Yeni sürüm çıkınca en üstte beliren kart: ne değiştiği ve İndir ve kur düğmesi",
       },
     ],
     tone: "ink",
